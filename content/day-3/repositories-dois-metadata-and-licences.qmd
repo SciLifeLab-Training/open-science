@@ -1,9 +1,15 @@
 ---
-title: "Repositories, Metadata, DOIs and Licensing"
-order: 4
+title: "Repositories, DOIs, metadata and licences"
+order: 3
 ---
 
-Instructors: [Elin Kronander](../../team.qmd) and [Stephan Nylinder](../../team.qmd)
+::: {.callout-warning}
+**Draft.** These are the materials from the 2026 course. They will be updated for the 2027 course.
+:::
+
+Instructor: [Elin Kronander](../../team.qmd)
+
+The slides below are by Elin Kronander and Stephan Nylinder, from the 2026 course.
 
 This session focuses on how to maximize the visibility, accessibility, and reusability of research outputs after publication. It covers best practices for depositing outputs in open repositories, obtaining persistent identifiers, annotating using rich metadata, and applying appropriate open licenses. A practical exercise guides participants through uploading items to a repository (Zenodo), including adding metadata and selecting licenses.
 

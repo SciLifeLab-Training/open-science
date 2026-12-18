@@ -1,7 +1,11 @@
 ---
-title: "Open Access – Publishing Your Results"
+title: "Publishing and types of Open Access"
 order: 1
 ---
+
+::: {.callout-warning}
+**Draft.** These are the materials from the 2026 course. They will be updated for the 2027 course.
+:::
 
 Instructor: [Ineke Luijten](../../team.qmd)
 
@@ -10,4 +14,4 @@ In this session, the history of scholarly publishing is briefly traced, and part
 <iframe src="https://docs.google.com/presentation/d/e/2PACX-1vSyQPQB4Vs6WOPWhHpZ0hFXz2YH4WpTK0X3G5wYieber1tW10sHGkCtSLJJ0tRnaKAHljbXqPStJ5_n/pubembed?start=false&loop=false&delayms=3000" frameborder="0" width="700" height="420" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>   
   
 <a href="https://docs.google.com/presentation/d/1fw0WWZaFJv8a-tmJTOT4oxck3mzhVKMC1hrcVOQ2INE/view" target="_blank">View in Google Slides</a> |  <a href="../../docs/08_InekeLuijten_OpenAccess.pptx" download>
-   Download PowerPoint </a>    
+   Download PowerPoint </a>

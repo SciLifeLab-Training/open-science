@@ -1,9 +1,9 @@
 preparation:
 
   intro: >
-    Three sessions have preparations to complete before the course. If you
-    attend one of the parallel sessions, only prepare for the session you
-    chose.
+    Draft, based on the 2026 course: two sessions have preparations to
+    complete before the course. These instructions will be confirmed closer
+    to the course.
 
   sections:
 
@@ -12,17 +12,16 @@ preparation:
         - type: checklist
           title: "Preparation checklist"
           items:
-            - "Data Management Plans (Tue 5 May, 09:00): create a Life Science Login and a SciLifeLab DSW account"
-            - "CARE Principles (parallel session, Tue 5 May, 11:00): read the CARE Principles for Indigenous Data Governance"
-            - "Open Access – code and models (parallel session, Wed 6 May, 11:00): install Git and bring a laptop"
+            - "Data management plans (Tue 11 May, 13:00): create a Life Science Login and a SciLifeLab DSW account"
+            - "Publishing code and software (Wed 12 May, 10:45): install Git and bring a laptop"
 
-    - title: "Data Management Plans"
+    - title: "Data management plans"
       blocks:
         - type: text
           content: |
-            This session, on Tuesday 5 May 2026 at 09:00, focuses on integrating Open Science practices early in the research process. Participants receive guidance on creating effective data management plans (DMPs), selecting open tools from the start, and understanding the key planning components of a DMP.
+            This session, on Tuesday 11 May 2027 at 13:00, focuses on integrating Open Science practices early in the research process. Participants receive guidance on creating effective data management plans (DMPs), selecting open tools from the start, and understanding the key planning components of a DMP.
 
-            If you have any questions about this session, contact Elin Kronander (elin.kronander@scilifelab.se) or Stephan Nylinder (stephan.nylinder@scilifelab.se).
+            If you have any questions about this session, contact Carolin Rebernig-Hedman.
 
         - type: account
           title: "Life Science Login"
@@ -56,38 +55,14 @@ preparation:
             - title: "About DSW (optional)"
               url: "https://ds-wizard.org/"
 
-    - title: "CARE Principles (parallel session)"
+
+    - title: "Publishing code and software"
       blocks:
         - type: text
           content: |
-            This session, on Tuesday 5 May 2026 at 11:00, focuses on the CARE Principles for Indigenous Data Governance (Collective benefit, Authority to control, Responsibility, Ethics) and the guidance they provide on ethical and culturally responsive data management.
+            This session, on Wednesday 12 May 2027 at 10:45, introduces the essentials of Open Access for code and models. It includes a short practical exercise on Git and a brief exercise on writing a README file. No prior experience of Git or programming is required.
 
-            If you have any questions about this session, contact David Rayner (david.rayner@snd.se) or Stefan Ekman (stefan.ekman@snd.se).
-
-        - type: reading
-          title: "CARE Principles for Indigenous Data Governance"
-          description: >
-            The four principles that the session discusses.
-          citations:
-            - text: >
-                Research Data Alliance International Indigenous Data Sovereignty
-                Interest Group. (September 2019). CARE Principles for Indigenous
-                Data Governance. The Global Indigenous Data Alliance.
-              url: "https://www.rd-alliance.org/wp-content/uploads/2024/03/CARE20Principles20for20Indigenous20Data20Governance_OnePagers_FINAL20Sept2006202019.pdf"
-            - text: >
-                Optional: CARE: Indigenous rights and open data. Umeå University.
-              url: "https://www.umu.se/en/feature/care-indigenous-rights-and-open-data/"
-          prompt: >
-            We begin the discussion with the question: which of the four
-            principles attracted your attention the most, and why?
-
-    - title: "Open Access – code and models (parallel session)"
-      blocks:
-        - type: text
-          content: |
-            This session, on Wednesday 6 May 2026 at 11:00, introduces the essentials of Open Access for code and models. It includes a short practical exercise on Git and a brief exercise on writing a README file. No prior experience of Git or programming is required.
-
-            If you have any questions about this session, contact Karin Engström (karin.engstrom@med.lu.se).
+            If you have any questions about this session, contact Sonja Mathias.
 
         - type: software
           title: "Git"

@@ -1,13 +1,15 @@
 ---
-title: "Open Access – Code and Models"
+title: "Publishing code and software"
 order: 2
 ---
 
-::: {.callout-note}
-This was a parallel session: participants chose one of the sessions held at the same time.
+::: {.callout-warning}
+**Draft.** These are the materials from the 2026 course. They will be updated for the 2027 course.
 :::
 
-Instructor: [Karin Engström](../../team.qmd)
+Instructor: [Sonja Mathias](../../team.qmd)
+
+The slides below are by Karin Engström, from the 2026 course.
 
 This hands-on session introduces the essentials of Open Access for code and models, focusing on practical skills. Participants will get started with code versioning using git, learn the basics of reusable data processing pipelines, and explore how to document and share models.  
 
@@ -20,4 +22,4 @@ Supplementary material:
 
 - <a href="../../docs/Hands_on_1_Git.pdf" target="_blank" download>Exercise 1: Hands-on Git (PDF)</a>  
 - <a href="../../docs/Hands_on_2_README.pdf" target="_blank" download>Exercise 2: Hands-on README (PDF)</a>    
-- <a href="../../docs/Hands_on_3_models.pdf" target="_blank" download>Exercise 3: Hands-on Models (PDF)</a>     
+- <a href="../../docs/Hands_on_3_models.pdf" target="_blank" download>Exercise 3: Hands-on Models (PDF)</a>

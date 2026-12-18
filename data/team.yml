@@ -1,25 +1,25 @@
 team:
 
   intro: >
-    The course is organised by SND, the SciLifeLab Training Hub and NBIS, and taught together with experts from Swedish universities, national infrastructures and archives.
+    The 2027 course is organised by NBIS, SND and the SciLifeLab Training Hub, and taught together with experts from Swedish universities, funders and national infrastructures.
 
   members:
 
-    - given_names: "David"
-      family_names: "Rayner"
+    # TODO: add job title, email, bio, ORCID and photo.
+    - given_names: "Carolin"
+      family_names: "Rebernig-Hedman"
       roles:
         - Training lead
-      job_title: "Training Coordinator"
-      affiliation: "SND"
-      email: "david.rayner@gu.se"
-      course_contact: true
-      bio: >
-        David coordinates education ventures for the Swedish National Data service. He liaises with researchers and domain specialists to identify new functionality and training needs.
-      orcid: "https://orcid.org/0000-0003-0545-3634"
+      job_title: ""
+      affiliation: "NBIS"
+      email: ""
+      course_contact: false
+      bio: ""
+      orcid: ""
       linkedin: ""
-      github: "https://github.com/David-Rayner-GVC"
-      website: "https://snd.se/en"
-      image: "img/photos/DavidRayner.jpg"
+      github: ""
+      website: ""
+      image: ""
       citation_author: true
 
     - given_names: "Ineke"
@@ -39,14 +39,82 @@ team:
       image: "img/photos/InekeLuijten.png"
       citation_author: true
 
+    - given_names: "David"
+      family_names: "Rayner"
+      roles:
+        - Training lead
+      job_title: "Training Coordinator"
+      affiliation: "SND"
+      email: "david.rayner@gu.se"
+      course_contact: false
+      bio: >
+        David coordinates education ventures for the Swedish National Data service. He liaises with researchers and domain specialists to identify new functionality and training needs.
+      orcid: "https://orcid.org/0000-0003-0545-3634"
+      linkedin: ""
+      github: "https://github.com/David-Rayner-GVC"
+      website: "https://snd.se/en"
+      image: "img/photos/DavidRayner.jpg"
+      citation_author: true
+
+    # TODO: add job title, email, bio, ORCID and photo.
+    - given_names: "Sarosh"
+      family_names: "Bejai Ramachandra"
+      roles:
+        - Instructor
+      job_title: ""
+      affiliation: "SLU Holding"
+      email: ""
+      course_contact: false
+      bio: ""
+      orcid: ""
+      linkedin: ""
+      github: ""
+      website: ""
+      image: ""
+      citation_author: false
+
+    - given_names: "Till"
+      family_names: "Brückner"
+      roles:
+        - Instructor
+      job_title: "Postdoctoral fellow, clinical trial reporting"
+      affiliation: "Karolinska Institutet"
+      email: ""
+      course_contact: false
+      bio: >
+        Till focuses on improving transparency and accountability in medical research, and is the founder of TranspariMED, a project in which he campaigns for all clinical trial results to be rapidly made public, thereby ending evidence distortion in medicine.
+      orcid: "https://orcid.org/0000-0001-9346-3319"
+      linkedin: "https://www.linkedin.com/in/tillbruckner/?originalSubdomain=uk"
+      github: "https://github.com/TillBruckner"
+      website: ""
+      image: "img/photos/TillBruckner.png"
+      citation_author: false
+
+    - given_names: "Lotta"
+      family_names: "Waesterberg Tomasson"
+      roles:
+        - Instructor
+      job_title: "Head of Communications"
+      affiliation: "Vetenskap & Allmänhet"
+      email: ""
+      course_contact: false
+      bio: >
+        Lotta is dedicated to promoting dialogue between science and the public. She is involved in several projects related to open science and citizen science for example VAs 'Mass experiments'. She is also the citizen science ambassador for the European Citizen Science project (ECS) in Sweden.
+      orcid: "https://orcid.org/0000-0001-9106-5843"
+      linkedin: "https://www.linkedin.com/in/lottawtomasson/"
+      github: ""
+      website: ""
+      image: "img/photos/LottaWaesterbergTomasson.jpeg"
+      citation_author: false
+
     - given_names: "Elin"
       family_names: "Kronander"
       roles:
-        - Training lead
+        - Instructor
       job_title: "Head of Training and Data Steward"
       affiliation: "NBIS"
       email: "elin.kronander@scilifelab.se"
-      course_contact: true
+      course_contact: false
       bio: >
         Elin leads initiatives to enhance data management and bioinformatics education. With expertise in implementing FAIR data principles, she supports researchers across Sweden's scientific community in managing and sharing data effectively to promote open science.
       orcid: "https://orcid.org/0000-0003-0280-6318"
@@ -54,193 +122,40 @@ team:
       github: "https://github.com/elinkronander"
       website: ""
       image: "img/photos/ElinKronander.png"
-      citation_author: true
-
-    - given_names: "Stefan"
-      family_names: "Ekman"
-      roles:
-        - Training lead
-      job_title: "Senior Advisor"
-      affiliation: "SND"
-      email: ""
-      course_contact: false
-      bio: >
-        Stefan is an Open Science advocate with a docentship in English literature and a background in humanities scholarship. He is a senior advisor at SND and have previously worked as their domain specialist in the humanities. His research experience includes the CAPTURE project, where he investigated paradata in open data publications, and his most recent book (on the social commentary in urban fantasy) was published with diamond open access from Lever Press.
-      orcid: "https://orcid.org/0000-0003-0902-5637"
-      linkedin: "https://www.linkedin.com/in/stefanuekman/"
-      github: ""
-      website: "https://snd.se/en"
-      image: "img/photos/StefanEkman.jpg"
       citation_author: false
 
-    - given_names: "Stephan"
-      family_names: "Nylinder"
+    # TODO: add job title, email, bio, ORCID and photo.
+    - given_names: "Sonja"
+      family_names: "Mathias"
       roles:
         - Instructor
-      job_title: "Data Steward"
+      job_title: ""
       affiliation: "NBIS"
       email: ""
       course_contact: false
-      bio: >
-        Stephan is a Data Steward at the National Bioinformatics Infrastructure Sweden (NBIS) working towards FAIR and open science, and assisting Life Science researchers with data submissions of biological data to open repositories. He has a background as researcher in biodiversity and plant systematics.
-      orcid: "https://orcid.org/0000-0001-5199-7128"
-      linkedin: ""
-      github: ""
-      website: "https://nbis.se/staff/stephan-nylinder"
-      image: "img/photos/StephanNylinder.png"
-      citation_author: false
-
-    - given_names: "Camilla"
-      family_names: "Pettersson"
-      roles:
-        - Instructor
-      job_title: "Team Leader, Innovation Office"
-      affiliation: "University of Gothenburg"
-      email: ""
-      course_contact: false
-      bio: >
-        Camilla Pettersson is team leader for Innovation Office at the University of Gothenburg. In her role, she works primarily with planning and managing the Office's activities, as well as strategy and development of the university's support for the utilization of knowledge and research. She holds a master's degree in molecular biology and a PhD in medicine, as well as training in journalism and communication. She has worked as an innovation advisor since 2011 and as a team leader since 2019. Her areas of expertise include journalism, communication, collaboration with external partners, innovation, knowledge transfer, and the utilization of research in society.
-      orcid: ""
-      linkedin: "https://www.linkedin.com/in/camilla-pettersson-7821901a/"
-      github: ""
-      website: "https://www.gu.se/en/about/find-staff/camillapettersson"
-      image: "img/photos/CamillaPettersson.jpg"
-      citation_author: false
-
-    - given_names: "Mattias"
-      family_names: "von Feilitzen"
-      roles:
-        - Instructor
-      job_title: "Educational Developer"
-      affiliation: "University of Gothenburg"
-      email: ""
-      course_contact: false
-      bio: >
-        Mattias von Feilitzen is Educational Developer at the Department of Applied IT at the University of Gothenburg and director of Gothenburg Knowledge Lab. He has taught teacher-training courses for over 20 years and is particularly interested in how digitization and digital tools affect higher education and schools. In recent years, his work has increasingly focused on generative AI and its significance for education. He works to strengthen teachers' understanding of the role of digitalisation in education and how digital tools, including AI, can be used in a conscious and responsible manner.
-      orcid: ""
-      linkedin: "https://www.linkedin.com/in/mattias-von-feilitzen-5231a263/"
-      github: ""
-      website: "https://www.gu.se/en/about/find-staff/mattiasneht"
-      image: "img/photos/MattiasvonFeilitzen.jpg"
-      citation_author: false
-
-    - given_names: "Karin"
-      family_names: "Engström"
-      roles:
-        - Instructor
-      job_title: "Associate Professor, Researcher"
-      affiliation: "Lund University"
-      email: ""
-      course_contact: false
-      bio: >
-        Karin Engström is an Associate Professor in the Division of Occupational and Environmental Medicine at Lund University and head of the Epidemiology and Bioinformatics group (EPI@BIO). Karin's research focuses on epigenetics, genetic epidemiology, and environmental medicine, with expertise in bioinformatics and multi-omics data. In addition to her research, she teaches doctoral courses in medical bioinformatics and data analysis in R.
-      orcid: "https://orcid.org/0000-0002-9227-5188"
-      linkedin: "https://www.linkedin.com/in/karin-engstr%C3%B6m-031b669/"
-      github: ""
-      website: "https://portal.research.lu.se/en/persons/karin-engstr%C3%B6m/"
-      image: "img/photos/KarinE.jpg"
-      citation_author: false
-
-    - given_names: "Helena"
-      family_names: "Francke"
-      roles:
-        - Instructor
-      job_title: "Librarian"
-      affiliation: "University of Gothenburg"
-      email: ""
-      course_contact: false
-      bio: >
-        Helena Francke is an associate professor of Library and Information Science at the University of Borås. She also works as a librarian focusing on research- and publishing support at the Social Sciences Libraries at the University of Gothenburg. She has extensive national and international experience in teaching, research, and academic library practice in the areas of academic publishing and open science.
-      orcid: ""
-      linkedin: "https://www.linkedin.com/in/helenafrancke/"
-      github: ""
-      website: "https://www.gu.se/en/about/find-staff/helenafrancke"
-      image: "img/photos/HelenaFrancke.jpg"
-      citation_author: false
-
-    - given_names: "Marcus"
-      family_names: "Weissenbilder"
-      roles:
-        - Instructor
-      job_title: "Survey Manager"
-      affiliation: "The SOM Institute"
-      email: ""
-      course_contact: false
-      bio: >
-        With a background in political science and public administration, Marcus is analyst and research lead at the SOM Institute. His specialities include survey design, data validation, and statistical analysis, and he works closely with government agencies and research groups. His research focuses on public trust in institutions, attitudes toward the EU, and perspectives on AI and the labor market. He regularly presents findings to policymakers, organizations, and in public forums, including SVT’s Agenda and at Almedalen.
-      orcid: ""
-      linkedin: "https://www.linkedin.com/in/marcus-weissenbilder-020a081b5/"
-      github: ""
-      website: "https://www.gu.se/en/about/find-staff/marcusweissenbilder"
-      image: "img/photos/Marcus.jpg"
-      citation_author: false
-
-    - given_names: "Tilda"
-      family_names: "Ekström"
-      roles:
-        - Instructor
-      job_title: "Deputy Chief Analyst"
-      affiliation: "The SOM Institute"
-      email: ""
-      course_contact: false
-      bio: >
-        Tilda has an academic background in political science. She currently serves as Deputy Chief Analyst at the SOM Institute at the University of Gothenburg, where she works with the Swedish Citizen Panel, a survey platform with around 70,000 active participants used by researchers across Sweden and internationally. Her work combines broad methodological expertise in survey design and data collection with a strong academic background in political science and public policy.
-      orcid: ""
-      linkedin: "https://www.linkedin.com/in/tilda-ekström-6a2197205/"
-      github: ""
-      website: "https://www.gu.se/en/about/find-staff/tildaekstrom"
-      image: "img/photos/TildaEkstrom.png"
-      citation_author: false
-
-    - given_names: "Arin"
-      family_names: "Tham"
-      roles:
-        - Instructor
-      job_title: "Research Data Advisor"
-      affiliation: "SND"
-      email: ""
-      course_contact: false
-      bio: >
-        Arin has a Ph.D. in Peace and Conflict Studies. She works primarily with qualitative data and has coordinated SND:s participation in the Horizon Europe funded 'Skills4EOSC' project.
+      bio: ""
       orcid: ""
       linkedin: ""
       github: ""
-      website: "https://snd.se/en"
-      image: "img/photos/ArinTham.jpg"
+      website: ""
+      image: ""
       citation_author: false
 
-    - given_names: "Gustav"
-      family_names: "Nilsonne"
+    # TODO: add job title, email, bio, ORCID and photo.
+    - given_names: "Sanja"
+      family_names: "Halling"
       roles:
         - Instructor
-      job_title: "Associate Professor/Senior Advisor"
-      affiliation: "Karolinska Institutet / SND"
+      job_title: ""
+      affiliation: "Vetenskapsrådet"
       email: ""
       course_contact: false
-      bio: >
-        Gustav Nilsonne is Associate Professor of neuroscience and Senior Advisor to the Swedish National Data Service. He is active in metascience, investigating transparency and reproducibility of medical research. He also works in basic research in neuroscience (e.g. sleep and diurnal rhythms) as well as translational research (biomarkers in psychiatry, exhaustion syndrome).
-      orcid: "https://orcid.org/0000-0001-5273-0150"
+      bio: ""
+      orcid: ""
       linkedin: ""
-      github: "https://github.com/GNilsonne"
-      website: "https://nilsonne.net/"
-      image: "img/photos/GustavNilsonne.jpg"
-      citation_author: false
-
-    - given_names: "Karl-Magnus"
-      family_names: "Johansson"
-      roles:
-        - Instructor
-      job_title: "Senior Archivist; Honorary Doctor, Faculty of Humanities, University of Gothenburg"
-      affiliation: "Swedish National Archives"
-      email: ""
-      course_contact: false
-      bio: >
-        Karl-Magnus is an archival researcher combining public engagement and cultural heritage. His work explores archival theory and microhistory, ranging from records of the 1834 cholera outbreak in Gothenburg to forgotten speeches and everyday photographs. Through collaborations with artists, researchers, and the public, Karl-Magnus has made the archive come to life, making history accessible and relevant to broader audiences.
-      orcid: "https://orcid.org/0000-0002-4734-5060"
-      linkedin: "https://www.linkedin.com/company/national-archives-in-sweden-riksarkivet-/posts/?feedView=all"
       github: ""
-      website: "https://sv.wikipedia.org/wiki/Karl-Magnus_Johansson"
-      image: "img/photos/Karl-Magnus_Johansson_2023.jpg"
+      website: ""
+      image: ""
       citation_author: false
 
     - given_names: "Karin"

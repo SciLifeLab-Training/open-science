@@ -1,7 +1,11 @@
 ---
 title: "Science Communication Grand Finale"
-order: 4
+order: 3
 ---
+
+::: {.callout-warning}
+**Draft.** These are the materials from the 2026 course. They will be updated for the 2027 course.
+:::
 
 Instructor: [Karin Westin Tikkanen](../../team.qmd)
 
@@ -9,4 +13,4 @@ The course concludes with the Science Communication Grand Final, where participa
 
 Supplementary material: 
  
-- <a href="../../docs/14_KarinWestinTikkanen_ElevatorPitchInstructions.pdf" download>"Elevator Pitch" instructions (PDF)</a>  
+- <a href="../../docs/14_KarinWestinTikkanen_ElevatorPitchInstructions.pdf" download>"Elevator Pitch" instructions (PDF)</a>

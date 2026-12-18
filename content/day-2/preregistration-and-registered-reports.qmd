@@ -1,0 +1,10 @@
+---
+title: "Preregistration and registered reports"
+order: 1
+---
+
+::: {.callout-warning}
+**Draft.** Materials for this session will be added closer to the course. They will be updated for the 2027 course.
+:::
+
+Instructor: [Till Brückner](../../team.qmd)

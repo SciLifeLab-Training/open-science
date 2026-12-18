@@ -1,7 +1,11 @@
 ---
-title: "Reusing Research Data"
-order: 1
+title: "Data reuse"
+order: 4
 ---
+
+::: {.callout-warning}
+**Draft.** These are the materials from the 2026 course. They will be updated for the 2027 course.
+:::
 
 Instructor: [David Rayner](../../team.qmd)
 

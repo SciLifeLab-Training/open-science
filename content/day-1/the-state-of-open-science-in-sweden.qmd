@@ -1,7 +1,11 @@
 ---
-title: "The State of Open Science in Sweden"
+title: "The state of Open Science in Sweden"
 order: 2
 ---
+
+::: {.callout-warning}
+**Draft.** These are the materials from the 2026 course. They will be updated for the 2027 course.
+:::
 
 Instructor: [Ineke Luijten](../../team.qmd)
 
@@ -10,6 +14,4 @@ This session explores the current landscape of Open Science in Sweden and Europe
 <iframe src="https://docs.google.com/presentation/d/e/2PACX-1vTmDgtAGOnHxQoLiBqKTCT9B6tnz4hAFYhzH6yZbWYZA1uaGRdKg5W9e0Y42_u6SXaWjpn8QzBtevG3/pubembed?start=false&loop=false&delayms=3000" frameborder="0" width="700" height="420" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>   
 
 <a href="https://docs.google.com/presentation/d/1kMu3SN0TcENi06P7RPWCjzuFIubGelk4BSnV87QnEyg/view" target="_blank">View in Google Slides</a>  |  <a href="../../docs/02_InekeLuijten_TheStateOfOSInSweden.pptx" download>
-   Download PowerPoint </a> 
-
-    
+   Download PowerPoint </a>

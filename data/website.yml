@@ -13,22 +13,14 @@ website:
       height: 46
       primary: true
   welcome:
-    title: Open Science in the Swedish context 2026
-    text: Welcome to the 2026 instance of 'Open Science in the Swedish context', four days
-      in Gothenburg on integrating Open Science practices throughout the research lifecycle.
-      On this website you find the schedule, the slides and materials of every session, what
-      to prepare before the course, and practical information about the venue.
+    title: 'Open Science in the Swedish context 2027: STEM edition'
+    text: Welcome to the 2027 instance of 'Open Science in the Swedish context', four days
+      at BMC in Uppsala. This year's STEM edition focuses on sharing data and software, and
+      on publishing in the formats used in science, technology, engineering and mathematics.
+      On this website you find the schedule, the session materials, what to prepare, and practical
+      information.
   registration:
-    enabled: true
-    opening_date: '2025-12-18'
-    closing_date: '2026-03-16'
-    after_closing: closed
-    url: https://docs.google.com/forms/d/e/1FAIpQLScuRmt6-WSn4leop_oUpxYN1Ytn2hbj6a54IWLyiS-kUzSF9g/viewform?usp=dialog
-    cost:
-      amount: 2500
-      currency: SEK
-      note: The fee includes lunch, coffee and refreshments during the course. Applicants
-        were notified on 23 March 2026.
+    enabled: false
   pages:
     content:
       title: Content
@@ -78,13 +70,13 @@ content:
   sections:
   - id: day-1
     label: Day 1
-    title: 'Monday 4 May: foundations of Open Science'
+    title: 'Monday 10 May: introduction and intellectual property'
   - id: day-2
     label: Day 2
-    title: 'Tuesday 5 May: planning and sharing research'
+    title: 'Tuesday 11 May: plan & design, collect & analyse'
   - id: day-3
     label: Day 3
-    title: 'Wednesday 6 May: Open Access and responsible research'
+    title: 'Wednesday 12 May: publish & spread, access & reuse'
   - id: day-4
     label: Day 4
-    title: 'Thursday 7 May: reuse and communication'
+    title: 'Thursday 13 May: evaluate & build, communicate & involve'

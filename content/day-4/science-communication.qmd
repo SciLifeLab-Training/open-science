@@ -1,7 +1,11 @@
 ---
-title: "Science Communication"
-order: 3
+title: "Science communication"
+order: 2
 ---
+
+::: {.callout-warning}
+**Draft.** These are the materials from the 2026 course. They will be updated for the 2027 course.
+:::
 
 Instructor: [Karin Westin Tikkanen](../../team.qmd)
 
@@ -12,5 +16,3 @@ During this session, participants will work in groups to develop an “elevator 
 
 <a href="https://docs.google.com/presentation/d/1PoCAqALrnRpeeyQNiHyUzLexjLWg4KkH/view" target="_blank">View in Google Slides</a> |  <a href="../../docs/14_KarinWestinTikkanen_ScienceCommunication.pptx" download>
    Download PowerPoint </a>
-  
-  

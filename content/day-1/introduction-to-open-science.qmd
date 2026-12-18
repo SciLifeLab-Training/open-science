@@ -1,7 +1,11 @@
 ---
-title: "What is Open Science?"
+title: "Introduction to Open Science"
 order: 1
 ---
+
+::: {.callout-warning}
+**Draft.** These are the materials from the 2026 course. They will be updated for the 2027 course.
+:::
 
 Instructor: [Ineke Luijten](../../team.qmd)
 
@@ -10,5 +14,4 @@ This opening session provides an overview of the principles and practices that d
 <iframe src="https://docs.google.com/presentation/d/e/2PACX-1vTNzqJALu_fdTNMJL1t3mpxLYI1wI6PZxf2OdBrXgvX4JtlR4oZiZHueUeWTGIFtQ/pubembed?start=false&loop=false&delayms=3000" frameborder="0" width="700" height="420" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>   
   
 <a href="https://docs.google.com/presentation/d/1GK9HhHQqISz05A3GFp8Nf0jK92pt2l0L/view" target="_blank">View in Google Slides</a> |  <a href="../../docs/01_InekeLuijten_WhatIsOpenScience.pptx" download>
-   Download PowerPoint </a> 
-    
+   Download PowerPoint </a>

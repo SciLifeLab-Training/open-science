@@ -2,39 +2,40 @@
 title: "Course content"
 ---
 
-Over four days, the course follows the research lifecycle: from planning and
-designing a project, through collecting, analysing and publishing, to
-reusing research data and communicating research to the public. Each page
-describes one session and has its slides and supplementary material.
+::: {.callout-warning}
+**Draft.** The 2027 programme is being prepared. Pages for returning sessions
+show the materials from the 2026 course; new sessions will get their materials
+closer to the course.
+:::
 
-Some sessions ran in parallel: participants chose one of them.
+Over four days at BMC in Uppsala, the course follows the research lifecycle,
+with a focus on what matters most in STEM: sharing data and software, and
+publishing in the formats used in science, technology, engineering and
+mathematics.
 
-**Day 1 – Foundations of open science**
 
-- [What is Open Science?](day-1/what-is-open-science.qmd)
-- [The State of Open Science in Sweden](day-1/the-state-of-open-science-in-sweden.qmd)
-- [The Ideology of Open Science](day-1/the-ideology-of-open-science.qmd)
+**Day 1 – Introduction and intellectual property**
 
-**Day 2 – Planning and sharing research**
+- [Introduction to Open Science](day-1/introduction-to-open-science.qmd)
+- [The state of Open Science in Sweden](day-1/the-state-of-open-science-in-sweden.qmd)
+- [Open Science and intellectual property](day-1/open-science-and-intellectual-property.qmd)
 
-- [Data Management Plans](day-2/data-management-plans.qmd)
-- [Intellectual Property](day-2/intellectual-property.qmd) (parallel session)
-- [CARE Principles](day-2/care-principles.qmd) (parallel session)
-- [Repositories, Metadata, DOIs and Licensing](day-2/repositories-metadata-dois-and-licensing.qmd)
-- [Open Educational Resources](day-2/open-educational-resources.qmd)
+**Day 2 – Plan & design, collect & analyse**
 
-**Day 3 – Open access and responsible research**
+- [Preregistration and registered reports](day-2/preregistration-and-registered-reports.qmd)
+- [Citizen science](day-2/citizen-science.qmd)
+- [Data management plans](day-2/data-management-plans.qmd)
+- [Data reuse](day-2/data-reuse.qmd)
 
-- [Open Access – Publishing Your Results](day-3/open-access-publishing-your-results.qmd)
-- [Open Access – Code and Models](day-3/open-access-code-and-models.qmd) (parallel session)
-- [Open Access Scholarly Books](day-3/open-access-scholarly-books.qmd) (parallel session)
-- [The SOM survey and the Citizen Panel](day-3/the-som-survey-and-the-citizen-panel.qmd)
-- [Research with Sensitive Qualitative Data](day-3/research-with-sensitive-qualitative-data.qmd) (parallel session)
-- [Research with Sensitive Quantitative Data](day-3/research-with-sensitive-quantitative-data.qmd) (parallel session)
+**Day 3 – Publish & spread, access & reuse**
 
-**Day 4 – Reuse and communication**
+- [Publishing and types of Open Access](day-3/publishing-and-types-of-open-access.qmd)
+- [Publishing code and software](day-3/publishing-code-and-software.qmd)
+- [Repositories, DOIs, metadata and licences](day-3/repositories-dois-metadata-and-licences.qmd)
+- [Sharing research in the age of AI](day-3/sharing-research-in-the-age-of-ai.qmd)
 
-- [Reusing Research Data](day-4/reusing-research-data.qmd)
-- [Accessible archives with Citizen science](day-4/accessible-archives-with-citizen-science.qmd)
-- [Science Communication](day-4/science-communication.qmd)
-- [Science Communication Grand Finale](day-4/science-communication-grand-finale.qmd)
+**Day 4 – Evaluate & build, communicate & involve**
+
+- [Merit assessment: CoARA and discussion](day-4/merit-assessment-and-coara.qmd)
+- [Science communication](day-4/science-communication.qmd)
+- [Science Communication Grand Finale](day-4/grand-finale.qmd)

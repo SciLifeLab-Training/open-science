@@ -1,13 +1,15 @@
 ---
-title: "Intellectual Property"
-order: 2
+title: "Open Science and intellectual property"
+order: 3
 ---
 
-::: {.callout-note}
-This was a parallel session: participants chose one of the sessions held at the same time.
+::: {.callout-warning}
+**Draft.** These are the materials from the 2026 course. They will be updated for the 2027 course.
 :::
 
-Instructor: [Camilla Pettersson](../../team.qmd)
+Instructor: [Sarosh Bejai Ramachandra](../../team.qmd)
+
+The slides below are by Camilla Pettersson, from the 2026 course.
 
 This session covers the Swedish “teacher’s exemption”, managing knowledge assets and intellectual property (IP) in collaborations, patents, what can and cannot be protected, and the three patentability criteria: novelty, inventive step, and industrial application. The session is framed as a discussion centering on knowledge assets, IP and intellectual property rights (IPR) in research and innovation.
 
@@ -19,4 +21,4 @@ This session covers the Swedish “teacher’s exemption”, managing knowledge 
 Supplementary material:  
 
 - The [IP Policy of the University of Gothenburg (in English)](../../docs/University_of_Gothenburg_IP_policy_in_English.pdf). This policy is quite similar to most other Swedish universities' IP Policies, and contains short descriptions of core topics for the session.  
-- A [short 6 minute video in Swedish](https://play.gu.se/media/0_9js65qob) that explains what the GU IP Policy says.  
+- A [short 6 minute video in Swedish](https://play.gu.se/media/0_9js65qob) that explains what the GU IP Policy says.

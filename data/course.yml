@@ -1,84 +1,90 @@
 course:
 
-  # Training information for the May 2026 instance of the full course.
+  # Training information for the May 2027 instance: STEM edition, BMC, Uppsala.
   # See the template's README for what each field does.
 
   title: "Open Science in the Swedish context"
-  subtitle: "Practical tools and strategies for Open Science throughout the research lifecycle."
+  subtitle: "STEM edition: sharing data, software and research results openly in science, technology, engineering and mathematics."
   description: >
-    This interdisciplinary course is designed to equip researchers and
-    academics with practical tools and strategies for integrating Open Science
-    practices throughout the entire research lifecycle. Through interactive
-    lectures, discussions with guest speakers, and hands-on activities,
-    participants explore key principles, methods, and applications of Open
-    Science in research and education. Participants develop knowledge and
-    practical skills to support Open Science practices in research planning
-    and study design; data collection, management, and analysis; publishing
-    research findings and educational resources; sharing research data and
-    other outputs for reuse; and communicating research to the public and
-    other stakeholders.
+    This interdisciplinary course equips researchers with practical tools and
+    strategies for integrating Open Science practices throughout the research
+    lifecycle. The 2027 STEM edition focuses on the practices that matter most
+    in science, technology, engineering and mathematics: planning and
+    preregistering studies, managing and reusing research data, sharing code
+    and software, choosing repositories, persistent identifiers and licences,
+    and publishing results Open Access in the formats common in STEM.
+    Through interactive lectures, discussions with guest speakers and
+    hands-on activities, participants also explore intellectual property,
+    citizen science, sharing research in the age of AI, new ways of assessing
+    researchers, and communicating research to the public.
 
   credits:
     value: 2
     unit: "hp"
-    note: "SND can only provide a suggested number of credits. After completing the course, participants apply to their university department for formal credit approval."
+    note: "Suggested number of credits. After completing the course, participants apply to their university department for formal credit approval."
 
-  start_date: "2026-05-04"
-  end_date: "2026-05-07"
+  start_date: "2027-05-10"
+  end_date: "2027-05-13"
 
-  duration: "4 days (half a day on 4 May, full days 5–7 May)"
+  duration: "4 days (afternoon on 10 May, full days 11–12 May, and until 14:30 on 13 May)"
   mode: "In-person"
   instruction:
     - "Interactive lectures"
     - "Discussions with guest speakers"
     - "Hands-on activities and exercises"
-    - "Parallel sessions to choose from"
 
-  location: "Conference Centre Wallenberg, Gothenburg"
+  location: "BMC, Uppsala"
   language: "English"
 
   target_audience: >
-    PhD students, postdocs, researchers, PIs and other employees at all
-    Swedish universities.
+    PhD students, postdocs, researchers, PIs and other employees at Swedish
+    universities, in particular in science, technology, engineering and
+    mathematics (STEM).
   expertise_level: "Beginner"
 
   prerequisites:
     knowledge:
-      - "Principles of scientific research and methodology"
-      - "How research outputs are typically disseminated (e.g. journals, conferences)"
-      - "The structure of the Swedish research system, including universities and funding bodies"
+      - "The principles of scientific research and methodology"
+      - "How research outputs are usually shared, for example in journals and at conferences"
+      - "How the Swedish research system is organised, including universities and funding bodies"
     technical:
       - "A laptop"
 
   learning_outcomes:
     - "Explain what Open Science is, and discuss the benefits and challenges that come with its implementation, specifically in the Swedish context"
     - "Describe the most common Open Science practices throughout every step of the research project lifecycle"
+    - "Share research data and software openly, with suitable repositories, persistent identifiers, metadata and licences"
     - "Implement Open Science practices into their own workflow"
 
   keywords:
     - "Open Science"
     - "FAIR"
-    - "Data reuse"
+    - "Data sharing"
+    - "Research software"
     - "Open Access"
+    - "Preregistration"
     - "Citizen science"
     - "Science communication"
+    - "STEM"
 
   examination:
     description: >
       Active participation in the sessions, and an "elevator pitch" for your
       research or role, presented at the Science Communication Grand Finale
-      on 7 May.
+      on 13 May.
 
   organizers:
+    - "NBIS"
     - "SND"
     - "SciLifeLab Training Hub"
-    - "NBIS"
 
   content_providers:
+    - "NBIS"
     - "SND"
+    - "SciLifeLab Training Hub"
 
   contact:
-    email: "david.rayner@gu.se"
+    email: "ineke.luijten@scilifelab.se"
 
   reuse:
     licence: "CC BY 4.0"

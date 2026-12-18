@@ -3,9 +3,9 @@
 
 [![Licence](https://img.shields.io/badge/licence-CC_BY_4.0-blue)](https://creativecommons.org/licenses/by/4.0/)
 
-*Practical tools and strategies for Open Science throughout the research lifecycle.*
+*STEM edition: sharing data, software and research results openly in science, technology, engineering and mathematics.*
 
-This interdisciplinary course is designed to equip researchers and academics with practical tools and strategies for integrating Open Science practices throughout the entire research lifecycle. Through interactive lectures, discussions with guest speakers, and hands-on activities, participants explore key principles, methods, and applications of Open Science in research and education. Participants develop knowledge and practical skills to support Open Science practices in research planning and study design; data collection, management, and analysis; publishing research findings and educational resources; sharing research data and other outputs for reuse; and communicating research to the public and other stakeholders.
+This interdisciplinary course equips researchers with practical tools and strategies for integrating Open Science practices throughout the research lifecycle. The 2027 STEM edition focuses on the practices that matter most in science, technology, engineering and mathematics: planning and preregistering studies, managing and reusing research data, sharing code and software, choosing repositories, persistent identifiers and licences, and publishing results Open Access in the formats common in STEM. Through interactive lectures, discussions with guest speakers and hands-on activities, participants also explore intellectual property, citizen science, sharing research in the age of AI, new ways of assessing researchers, and communicating research to the public.
 <!-- /generated:header -->
 
 <!-- Write this yourself -->
@@ -19,15 +19,15 @@ given) and is published as its own website.
 <!-- generated:course-information -->
 ## Training information
 
-- **Website:** <https://scilifelab-training.github.io/open-science/2605/>
-- **Dates:** 2026-05-04 – 2026-05-07
-- **Duration:** 4 days (half a day on 4 May, full days 5–7 May)
+- **Website:** <https://scilifelab-training.github.io/open-science/2705/>
+- **Dates:** 2027-05-10 – 2027-05-13
+- **Duration:** 4 days (afternoon on 10 May, full days 11–12 May, and until 14:30 on 13 May)
 - **Mode:** In-person
-- **Location:** Conference Centre Wallenberg, Gothenburg
-- **Target audience:** PhD students, postdocs, researchers, PIs and other employees at all Swedish universities.
+- **Location:** BMC, Uppsala
+- **Target audience:** PhD students, postdocs, researchers, PIs and other employees at Swedish universities, in particular in science, technology, engineering and mathematics (STEM).
 - **Expertise level:** Beginner
 - **Language:** English
-- **Version:** 2605
+- **Version:** 2705
 <!-- /generated:course-information -->
 
 <!-- generated:learning-outcomes -->
@@ -37,6 +37,7 @@ After completing this training, participants will be able to:
 
 - Explain what Open Science is, and discuss the benefits and challenges that come with its implementation, specifically in the Swedish context
 - Describe the most common Open Science practices throughout every step of the research project lifecycle
+- Share research data and software openly, with suitable repositories, persistent identifiers, metadata and licences
 - Implement Open Science practices into their own workflow
 <!-- /generated:learning-outcomes -->
 
@@ -71,20 +72,15 @@ format and assessment of this instance.
 
 | Name | Role | Author | ORCID | Affiliation |
 |------|------|--------|-------|-------------|
-| David Rayner | Training lead | Yes | [0000-0003-0545-3634](https://orcid.org/0000-0003-0545-3634) | SND |
+| Carolin Rebernig-Hedman | Training lead | Yes |  | NBIS |
 | Ineke Luijten | Training lead | Yes | [0000-0001-5768-275X](https://orcid.org/0000-0001-5768-275X) | SciLifeLab Training Hub |
-| Elin Kronander | Training lead | Yes | [0000-0003-0280-6318](https://orcid.org/0000-0003-0280-6318) | NBIS |
-| Stefan Ekman | Training lead | No | [0000-0003-0902-5637](https://orcid.org/0000-0003-0902-5637) | SND |
-| Stephan Nylinder | Instructor | No | [0000-0001-5199-7128](https://orcid.org/0000-0001-5199-7128) | NBIS |
-| Camilla Pettersson | Instructor | No |  | University of Gothenburg |
-| Mattias von Feilitzen | Instructor | No |  | University of Gothenburg |
-| Karin Engström | Instructor | No | [0000-0002-9227-5188](https://orcid.org/0000-0002-9227-5188) | Lund University |
-| Helena Francke | Instructor | No |  | University of Gothenburg |
-| Marcus Weissenbilder | Instructor | No |  | The SOM Institute |
-| Tilda Ekström | Instructor | No |  | The SOM Institute |
-| Arin Tham | Instructor | No |  | SND |
-| Gustav Nilsonne | Instructor | No | [0000-0001-5273-0150](https://orcid.org/0000-0001-5273-0150) | Karolinska Institutet / SND |
-| Karl-Magnus Johansson | Instructor | No | [0000-0002-4734-5060](https://orcid.org/0000-0002-4734-5060) | Swedish National Archives |
+| David Rayner | Training lead | Yes | [0000-0003-0545-3634](https://orcid.org/0000-0003-0545-3634) | SND |
+| Sarosh Bejai Ramachandra | Instructor | No |  | SLU Holding |
+| Till Brückner | Instructor | No | [0000-0001-9346-3319](https://orcid.org/0000-0001-9346-3319) | Karolinska Institutet |
+| Lotta Waesterberg Tomasson | Instructor | No | [0000-0001-9106-5843](https://orcid.org/0000-0001-9106-5843) | Vetenskap & Allmänhet |
+| Elin Kronander | Instructor | No | [0000-0003-0280-6318](https://orcid.org/0000-0003-0280-6318) | NBIS |
+| Sonja Mathias | Instructor | No |  | NBIS |
+| Sanja Halling | Instructor | No |  | Vetenskapsrådet |
 | Karin Westin Tikkanen | Instructor | No | [0000-0002-9101-0479](https://orcid.org/0000-0002-9101-0479) | SND / University of Gothenburg |
 
 Only authors are credited in the [citation](#citation), and as creators on Zenodo. The others are listed on Zenodo as contributors.
@@ -106,7 +102,7 @@ report a problem or suggest a change.
 
 If you use these materials, please cite them as:
 
-> Rayner, D.; Luijten, I.; Kronander, E. Open Science in the Swedish context. Version 2605. https://scilifelab-training.github.io/open-science/2605/
+> Rebernig-Hedman, C.; Luijten, I.; Rayner, D. Open Science in the Swedish context. Version 2705. https://scilifelab-training.github.io/open-science/2705/
 
 Citation metadata is available in [CITATION.cff](CITATION.cff).
 <!-- /generated:citation -->

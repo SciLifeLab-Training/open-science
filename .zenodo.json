@@ -1,12 +1,11 @@
 {
   "title": "Open Science in the Swedish context",
   "upload_type": "lesson",
-  "description": "<p>This interdisciplinary course is designed to equip researchers and academics with practical tools and strategies for integrating Open Science practices throughout the entire research lifecycle. Through interactive lectures, discussions with guest speakers, and hands-on activities, participants explore key principles, methods, and applications of Open Science in research and education. Participants develop knowledge and practical skills to support Open Science practices in research planning and study design; data collection, management, and analysis; publishing research findings and educational resources; sharing research data and other outputs for reuse; and communicating research to the public and other stakeholders.</p>\n<p>Training dates: 2026-05-04 – 2026-05-07.</p>\n<p>Training website: <a href=\"https://scilifelab-training.github.io/open-science/2605/\">https://scilifelab-training.github.io/open-science/2605/</a></p>",
+  "description": "<p>This interdisciplinary course equips researchers with practical tools and strategies for integrating Open Science practices throughout the research lifecycle. The 2027 STEM edition focuses on the practices that matter most in science, technology, engineering and mathematics: planning and preregistering studies, managing and reusing research data, sharing code and software, choosing repositories, persistent identifiers and licences, and publishing results Open Access in the formats common in STEM. Through interactive lectures, discussions with guest speakers and hands-on activities, participants also explore intellectual property, citizen science, sharing research in the age of AI, new ways of assessing researchers, and communicating research to the public.</p>\n<p>Training dates: 2027-05-10 – 2027-05-13.</p>\n<p>Training website: <a href=\"https://scilifelab-training.github.io/open-science/2705/\">https://scilifelab-training.github.io/open-science/2705/</a></p>",
   "creators": [
     {
-      "name": "Rayner, David",
-      "affiliation": "SND",
-      "orcid": "0000-0003-0545-3634"
+      "name": "Rebernig-Hedman, Carolin",
+      "affiliation": "NBIS"
     },
     {
       "name": "Luijten, Ineke",
@@ -14,70 +13,43 @@
       "orcid": "0000-0001-5768-275X"
     },
     {
-      "name": "Kronander, Elin",
-      "affiliation": "NBIS",
-      "orcid": "0000-0003-0280-6318"
+      "name": "Rayner, David",
+      "affiliation": "SND",
+      "orcid": "0000-0003-0545-3634"
     }
   ],
   "contributors": [
     {
-      "name": "Ekman, Stefan",
-      "affiliation": "SND",
-      "orcid": "0000-0003-0902-5637",
-      "type": "ProjectLeader"
+      "name": "Bejai Ramachandra, Sarosh",
+      "affiliation": "SLU Holding",
+      "type": "ProjectMember"
     },
     {
-      "name": "Nylinder, Stephan",
+      "name": "Brückner, Till",
+      "affiliation": "Karolinska Institutet",
+      "orcid": "0000-0001-9346-3319",
+      "type": "ProjectMember"
+    },
+    {
+      "name": "Waesterberg Tomasson, Lotta",
+      "affiliation": "Vetenskap & Allmänhet",
+      "orcid": "0000-0001-9106-5843",
+      "type": "ProjectMember"
+    },
+    {
+      "name": "Kronander, Elin",
       "affiliation": "NBIS",
-      "orcid": "0000-0001-5199-7128",
+      "orcid": "0000-0003-0280-6318",
       "type": "ProjectMember"
     },
     {
-      "name": "Pettersson, Camilla",
-      "affiliation": "University of Gothenburg",
+      "name": "Mathias, Sonja",
+      "affiliation": "NBIS",
       "type": "ProjectMember"
     },
     {
-      "name": "von Feilitzen, Mattias",
-      "affiliation": "University of Gothenburg",
-      "type": "ProjectMember"
-    },
-    {
-      "name": "Engström, Karin",
-      "affiliation": "Lund University",
-      "orcid": "0000-0002-9227-5188",
-      "type": "ProjectMember"
-    },
-    {
-      "name": "Francke, Helena",
-      "affiliation": "University of Gothenburg",
-      "type": "ProjectMember"
-    },
-    {
-      "name": "Weissenbilder, Marcus",
-      "affiliation": "The SOM Institute",
-      "type": "ProjectMember"
-    },
-    {
-      "name": "Ekström, Tilda",
-      "affiliation": "The SOM Institute",
-      "type": "ProjectMember"
-    },
-    {
-      "name": "Tham, Arin",
-      "affiliation": "SND",
-      "type": "ProjectMember"
-    },
-    {
-      "name": "Nilsonne, Gustav",
-      "affiliation": "Karolinska Institutet / SND",
-      "orcid": "0000-0001-5273-0150",
-      "type": "ProjectMember"
-    },
-    {
-      "name": "Johansson, Karl-Magnus",
-      "affiliation": "Swedish National Archives",
-      "orcid": "0000-0002-4734-5060",
+      "name": "Halling, Sanja",
+      "affiliation": "Vetenskapsrådet",
       "type": "ProjectMember"
     },
     {
@@ -90,10 +62,13 @@
   "keywords": [
     "Open Science",
     "FAIR",
-    "Data reuse",
+    "Data sharing",
+    "Research software",
     "Open Access",
+    "Preregistration",
     "Citizen science",
-    "Science communication"
+    "Science communication",
+    "STEM"
   ],
   "subjects": [
     {
@@ -104,11 +79,11 @@
   ],
   "license": "cc-by-4.0",
   "access_right": "open",
-  "version": "2605",
+  "version": "2705",
   "language": "eng",
   "related_identifiers": [
     {
-      "identifier": "https://scilifelab-training.github.io/open-science/2605/",
+      "identifier": "https://scilifelab-training.github.io/open-science/2705/",
       "relation": "isSupplementedBy",
       "resource_type": "other"
     }
