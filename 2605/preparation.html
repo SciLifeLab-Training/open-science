@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.3.340">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Preparation</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./img/favicon.png" rel="icon" type="image/png">
+<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap.min.css" rel="stylesheet" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 20,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div id="quarto-search-results"></div>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content column-page" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Preparation</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+</header>
+
+<div class="course-shell">
+<div class="template-banner previous-instance-banner" data-instance="2605" hidden="">
+<p><strong>This is an older instance of this training.</strong> For the latest information, visit the newest training instance: <a href="#"><span data-current-label=""></span> →</a></p>
+</div>
+<script>
+(function () {
+  var banner = document.currentScript.previousElementSibling;
+  var slug = banner && banner.dataset.instance;
+  if (!slug || !window.fetch) {
+    return;
+  }
+
+  var path = window.location.pathname;
+  var position = path.indexOf("/" + slug + "/");
+  if (position < 0) {
+    return;
+  }
+
+  var root = window.location.origin + path.slice(0, position + 1);
+
+  fetch(root + "instances.json", { cache: "no-cache" })
+    .then(function (response) {
+      return response.ok ? response.json() : null;
+    })
+    .then(function (data) {
+      var instances = (data && data.instances) || [];
+      var self = instances.filter(function (item) {
+        return item.slug === slug;
+      })[0];
+      var current = instances.filter(function (item) {
+        return item.status === "current";
+      })[0];
+
+      if (!self || !current || self.status !== "previous") {
+        return;
+      }
+
+      var link = banner.querySelector("a");
+      link.href = new URL(current.url, root).href;
+      banner.querySelector("[data-current-label]").textContent = current.label;
+      banner.hidden = false;
+    })
+    .catch(function () {});
+})();
+</script>
+<div class="course-navbar">
+<div class="course-navbar-layout">
+<div class="course-navbar-content">
+<div class="course-navbar-title">
+<h1>
+Open Science in the Swedish context
+</h1>
+</div>
+<div class="course-navbar-menu">
+<div class="course-navbar-links">
+<a class="course-navbar-link" href="./index.html" data-page="index.qmd">Overview</a> <a class="course-navbar-link" href="./content/index.html" data-page="content/index.qmd">Content</a> <a class="course-navbar-link" href="./schedule.html" data-page="schedule.qmd">Schedule</a>
+<div class="course-navbar-dropdown">
+<button class="course-navbar-link course-navbar-dropdown-toggle" type="button" aria-haspopup="true">
+Information<i class="bi bi-chevron-down course-navbar-dropdown-icon"></i>
+</button>
+<div class="course-navbar-dropdown-menu">
+<p><a class="course-navbar-dropdown-link" href="./preparation.html" data-page="preparation.qmd">Preparation</a> <a class="course-navbar-dropdown-link" href="./practicalities.html" data-page="practicalities.qmd">Practicalities</a> <a class="course-navbar-dropdown-link" href="./team.html" data-page="team.qmd">Team</a> <a class="course-navbar-dropdown-link" href="./syllabus.html" data-page="syllabus.qmd">Syllabus</a></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="course-navbar-brand">
+<p><img src="img/scilifelab-logo-full-neg.png" alt="SciLifeLab" class="course-navbar-logo course-navbar-logo-full" style="height: 46px; width: auto;"> <img src="img/scilifelab-logo-neg.png" alt="" class="course-navbar-logo course-navbar-logo-symbol" style="height: 46px; width: auto;"></p>
+</div>
+</div>
+</div>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const currentPage =
+        window.location.pathname.split("/").pop() || "index.html";
+
+    document.querySelectorAll("[data-page]").forEach(function (link) {
+        const page = link.dataset.page;
+
+        if (!page) {
+            return;
+        }
+
+        const expectedPage = page.replace(".qmd", ".html");
+
+        if (expectedPage !== currentPage) {
+            return;
+        }
+
+        if (link.classList.contains("course-navbar-dropdown-link")) {
+            link.classList.add("course-navbar-dropdown-link-active");
+        } else {
+            link.classList.add("course-navbar-link-active");
+        }
+    });
+});
+</script>
+<script>
+(function () {
+  var training = "Open Science in the Swedish context";
+
+  function apply() {
+    var path = window.location.pathname;
+    if (path.slice(-1) === "/") {
+      path += "index.html";
+    }
+
+    // The navigation link whose page this is. The longest match wins,
+    // so content/index.html is not taken for the overview page.
+    var best = null;
+    document.querySelectorAll("[data-page]").forEach(function (link) {
+      var target = "/" + link.dataset.page.replace(/\.qmd$/, ".html");
+      if (path.slice(-target.length) === target &&
+          (!best || target.length > best.target.length)) {
+        best = { target: target, label: link.textContent.trim() };
+      }
+    });
+
+    var page;
+    if (best && best.target === "/index.html") {
+      page = "";
+    } else if (best) {
+      page = best.label;
+    } else {
+      page = document.title.split(" \u2013 ")[0].trim();
+    }
+
+    document.title = page && page !== training
+      ? page + " \u2013 " + training
+      : training;
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", apply);
+  } else {
+    apply();
+  }
+})();
+</script>
+<div class="course-preparation-header">
+<div class="course-preparation-header-main">
+<div class="course-page-label">
+Preparation
+</div>
+<h1 class="course-page-title">
+Prepare for the course
+</h1>
+<p class="course-page-intro course-page-intro-narrow">
+Three sessions have preparations to complete before the course. If you attend one of the parallel sessions, only prepare for the session you chose.
+</p>
+</div>
+<div class="course-page-contact">
+<div class="course-page-contact-icon">
+<i class="bi bi-envelope"></i>
+</div>
+<div class="course-page-contact-title">
+Questions about the course?
+</div>
+<p>
+Get in touch with the team.
+</p>
+<p><a class="course-text-link" href="mailto:david.rayner@gu.se">david.rayner@gu.se</a></p>
+</div>
+</div>
+<div class="course-preparation">
+<section class="course-preparation-section">
+<div class="course-preparation-box course-preparation-checklist">
+<div class="course-preparation-box-header">
+<i class="bi bi-check2-square course-preparation-box-icon"></i>
+<h3 class="course-preparation-box-title">
+Preparation checklist
+</h3>
+</div>
+<div class="course-preparation-box-body">
+<ul>
+<li>
+<label><input type="checkbox" class="course-preparation-checkbox"><span>Data Management Plans (Tue 5 May, 09:00): create a Life Science Login and a SciLifeLab DSW account</span></label>
+</li>
+<li>
+<label><input type="checkbox" class="course-preparation-checkbox"><span>CARE Principles (parallel session, Tue 5 May, 11:00): read the CARE Principles for Indigenous Data Governance</span></label>
+</li>
+<li>
+<label><input type="checkbox" class="course-preparation-checkbox"><span>Open Access – code and models (parallel session, Wed 6 May, 11:00): install Git and bring a laptop</span></label>
+</li>
+</ul>
+</div>
+</div>
+</section>
+<section class="course-preparation-section">
+<h2>
+Data Management Plans
+</h2>
+<div class="course-preparation-text">
+<p>
+This session, on Tuesday 5 May 2026 at 09:00, focuses on integrating Open Science practices early in the research process. Participants receive guidance on creating effective data management plans (DMPs), selecting open tools from the start, and understanding the key planning components of a DMP.
+</p>
+<p>
+If you have any questions about this session, contact Elin Kronander (elin.kronander@scilifelab.se) or Stephan Nylinder (stephan.nylinder@scilifelab.se).
+</p>
+</div>
+<div class="course-preparation-account-grid">
+<div class="course-preparation-box course-preparation-account">
+<div class="course-preparation-box-header">
+<i class="bi bi-person-badge course-preparation-box-icon"></i>
+<h3 class="course-preparation-box-title">
+Life Science Login
+</h3>
+</div>
+<div class="course-preparation-box-body">
+<div class="course-preparation-resource-description">
+<p>
+Life Science Login lets researchers use the credentials of their home organisation, or another identity such as Google or LinkedIn, to sign in to the data and services they need. You need it to sign in to SciLifeLab DSW.
+</p>
+</div>
+<div class="course-preparation-instructions">
+<h4>
+Instructions
+</h4>
+<ol>
+<li>
+Open the Life Science Login registration page (link below).
+</li>
+<li>
+Choose your home organisation, or if you cannot find it in the list, pick one of the supported commercial or community services, and log in with your credentials.
+</li>
+<li>
+Fill in the registration form. Review and accept the usage policy and click Submit.
+</li>
+<li>
+You receive an email with a verification link. It probably ends up in your spam or junk folder!
+</li>
+<li>
+Click the link in the email to verify your email address.
+</li>
+</ol>
+</div>
+<ul class="course-preparation-links">
+<li>
+<a class="course-text-link" href="https://signup.aai.lifescience-ri.eu/fed/registrar/?vo=lifescience" target="_blank" rel="noopener">Register for Life Science Login</a>
+</li>
+<li>
+<a class="course-text-link" href="https://lifescience-ri.eu/ls-login.html" target="_blank" rel="noopener">About Life Science Login (optional)</a>
+</li>
+</ul>
+</div>
+</div>
+<div class="course-preparation-box course-preparation-account">
+<div class="course-preparation-box-header">
+<i class="bi bi-person-badge course-preparation-box-icon"></i>
+<h3 class="course-preparation-box-title">
+SciLifeLab DSW
+</h3>
+</div>
+<div class="course-preparation-box-body">
+<div class="course-preparation-resource-description">
+<p>
+SciLifeLab DSW is an online service for creating data management plans from questionnaires, using the Data Stewardship Wizard (DSW).
+</p>
+</div>
+<div class="course-preparation-instructions">
+<h4>
+Instructions
+</h4>
+<p>
+Go to SciLifeLab DSW and log in with "Life Science IR (university)", using the Life Science Login you created above.
+</p>
+</div>
+<ul class="course-preparation-links">
+<li>
+<a class="course-text-link" href="https://dsw.scilifelab.se/" target="_blank" rel="noopener">SciLifeLab DSW</a>
+</li>
+<li>
+<a class="course-text-link" href="https://ds-wizard.org/" target="_blank" rel="noopener">About DSW (optional)</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section class="course-preparation-section">
+<h2>
+CARE Principles (parallel session)
+</h2>
+<div class="course-preparation-text">
+<p>
+This session, on Tuesday 5 May 2026 at 11:00, focuses on the CARE Principles for Indigenous Data Governance (Collective benefit, Authority to control, Responsibility, Ethics) and the guidance they provide on ethical and culturally responsive data management.
+</p>
+<p>
+If you have any questions about this session, contact David Rayner (david.rayner@snd.se) or Stefan Ekman (stefan.ekman@snd.se).
+</p>
+</div>
+<div class="course-preparation-box course-preparation-reading">
+<div class="course-preparation-box-header">
+<i class="bi bi-book course-preparation-box-icon"></i>
+<h3 class="course-preparation-box-title">
+CARE Principles for Indigenous Data Governance
+</h3>
+</div>
+<div class="course-preparation-box-body">
+<div class="course-preparation-resource-description">
+<p>
+The four principles that the session discusses.
+</p>
+</div>
+<div class="course-preparation-citations">
+<div class="course-preparation-citation">
+<p>
+</p><p><a href="https://www.rd-alliance.org/wp-content/uploads/2024/03/CARE20Principles20for20Indigenous20Data20Governance_OnePagers_FINAL20Sept2006202019.pdf" target="_blank" rel="noopener noreferrer"> Research Data Alliance International Indigenous Data Sovereignty Interest Group. (September 2019). CARE Principles for Indigenous Data Governance. The Global Indigenous Data Alliance.</a></p><a href="https://www.rd-alliance.org/wp-content/uploads/2024/03/CARE20Principles20for20Indigenous20Data20Governance_OnePagers_FINAL20Sept2006202019.pdf" target="_blank" rel="noopener noreferrer">
+</a>
+<p></p>
+</div>
+<div class="course-preparation-citation">
+<p>
+</p><p><a href="https://www.umu.se/en/feature/care-indigenous-rights-and-open-data/" target="_blank" rel="noopener noreferrer"> Optional: CARE: Indigenous rights and open data. Umeå University.</a></p><a href="https://www.umu.se/en/feature/care-indigenous-rights-and-open-data/" target="_blank" rel="noopener noreferrer">
+</a>
+<p></p>
+</div>
+</div>
+<div class="course-preparation-prompt">
+<div class="course-preparation-prompt-title">
+<p><i class="bi bi-question-circle"></i> Reflection prompt</p>
+</div>
+<p>
+We begin the discussion with the question: which of the four principles attracted your attention the most, and why?
+</p>
+</div>
+</div>
+</div>
+</section>
+<section class="course-preparation-section">
+<h2>
+Open Access – code and models (parallel session)
+</h2>
+<div class="course-preparation-text">
+<p>
+This session, on Wednesday 6 May 2026 at 11:00, introduces the essentials of Open Access for code and models. It includes a short practical exercise on Git and a brief exercise on writing a README file. No prior experience of Git or programming is required.
+</p>
+<p>
+If you have any questions about this session, contact Karin Engström (karin.engstrom@med.lu.se).
+</p>
+</div>
+<div class="course-preparation-software-grid">
+<div class="course-preparation-box course-preparation-software">
+<div class="course-preparation-box-header">
+<i class="bi bi-download course-preparation-box-icon"></i>
+<h3 class="course-preparation-box-title">
+Git
+</h3>
+</div>
+<div class="course-preparation-box-body">
+<div class="course-preparation-resource-description">
+<p>
+Version control software, used in the hands-on exercises.
+</p>
+</div>
+<div class="course-preparation-instructions">
+<h4>
+Instructions
+</h4>
+<p>
+Install Git before the session, using the official installation page or the page for your operating system. If you are not able to install Git before the session, you can still attend, follow the demonstration, or work together with another participant.
+</p>
+</div>
+<ul class="course-preparation-links">
+<li>
+<a class="course-text-link" href="https://git-scm.com/install" target="_blank" rel="noopener">Git download and installation</a>
+</li>
+<li>
+<a class="course-text-link" href="https://docs.github.com/articles/set-up-git" target="_blank" rel="noopener">Set up Git (GitHub guide)</a>
+</li>
+<li>
+<a class="course-text-link" href="https://git-scm.com/download/win" target="_blank" rel="noopener">Windows</a>
+</li>
+<li>
+<a class="course-text-link" href="https://git-scm.com/download/mac" target="_blank" rel="noopener">macOS</a>
+</li>
+<li>
+<a class="course-text-link" href="https://git-scm.com/download/linux" target="_blank" rel="noopener">Linux</a>
+</li>
+</ul>
+</div>
+</div>
+<div class="course-preparation-box course-preparation-software">
+<div class="course-preparation-box-header">
+<i class="bi bi-download course-preparation-box-icon"></i>
+<h3 class="course-preparation-box-title">
+A text or code editor (optional)
+</h3>
+</div>
+<div class="course-preparation-box-body">
+<div class="course-preparation-resource-description">
+<p>
+Helpful, though not strictly required: a plain text editor or code editor, such as VS Code or Notepad++.
+</p>
+</div>
+<ul class="course-preparation-links">
+<li>
+<a class="course-text-link" href="https://code.visualstudio.com/" target="_blank" rel="noopener">VS Code</a>
+</li>
+<li>
+<a class="course-text-link" href="https://notepad-plus-plus.org/" target="_blank" rel="noopener">Notepad++</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="course-preparation-callout course-preparation-callout-important">
+<div class="course-preparation-callout-title">
+<p><i class="bi bi-info-circle course-preparation-callout-icon"></i> Bring a laptop</p>
+</div>
+<div class="course-preparation-callout-content">
+<p>
+Please bring a laptop to this session.
+</p>
+</div>
+</div>
+</section>
+</div>
+<div class="landing-footer">
+<div class="landing-footer__meta">
+<p>
+By SND, SciLifeLab Training Hub and NBIS. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+</p>
+<p>
+This website was built using the <a href="https://github.com/SciLifeLab-Training/scilifelab-training-template">SciLifeLab Training Webpage Template</a> and is hosted on GitHub Pages.
+</p>
+</div>
+<div class="landing-footer__actions">
+<a href="https://github.com/SciLifeLab-Training/open-science" class="landing-footer__image-link"><img src="img/github-neg.png" alt="GitHub repository" class="landing-footer__image"></a>
+</div>
+</div>
+</div>
+
+
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button', {
+    text: function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+  });
+  clipboard.on('success', function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  });
+  function tippyHover(el, contentFn) {
+    const config = {
+      allowHTML: true,
+      content: contentFn,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start'
+    };
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      return note.innerHTML;
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+</div> <!-- /content -->
+
+
+
+</body></html>
