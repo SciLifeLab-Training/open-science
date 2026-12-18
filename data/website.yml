@@ -9,7 +9,7 @@ website:
       height: 56
       primary: true
   labels:
-    hero_view_current_label: Take me to the May 2026 instance
+    hero_view_current_label: Take me to the 2027 instance
     hero_registration_open_label: Register now
     instances_band_title: All training instances
   instances_band:

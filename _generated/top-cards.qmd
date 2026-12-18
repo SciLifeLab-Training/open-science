@@ -1,0 +1,66 @@
+:::{.cards-grid .cards-grid--top}
+:::{.info-card .info-card--course-content}
+<div class="info-card__header">
+  <span class="info-card__icon" aria-hidden="true">
+    <img src="img/icons/book-stack.svg" alt="" class="info-card__icon-img">
+  </span>
+  <h2 class="info-card__heading">Training content</h2>
+</div>
+
+:::{.card-copy}
+Sweden has committed itself to implement Open Science in its higher education, with clear paths mapped by SUHF's 'Färdplan för öppen vetenskap' (2021) and KB's 'Nationella riktlinjer för öppen vetenskap' (2024). This nationally offered course equips researchers and academics across all disciplines with practical tools and strategies to implement Open Science practices throughout the research lifecycle: planning and study design; data collection, management and analysis; publishing research findings and educational resources; sharing research data and other outputs for reuse; and communicating research to the public and other stakeholders. Participants learn through interactive lectures, discussions with guest speakers, and hands-on activities.
+:::
+:::
+
+:::{.info-card .info-card--learning-outcomes}
+<div class="info-card__header">
+  <span class="info-card__icon" aria-hidden="true">
+    <img src="img/icons/target.svg" alt="" class="info-card__icon-img">
+  </span>
+  <h2 class="info-card__heading">Learning outcomes</h2>
+</div>
+
+:::{.card-copy}
+1. Explain what Open Science is, and discuss the benefits and challenges that come with its implementation, specifically in the Swedish context
+2. Describe the most common Open Science practices throughout every step of the research project lifecycle
+3. Implement Open Science practices into their own workflow
+:::
+:::
+
+:::{.info-card .info-card--keywords}
+<div class="info-card__header">
+  <span class="info-card__icon" aria-hidden="true">
+    <img src="img/icons/tag.svg" alt="" class="info-card__icon-img">
+  </span>
+  <h2 class="info-card__heading">Keywords</h2>
+</div>
+
+:::{.card-copy}
+- Open Science
+- FAIR
+- Open Access
+- Data reuse
+- Citizen science
+- Science communication
+:::
+:::
+
+:::{.info-card .info-card--topics-covered}
+<div class="info-card__header">
+  <span class="info-card__icon" aria-hidden="true">
+    <img src="img/icons/lightbulb.svg" alt="" class="info-card__icon-img">
+  </span>
+  <h2 class="info-card__heading">Topics covered</h2>
+</div>
+
+:::{.card-copy}
+- Open Science in Sweden
+- Data management plans
+- Open Access publishing
+- Repositories, metadata, DOIs and licensing
+- Sensitive data
+- Researcher evaluation
+- Science communication and citizen science
+:::
+:::
+:::

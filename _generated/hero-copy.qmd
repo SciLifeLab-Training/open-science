@@ -1,0 +1,7 @@
+:::{.hero__title}
+Open Science in the Swedish context
+:::
+
+:::{.hero__subtitle}
+Implementing Open Science practices in every step of the research project lifecycle.
+:::

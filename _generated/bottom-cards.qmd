@@ -1,0 +1,29 @@
+:::{.cards-grid .cards-grid--bottom}
+:::{.info-card .info-card--founders}
+<div class="info-card__header">
+  <span class="info-card__icon" aria-hidden="true">
+    <img src="img/icons/person.svg" alt="" class="info-card__icon-img">
+  </span>
+  <h2 class="info-card__heading">Founders</h2>
+</div>
+
+:::{.people-list}
+- <a class="person-orcid-link" href="https://orcid.org/0000-0001-5768-275X" target="_blank" rel="noopener" title="ORCID profile of Ineke Luijten">Ineke Luijten</a>
+- <a class="person-orcid-link" href="https://orcid.org/0000-0003-0280-6318" target="_blank" rel="noopener" title="ORCID profile of Elin Kronander">Elin Kronander</a>
+- <a class="person-orcid-link" href="https://orcid.org/0000-0003-0545-3634" target="_blank" rel="noopener" title="ORCID profile of David Rayner">David Rayner</a>
+:::
+:::
+
+:::{.info-card .info-card--contributors}
+<div class="info-card__header">
+  <span class="info-card__icon" aria-hidden="true">
+    <img src="img/icons/group.svg" alt="" class="info-card__icon-img">
+  </span>
+  <h2 class="info-card__heading">Contributors</h2>
+</div>
+
+:::{.people-list}
+- <a class="person-orcid-link" href="https://orcid.org/0000-0003-0902-5637" target="_blank" rel="noopener" title="ORCID profile of Stefan Ekman">Stefan Ekman</a>
+:::
+:::
+:::

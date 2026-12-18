@@ -1,0 +1,9 @@
+::: {.section-title .instances-band__title}
+All training instances
+:::
+
+::: {.instance-grid .instance-grid--band}
+- [May 2027](<./2705/>){.instance-pill .instance-pill--current}
+- [May 2026](<./2605/>){.instance-pill}
+- [May 2025](<./2505/>){.instance-pill}
+:::
