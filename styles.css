@@ -188,7 +188,9 @@ body {
 /* Define the two-column grid used to arrange the navbar content. */
 .course-navbar-layout {
     display: grid;
-    grid-template-columns: 1fr auto;
+    /* minmax(0, 1fr): the title may shrink and wrap, so the logos never
+       get pushed off the edge. */
+    grid-template-columns: minmax(0, 1fr) auto;
     grid-template-rows: auto auto;
     padding: 1rem var(--course-content-padding);
 }
@@ -220,7 +222,8 @@ body {
     flex-wrap: nowrap;
     align-items: center;
     justify-content: flex-end;
-    gap: 1rem;
+    gap: 2rem;
+    min-width: 0;
 }
 
 /* Prevent Quarto-generated paragraphs from affecting the logo layout. */
@@ -234,6 +237,9 @@ body {
     width: auto;
     object-fit: contain;
     flex: 0 0 auto;
+    /* Scale the logos down smoothly on narrower screens, so a row of
+       several logos keeps fitting next to the title. */
+    max-height: clamp(28px, 3.6vw, 46px);
 }
 
 .course-navbar .course-navbar-logo-symbol {
@@ -498,7 +504,7 @@ body {
     width: auto;
     max-width: none;
     margin-left: auto;
-
+    margin-top: 2rem;   /* moves the image down */
 }
 
 /* Control the welcome graphic overflow on smaller screens. */
@@ -3481,4 +3487,12 @@ INFORMATION PAGES - SHARED STYLES
 
 #quarto-document-content iframe {
     max-width: 100%;
+}
+
+
+/* Navbar logos: less space between them on small screens. */
+@media (max-width: 750px) {
+    .course-navbar .course-navbar-brand {
+        gap: 1.25rem;
+    }
 }

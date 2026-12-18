@@ -1,8 +1,8 @@
 practicalities:
 
   intro: >
-    Practical information about the course venue in Uppsala. More details,
-    such as the room and what the course fee includes, will be added closer
+    Practical information about the course. More details,
+    such as the room and tips for transport and accommodation, will be added closer
     to the course.
 
   venue:
@@ -13,14 +13,21 @@ practicalities:
       Sweden
     room: ""
     instructions: ""
-    map_url: ""
+    map_url: "https://www.openstreetmap.org/?mlat=59.841853&mlon=17.634510#map=17/59.841853/17.634510"
+
+
+  food:
+    description: >
+      Lunch and morning/afternoon fika are provided during the
+      training.
+
+    dietary_information: >
+      Please provide information about dietary requirements, allergies,
+      or special dietary needs in the form send out after confirmation of participation.
+
 
   additional:
     - title: "What to bring"
       content: >
         Please bring a laptop.
 
-    - title: "Credits"
-      content: >
-        Suggested course credits: 2 hp. After completing the course, you apply
-        to your university department for formal credit approval.

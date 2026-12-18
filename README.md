@@ -3,7 +3,7 @@
 
 [![Licence](https://img.shields.io/badge/licence-CC_BY_4.0-blue)](https://creativecommons.org/licenses/by/4.0/)
 
-*STEM edition: sharing data, software and research results openly in science, technology, engineering and mathematics.*
+*2027 STEM edition*
 
 This interdisciplinary course equips researchers with practical tools and strategies for integrating Open Science practices throughout the research lifecycle. The 2027 STEM edition focuses on the practices that matter most in science, technology, engineering and mathematics: planning and preregistering studies, managing and reusing research data, sharing code and software, choosing repositories, persistent identifiers and licences, and publishing results Open Access in the formats common in STEM. Through interactive lectures, discussions with guest speakers and hands-on activities, participants also explore intellectual property, citizen science, sharing research in the age of AI, new ways of assessing researchers, and communicating research to the public.
 <!-- /generated:header -->
@@ -72,14 +72,14 @@ format and assessment of this instance.
 
 | Name | Role | Author | ORCID | Affiliation |
 |------|------|--------|-------|-------------|
-| Carolin Rebernig-Hedman | Training lead | Yes |  | NBIS |
+| Carolin Rebernig-Hedman | Training lead | Yes | [0000-0002-0364-7550](https://orcid.org/0000-0002-0364-7550) | NBIS |
 | Ineke Luijten | Training lead | Yes | [0000-0001-5768-275X](https://orcid.org/0000-0001-5768-275X) | SciLifeLab Training Hub |
 | David Rayner | Training lead | Yes | [0000-0003-0545-3634](https://orcid.org/0000-0003-0545-3634) | SND |
 | Sarosh Bejai Ramachandra | Instructor | No |  | SLU Holding |
 | Till Brückner | Instructor | No | [0000-0001-9346-3319](https://orcid.org/0000-0001-9346-3319) | Karolinska Institutet |
 | Lotta Waesterberg Tomasson | Instructor | No | [0000-0001-9106-5843](https://orcid.org/0000-0001-9106-5843) | Vetenskap & Allmänhet |
 | Elin Kronander | Instructor | No | [0000-0003-0280-6318](https://orcid.org/0000-0003-0280-6318) | NBIS |
-| Sonja Mathias | Instructor | No |  | NBIS |
+| Sonja Mathias | Instructor | No | [0000-0003-3682-7715](https://orcid.org/0000-0003-3682-7715) | SciLifeLab Data Centre |
 | Sanja Halling | Instructor | No |  | Vetenskapsrådet |
 | Karin Westin Tikkanen | Instructor | No | [0000-0002-9101-0479](https://orcid.org/0000-0002-9101-0479) | SND / University of Gothenburg |
 

@@ -35,10 +35,15 @@ def render_navbar_brand(website, content_page=False):
         else:
             image_source = f'src="{src}"'
 
-        # The primary logo gets a compact mobile variant.
-        if logo.get("primary", False):
+        # A logo can have a compact variant for small screens, set with
+        # compact_src in data/website.yml. The standard SciLifeLab logo uses
+        # the SciLifeLab symbol by default. Other logos are shown as they are.
+        compact_src = logo.get("compact_src")
+        if not compact_src and logo["src"] == "img/scilifelab-logo-full-neg.png":
             compact_src = "img/scilifelab-logo-neg.png"
-            compact_src = escape(compact_src, quote=True)
+
+        if compact_src:
+            compact_src = escape(str(compact_src), quote=True)
 
             if content_page:
                 compact_image_source = (

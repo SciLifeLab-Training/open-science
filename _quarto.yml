@@ -6,7 +6,7 @@ project:
   render:
     - index.qmd
     - schedule.qmd
-    - content/
+    - content/index.qmd   # change back to content/ to publish all content pages
     - syllabus.qmd
     - team.qmd
     - practicalities.qmd

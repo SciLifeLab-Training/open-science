@@ -5,21 +5,20 @@ team:
 
   members:
 
-    # TODO: add job title, email, bio, ORCID and photo.
     - given_names: "Carolin"
       family_names: "Rebernig-Hedman"
       roles:
         - Training lead
-      job_title: ""
+      job_title: "Data Steward"
       affiliation: "NBIS"
-      email: ""
-      course_contact: false
-      bio: ""
-      orcid: ""
-      linkedin: ""
-      github: ""
+      email: "carolin.rebernig@scilifelab.se"
+      course_contact: true
+      bio: "Carolin works as a data steward at NBIS, focusing on FAIR data management of human data, and is involved in FEGA Sweden. She also contributes to European projects that aim to make human data shareable across Europe, such as the Genome of Europe."
+      orcid: "https://orcid.org/0000-0002-0364-7550"
+      linkedin: "https://www.linkedin.com/in/carolin-anna-rebernig-hedman-281a746a/"
+      github: "https://github.com/carolinrebernig"
       website: ""
-      image: ""
+      image: "img/photos/CarolinRebernigHedman.jpeg"
       citation_author: true
 
     - given_names: "Ineke"
@@ -46,7 +45,7 @@ team:
       job_title: "Training Coordinator"
       affiliation: "SND"
       email: "david.rayner@gu.se"
-      course_contact: false
+      course_contact: true
       bio: >
         David coordinates education ventures for the Swedish National Data service. He liaises with researchers and domain specialists to identify new functionality and training needs.
       orcid: "https://orcid.org/0000-0003-0545-3634"
@@ -61,16 +60,16 @@ team:
       family_names: "Bejai Ramachandra"
       roles:
         - Instructor
-      job_title: ""
+      job_title: "Innovation and Business Advisor"
       affiliation: "SLU Holding"
       email: ""
       course_contact: false
       bio: ""
       orcid: ""
-      linkedin: ""
+      linkedin: "https://www.linkedin.com/in/sarosh-bejai-ramachandra-phd-43828991/"
       github: ""
-      website: ""
-      image: ""
+      website: "https://sluholding.se"
+      image: "img/photos/SaroshBejai.jpeg"
       citation_author: false
 
     - given_names: "Till"
@@ -129,16 +128,16 @@ team:
       family_names: "Mathias"
       roles:
         - Instructor
-      job_title: ""
-      affiliation: "NBIS"
-      email: ""
+      job_title: "Systems developer"
+      affiliation: "SciLifeLab Data Centre"
+      email: "sonja.mathias@scilifelab.uu.se"
       course_contact: false
       bio: ""
-      orcid: ""
-      linkedin: ""
+      orcid: "https://orcid.org/0000-0003-3682-7715"
+      linkedin: "https://www.linkedin.com/in/somathias/"
       github: ""
       website: ""
-      image: ""
+      image: "img/photos/SonjaMathias.jpeg"
       citation_author: false
 
     # TODO: add job title, email, bio, ORCID and photo.
@@ -146,16 +145,16 @@ team:
       family_names: "Halling"
       roles:
         - Instructor
-      job_title: ""
+      job_title: "Senior Research Officer"
       affiliation: "Vetenskapsrådet"
       email: ""
       course_contact: false
       bio: ""
       orcid: ""
-      linkedin: ""
+      linkedin: "https://www.linkedin.com/in/sanja-halling-95682981/"
       github: ""
       website: ""
-      image: ""
+      image: "img/photos/SanjaHalling.jpg"
       citation_author: false
 
     - given_names: "Karin"

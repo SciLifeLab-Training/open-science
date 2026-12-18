@@ -8,17 +8,31 @@ website:
   previous_instance_banner: true
   navbar:
     logos:
-    - src: img/scilifelab-logo-full-neg.png
+    - src: img/nbis-neg.png
+      alt: nbis
+      height: 30
+      primary: true
+    - src: img/scilifelab-logo-neg.png
       alt: SciLifeLab
       height: 46
-      primary: true
+      primary: false
+    - src: img/snd-logo-neg.png
+      alt: SND
+      height: 46
+      primary: false
   welcome:
-    title: 'Open Science in the Swedish context 2027: STEM edition'
-    text: Welcome to the 2027 instance of 'Open Science in the Swedish context', four days
-      at BMC in Uppsala. This year's STEM edition focuses on sharing data and software, and
-      on publishing in the formats used in science, technology, engineering and mathematics.
-      On this website you find the schedule, the session materials, what to prepare, and practical
-      information.
+    title: '2027 STEM edition'
+    text: Welcome to the 2027 edition of *Open Science in the Swedish context*!
+      In this course, you will learn how to put Open Science
+      into practice at every stage of a research project, from planning and
+      data management to publishing and communicating your results. This
+      year's STEM edition gives special attention to the questions that matter
+      most in science, technology, engineering and mathematics, including sharing data
+      and research software, intellectual property, and sharing research in
+      the age of AI.
+    image:
+      src: img/welcome-graphic.svg
+      alt: The research workflow as a cycle, from Plan & Design to Evaluate & Build
   registration:
     enabled: false
   pages:
@@ -67,16 +81,17 @@ website:
       image: img/github-neg.png
       alt: GitHub repository
 content:
-  sections:
-  - id: day-1
-    label: Day 1
-    title: 'Monday 10 May: introduction and intellectual property'
-  - id: day-2
-    label: Day 2
-    title: 'Tuesday 11 May: plan & design, collect & analyse'
-  - id: day-3
-    label: Day 3
-    title: 'Wednesday 12 May: publish & spread, access & reuse'
-  - id: day-4
-    label: Day 4
-    title: 'Thursday 13 May: evaluate & build, communicate & involve'
+  sections: []
+  # - id: day-1
+  #   label: Day 1
+  #   title: 'Monday 10 May: introduction and intellectual property'
+  # - id: day-2
+  #   label: Day 2
+  #   title: 'Tuesday 11 May: plan & design, collect & analyse'
+  # - id: day-3
+  #   label: Day 3
+  #   title: 'Wednesday 12 May: publish & spread, access & reuse'
+  # - id: day-4
+  #   label: Day 4
+  #   title: 'Thursday 13 May: evaluate & build, communicate & involve'
+

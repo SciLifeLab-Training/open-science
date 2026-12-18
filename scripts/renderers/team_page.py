@@ -7,8 +7,8 @@ def render_team_page(team):
 
     role_sections = [
         (
-            "Lead",
-            "The course lead is responsible for the overall development, coordination, and delivery of the training.",
+            "Leads",
+            "The course leads are responsible for the overall development, coordination, and delivery of the training.",
             "Training lead",
             "course-team-grid-leads",
         ),

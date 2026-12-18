@@ -8,7 +8,7 @@ events:
     location: "BMC, Uppsala"
     people:
       - "Ineke Luijten"
-    content: "content/day-1/introduction-to-open-science.qmd"
+    content: ""   # content/day-1/introduction-to-open-science.qmd
 
   - title: "Coffee break"
     type: break
@@ -27,7 +27,7 @@ events:
     location: "BMC, Uppsala"
     people:
       - "Sarosh Bejai Ramachandra"
-    content: "content/day-1/open-science-and-intellectual-property.qmd"
+    content: ""  # content/day-1/open-science-and-intellectual-property.qmd
 
   - title: "Preregistration and registered reports"
     type: lecture
@@ -37,7 +37,7 @@ events:
     location: "BMC, Uppsala"
     people:
       - "Till Brückner"
-    content: "content/day-2/preregistration-and-registered-reports.qmd"
+    content: ""  #content/day-2/preregistration-and-registered-reports.qmd
 
   - title: "Coffee break"
     type: break
@@ -56,7 +56,7 @@ events:
     location: "BMC, Uppsala"
     people:
       - "Lotta Waesterberg Tomasson"
-    content: "content/day-2/citizen-science.qmd"
+    content: "" #content/day-2/citizen-science.qmd
 
   - title: "Lunch"
     type: lunch
@@ -75,7 +75,7 @@ events:
     location: "BMC, Uppsala"
     people:
       - "Carolin Rebernig-Hedman"
-    content: "content/day-2/data-management-plans.qmd"
+    content: ""  #content/day-2/data-management-plans.qmd
 
   - title: "Coffee break"
     type: break
@@ -94,9 +94,9 @@ events:
     location: "BMC, Uppsala"
     people:
       - "David Rayner"
-    content: "content/day-2/data-reuse.qmd"
+    content: ""  #content/day-2/data-reuse.qmd
 
-  - title: "Publishing and types of Open Access"
+  - title: "Open Access publishing"
     type: lecture
     group: "Day 3"
     start: 2027-05-12T09:00
@@ -104,7 +104,7 @@ events:
     location: "BMC, Uppsala"
     people:
       - "Ineke Luijten"
-    content: "content/day-3/publishing-and-types-of-open-access.qmd"
+    content: ""  #content/day-3/publishing-and-types-of-open-access.qmd
 
   - title: "Coffee break"
     type: break
@@ -123,7 +123,7 @@ events:
     location: "BMC, Uppsala"
     people:
       - "Sonja Mathias"
-    content: "content/day-3/publishing-code-and-software.qmd"
+    content: ""  #content/day-3/publishing-code-and-software.qmd
 
   - title: "Lunch"
     type: lunch
@@ -142,7 +142,7 @@ events:
     location: "BMC, Uppsala"
     people:
       - "Elin Kronander"
-    content: "content/day-3/repositories-dois-metadata-and-licences.qmd"
+    content: ""  #content/day-3/repositories-dois-metadata-and-licences.qmd
 
   - title: "Coffee break"
     type: break
@@ -154,23 +154,23 @@ events:
     content: ""
 
   - title: "Sharing research in the age of AI"
-    type: lecture
+    type: discussion
     group: "Day 3"
     start: 2027-05-12T15:00
     end: 2027-05-12T16:30
     location: "BMC, Uppsala"
     people: []
-    content: "content/day-3/sharing-research-in-the-age-of-ai.qmd"
+    content: ""  #content/day-3/sharing-research-in-the-age-of-ai.qmd
 
-  - title: "Merit assessment: CoARA and discussion"
-    type: discussion
+  - title: "Researcher assessment"
+    type: presentation
     group: "Day 4"
     start: 2027-05-13T09:00
     end: 2027-05-13T10:15
     location: "BMC, Uppsala"
     people:
       - "Sanja Halling"
-    content: "content/day-4/merit-assessment-and-coara.qmd"
+    content: ""  #content/day-4/merit-assessment-and-coara.qmd
 
   - title: "Coffee break"
     type: break
@@ -189,7 +189,7 @@ events:
     location: "BMC, Uppsala"
     people:
       - "Karin Westin Tikkanen"
-    content: "content/day-4/science-communication.qmd"
+    content: ""  #content/day-4/science-communication.qmd
 
   - title: "Lunch"
     type: lunch
@@ -208,4 +208,4 @@ events:
     location: "BMC, Uppsala"
     people:
       - "Karin Westin Tikkanen"
-    content: "content/day-4/grand-finale.qmd"
+    content: ""  #content/day-4/grand-finale.qmd

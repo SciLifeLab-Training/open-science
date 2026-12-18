@@ -8,6 +8,7 @@ authors:
 - family-names: Rebernig-Hedman
   given-names: Carolin
   affiliation: NBIS
+  orcid: https://orcid.org/0000-0002-0364-7550
 - family-names: Luijten
   given-names: Ineke
   affiliation: SciLifeLab Training Hub
@@ -17,11 +18,21 @@ authors:
   affiliation: SND
   orcid: https://orcid.org/0000-0003-0545-3634
 contact:
+- family-names: Rebernig-Hedman
+  given-names: Carolin
+  affiliation: NBIS
+  orcid: https://orcid.org/0000-0002-0364-7550
+  email: carolin.rebernig@scilifelab.se
 - family-names: Luijten
   given-names: Ineke
   affiliation: SciLifeLab Training Hub
   orcid: https://orcid.org/0000-0001-5768-275X
   email: ineke.luijten@scilifelab.se
+- family-names: Rayner
+  given-names: David
+  affiliation: SND
+  orcid: https://orcid.org/0000-0003-0545-3634
+  email: david.rayner@gu.se
 keywords:
 - Open Science
 - FAIR

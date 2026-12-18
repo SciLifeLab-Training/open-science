@@ -4,7 +4,7 @@ course:
   # See the template's README for what each field does.
 
   title: "Open Science in the Swedish context"
-  subtitle: "STEM edition: sharing data, software and research results openly in science, technology, engineering and mathematics."
+  subtitle: "2027 STEM edition"
   description: >
     This interdisciplinary course equips researchers with practical tools and
     strategies for integrating Open Science practices throughout the research
@@ -74,17 +74,21 @@ course:
       on 13 May.
 
   organizers:
-    - "NBIS"
-    - "SND"
-    - "SciLifeLab Training Hub"
+    - "National Bioinformatics Infrastructure Sweden"
+    - "Swedish National Data Service"
+    - "SciLifeLab"
 
   content_providers:
-    - "NBIS"
-    - "SND"
-    - "SciLifeLab Training Hub"
+    - "National Bioinformatics Infrastructure Sweden"
+    - "Swedish National Data Service"
+    - "SciLifeLab"
+    - "SLU Holding"
+    - "Vetenskap & Allmänhet"
+    - "Vetenskapsrådet"
+    - "Karolinska Institute"
 
   contact:
-    email: "ineke.luijten@scilifelab.se"
+    email: "carolin.rebernig@scilifelab.se"
 
   reuse:
     licence: "CC BY 4.0"

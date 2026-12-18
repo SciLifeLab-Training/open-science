@@ -5,7 +5,8 @@
   "creators": [
     {
       "name": "Rebernig-Hedman, Carolin",
-      "affiliation": "NBIS"
+      "affiliation": "NBIS",
+      "orcid": "0000-0002-0364-7550"
     },
     {
       "name": "Luijten, Ineke",
@@ -44,7 +45,8 @@
     },
     {
       "name": "Mathias, Sonja",
-      "affiliation": "NBIS",
+      "affiliation": "SciLifeLab Data Centre",
+      "orcid": "0000-0003-3682-7715",
       "type": "ProjectMember"
     },
     {
