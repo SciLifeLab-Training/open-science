@@ -6,10 +6,8 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="author" content="Ineke Luijten">
-<meta name="dcterms.date" content="2026-05-06">
 
-<title>Open Science in the Swedish context 2025 - Course syllabus</title>
+<title>Overview</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -26,28 +24,26 @@ ul.task-list li input[type="checkbox"] {
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="site_libs/quarto-nav/headroom.min.js"></script>
 <script src="site_libs/clipboard/clipboard.min.js"></script>
 <script src="site_libs/quarto-search/autocomplete.umd.js"></script>
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./img/favicon-32x32.png" rel="icon" type="image/png">
+<link href="./img/favicon.png" rel="icon" type="image/png">
 <script src="site_libs/quarto-html/quarto.js"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="site_libs/bootstrap/bootstrap.min.css" rel="stylesheet" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
-  "location": "navbar",
+  "location": "sidebar",
   "copy-button": false,
   "collapse-after": 3,
-  "panel-placement": "end",
-  "type": "overlay",
+  "panel-placement": "start",
+  "type": "textbox",
   "limit": 20,
   "language": {
     "search-no-results-text": "No results",
@@ -61,129 +57,337 @@ ul.task-list li input[type="checkbox"] {
     "search-submit-button-title": "Submit"
   }
 }</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org/",
+  "@type": "Course",
+  "@id": "https://scilifelab-training.github.io/open-science/#course",
+  "http://purl.org/dc/terms/conformsTo": {
+    "@id": "https://bioschemas.org/profiles/Course/1.0-RELEASE"
+  },
+  "name": "Open Science in the Swedish context",
+  "description": "In accordance with the international EUA Agenda for Open Science 2025, Sweden has committed itself to implement Open Science into its higher education by 2026, with clear paths mapped by SUHF's 'Färdplan för öppen vetenskap' (2021) and KB's 'Nationella riktlinjer för öppen vetenskap' (2024). The training 'Open Science in the Swedish context' is designed to equip academics across all disciplines with a range of tools needed to implement Open Science practices into every step of their research project lifecycle. In this interactive, hands-on course, participants learn about Open Science through interactive lectures, discussions with guest speakers, and practical assignments. Participants gain first-hand experience with implementing Open Science practices into experimental planning & design, data collection & analysis, sharing & disseminating research output, long-term data accessibility & re-use, and project & researcher evaluation.",
+  "keywords": "Open Science, Open Access, FAIR, Data reuse, Researcher evaluation, Citizen science, Science communication",
+  "about": [
+    {
+      "@type": "DefinedTerm",
+      "@id": "http://edamontology.org/topic_3071",
+      "name": "Data management",
+      "url": "http://edamontology.org/topic_3071",
+      "termCode": "topic_3071",
+      "inDefinedTermSet": "http://edamontology.org"
+    }
+  ],
+  "url": "https://scilifelab-training.github.io/open-science/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "educationalLevel": "Beginner / Intermediate",
+  "teaches": [
+    "Explain what Open Science is, and discuss the benefits and challenges that come with its implementation, specifically in the Swedish context",
+    "Describe the most common Open Science practices throughout every step of the research project lifecycle",
+    "Implement Open Science practices into their own workflow"
+  ],
+  "coursePrerequisites": [
+    "Basic computer knowledge",
+    "Participants need to bring a laptop"
+  ],
+  "audience": {
+    "@type": "Audience",
+    "audienceType": "This is a nationally offered course open to PhD students, postdocs, researchers, PIs and other employees at all Swedish universities who would like to implement Open Science practices into every step of their research projects."
+  },
+  "provider": [
+    {
+      "@type": "Organization",
+      "name": "SciLifeLab Training Hub"
+    },
+    {
+      "@type": "Organization",
+      "name": "NBIS"
+    },
+    {
+      "@type": "Organization",
+      "name": "SND"
+    }
+  ],
+  "creator": [
+    {
+      "@type": "Person",
+      "name": "Ineke Luijten",
+      "@id": "https://orcid.org/0000-0001-5768-275X",
+      "identifier": "https://orcid.org/0000-0001-5768-275X",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "SciLifeLab Training Hub"
+      }
+    },
+    {
+      "@type": "Person",
+      "name": "Elin Kronander",
+      "@id": "https://orcid.org/0000-0003-0280-6318",
+      "identifier": "https://orcid.org/0000-0003-0280-6318",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "NBIS"
+      }
+    },
+    {
+      "@type": "Person",
+      "name": "David Rayner",
+      "@id": "https://orcid.org/0000-0003-0545-3634",
+      "identifier": "https://orcid.org/0000-0003-0545-3634",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "SND"
+      }
+    }
+  ],
+  "hasCourseInstance": [
+    {
+      "@type": "CourseInstance",
+      "@id": "https://scilifelab-training.github.io/open-science/2505/#course-instance",
+      "http://purl.org/dc/terms/conformsTo": {
+        "@id": "https://bioschemas.org/profiles/CourseInstance/1.0-RELEASE"
+      },
+      "courseMode": "In-person",
+      "location": "SciLifeLab Solna, Stockholm",
+      "startDate": "2025-05-05",
+      "endDate": "2025-05-27",
+      "inLanguage": "en",
+      "instructor": [
+        {
+          "@type": "Person",
+          "name": "Ineke Luijten",
+          "@id": "https://orcid.org/0000-0001-5768-275X",
+          "identifier": "https://orcid.org/0000-0001-5768-275X",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "SciLifeLab Training Hub"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Elin Kronander",
+          "@id": "https://orcid.org/0000-0003-0280-6318",
+          "identifier": "https://orcid.org/0000-0003-0280-6318",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "NBIS"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "David Rayner",
+          "@id": "https://orcid.org/0000-0003-0545-3634",
+          "identifier": "https://orcid.org/0000-0003-0545-3634",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "SND"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Sabina Anderberg",
+          "@id": "https://orcid.org/0000-0002-3344-8130",
+          "identifier": "https://orcid.org/0000-0002-3344-8130",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "SUHF & Stockholm University"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Till Brückner",
+          "@id": "https://orcid.org/0000-0001-9346-3319",
+          "identifier": "https://orcid.org/0000-0001-9346-3319",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "Karolinska Institutet"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Jonas Åkerman",
+          "@id": "https://orcid.org/0000-0001-8852-5458",
+          "identifier": "https://orcid.org/0000-0001-8852-5458",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "Stockholm University"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Sara Belfrage",
+          "@id": "https://orcid.org/0000-0002-4152-9045",
+          "identifier": "https://orcid.org/0000-0002-4152-9045",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "Stockholm University"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Abeni Wickham",
+          "@id": "https://orcid.org/0000-0002-2106-0665",
+          "identifier": "https://orcid.org/0000-0002-2106-0665",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "SciFree"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Christopher Erdmann",
+          "@id": "https://orcid.org/0000-0003-2554-180X",
+          "identifier": "https://orcid.org/0000-0003-2554-180X",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "SciLifeLab Data Centre"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Sanna Isabel Ulfsparre",
+          "@id": "https://orcid.org/0000-0002-4474-8366",
+          "identifier": "https://orcid.org/0000-0002-4474-8366",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "Vetenskapsrådet"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Amanda Klein",
+          "@id": "https://orcid.org/0000-0003-3998-920X",
+          "identifier": "https://orcid.org/0000-0003-3998-920X",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "Vetenskapsrådet"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Erik Stattin",
+          "@id": "https://orcid.org/0000-0002-1520-2022",
+          "identifier": "https://orcid.org/0000-0002-1520-2022",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "Kungliga Biblioteket"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Karin Westin Tikkanen",
+          "@id": "https://orcid.org/0000-0002-9101-0479",
+          "identifier": "https://orcid.org/0000-0002-9101-0479",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "SND / University of Gothenburg"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Lotta Waesterberg Tomasson",
+          "@id": "https://orcid.org/0000-0001-9106-5843",
+          "identifier": "https://orcid.org/0000-0001-9106-5843",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "Vetenskap & Allmänhet"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Andreas Lundquist",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "Karolinska Institutet Innovations / Stockholm School of Entrepreneurship"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Richard Williams",
+          "@id": "https://orcid.org/0000-0003-0039-7450",
+          "identifier": "https://orcid.org/0000-0003-0039-7450",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "Technical University of Munich"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Sabina Leonelli",
+          "@id": "https://orcid.org/0000-0002-7815-6609",
+          "identifier": "https://orcid.org/0000-0002-7815-6609",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "Technical University of Munich"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Angeliki Adamaki",
+          "@id": "https://orcid.org/0000-0001-7070-8352",
+          "identifier": "https://orcid.org/0000-0001-7070-8352",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "Lund University"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Stefan Ekman",
+          "@id": "https://orcid.org/0000-0003-0902-5637",
+          "identifier": "https://orcid.org/0000-0003-0902-5637",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "SND"
+          }
+        }
+      ],
+      "organizer": [
+        {
+          "@type": "Organization",
+          "name": "SciLifeLab Training Hub"
+        },
+        {
+          "@type": "Organization",
+          "name": "NBIS"
+        },
+        {
+          "@type": "Organization",
+          "name": "SND"
+        }
+      ],
+      "url": "https://scilifelab-training.github.io/open-science/2505/"
+    }
+  ]
+}
+</script>
+<script src="js/schedule.js"></script>
 
 
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-sidebar floating nav-fixed">
+<body>
 
 <div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg navbar-dark ">
-      <div class="navbar-container container-fluid">
-      <div class="navbar-brand-container">
-    <a href="./index.html" class="navbar-brand navbar-brand-logo">
-    <img src="./img/SciLifeLab_Logotype_NEG.png" alt="" class="navbar-logo">
-    </a>
-    <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">Open Science in the Swedish context 2025</span>
-    </a>
-  </div>
-        <div class="quarto-navbar-tools ms-auto">
-</div>
-          <div id="quarto-search" class="" title="Search"></div>
-      </div> <!-- /container-fluid -->
-    </nav>
-  <nav class="quarto-secondary-nav">
-    <div class="container-fluid d-flex">
-      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar,#quarto-sidebar-glass" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
-        <i class="bi bi-layout-text-sidebar-reverse"></i>
-      </button>
-      <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./index.html">Course syllabus</a></li></ol></nav>
-      <a class="flex-grow-1" role="button" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar,#quarto-sidebar-glass" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
-      </a>
-      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
-        <i class="bi bi-search"></i>
-      </button>
-    </div>
-  </nav>
-</header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal sidebar-navigation floating overflow-auto">
-        <div class="mt-2 flex-shrink-0 align-items-center">
-        <div class="sidebar-search">
-        <div id="quarto-search" class="" title="Search"></div>
-        </div>
-        </div>
-    <div class="sidebar-menu-container"> 
-    <ul class="list-unstyled mt-1">
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./index.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">Course syllabus</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./Schedule.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Schedule</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./Instructors.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Instructors</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
- <span class="menu-text"><details><summary>Sessions</summary> <ul> <li><a href="./Session1.html">Open Science in Sweden</a></li> <li><a href="./Session2.html">Open Science in the project lifecycle - plan &amp; design</a></li> <li><a href="./Session3.html">Open Science in the project lifecycle - collect &amp; analyse</a></li> <li><a href="./Session4.html">Open Science in the project lifecycle - publish &amp; spread</a></li> <li><a href="./Session5.html">Open Science in the project lifecycle - access &amp; reuse</a></li> <li><a href="./Session6.html">Open Science in the project lifecycle - evaluate &amp; build</a></li> <li><a href="./Session7.html">Open Science in the project lifecycle - communicate &amp; involve</a></li> <li><a href="./Session8.html">The National Guidelines for Open Science</a></li> <li><a href="./Session9.html">Open Science and intellectual property rights</a></li> <li><a href="./Session10.html">The future of Open Science</a></li> </ul> </details></span>
-  </li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./Resources.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Resources</span></a>
-  </div>
-</li>
-    </ul>
-    </div>
-</nav>
-<div id="quarto-sidebar-glass" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar,#quarto-sidebar-glass"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#open-science-in-the-swedish-context-2026" id="toc-open-science-in-the-swedish-context-2026" class="nav-link active" data-scroll-target="#open-science-in-the-swedish-context-2026">Open Science in the Swedish context 2026:</a></li>
-  <li><a href="#course-website" id="toc-course-website" class="nav-link" data-scroll-target="#course-website">–&gt; Course website</a>
-  <ul class="collapse">
-  <li><a href="#course-content" id="toc-course-content" class="nav-link" data-scroll-target="#course-content">Course content</a></li>
-  <li><a href="#learning-objectives-and-learning-outcomes" id="toc-learning-objectives-and-learning-outcomes" class="nav-link" data-scroll-target="#learning-objectives-and-learning-outcomes">Learning Objectives and Learning Outcomes</a></li>
-  <li><a href="#target-audience-and-course-prerequisites" id="toc-target-audience-and-course-prerequisites" class="nav-link" data-scroll-target="#target-audience-and-course-prerequisites">Target audience and course prerequisites</a></li>
-  <li><a href="#forms-of-instruction-and-examination" id="toc-forms-of-instruction-and-examination" class="nav-link" data-scroll-target="#forms-of-instruction-and-examination">Forms of instruction and examination</a></li>
-  <li><a href="#additional-notes" id="toc-additional-notes" class="nav-link" data-scroll-target="#additional-notes">Additional notes</a></li>
-  </ul></li>
-  </ul>
-</nav>
-    </div>
+    
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content column-page" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Course syllabus</h1>
+<h1 class="title">Overview</h1>
 </div>
 
 
 
 <div class="quarto-title-meta">
 
-    <div>
-    <div class="quarto-title-meta-heading">Author</div>
-    <div class="quarto-title-meta-contents">
-             <p>Ineke Luijten </p>
-          </div>
-  </div>
     
-    <div>
-    <div class="quarto-title-meta-heading">Published</div>
-    <div class="quarto-title-meta-contents">
-      <p class="date">May 6, 2026</p>
-    </div>
-  </div>
   
     
   </div>
@@ -191,103 +395,395 @@ ul.task-list li input[type="checkbox"] {
 
 </header>
 
-<section id="open-science-in-the-swedish-context-2026" class="level1">
-<h1>Open Science in the Swedish context 2026:</h1>
-</section>
-<section id="course-website" class="level1">
-<h1>–&gt; <a href="https://scilifelab-training.github.io/open-science/2605/">Course website</a></h1>
-<div class="callout callout-style-default callout-warning callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
+<div class="course-shell">
+<div class="template-banner previous-instance-banner" data-instance="2505" hidden="">
+<p><strong>This is an older instance of this training.</strong> For the latest information, visit the newest training instance: <a href="#"><span data-current-label=""></span> →</a></p>
 </div>
-<div class="callout-title-container flex-fill">
-Open Science in the Swedish context 2025: About
+<script>
+(function () {
+  var banner = document.currentScript.previousElementSibling;
+  var slug = banner && banner.dataset.instance;
+  if (!slug || !window.fetch) {
+    return;
+  }
+
+  var path = window.location.pathname;
+  var position = path.indexOf("/" + slug + "/");
+  if (position < 0) {
+    return;
+  }
+
+  var root = window.location.origin + path.slice(0, position + 1);
+
+  fetch(root + "instances.json", { cache: "no-cache" })
+    .then(function (response) {
+      return response.ok ? response.json() : null;
+    })
+    .then(function (data) {
+      var instances = (data && data.instances) || [];
+      var self = instances.filter(function (item) {
+        return item.slug === slug;
+      })[0];
+      var current = instances.filter(function (item) {
+        return item.status === "current";
+      })[0];
+
+      if (!self || !current || self.status !== "previous") {
+        return;
+      }
+
+      var link = banner.querySelector("a");
+      link.href = new URL(current.url, root).href;
+      banner.querySelector("[data-current-label]").textContent = current.label;
+      banner.hidden = false;
+    })
+    .catch(function () {});
+})();
+</script>
+<div class="course-navbar">
+<div class="course-navbar-layout">
+<div class="course-navbar-content">
+<div class="course-navbar-title">
+<h1>
+Open Science in the Swedish context
+</h1>
+</div>
+<div class="course-navbar-menu">
+<div class="course-navbar-links">
+<a class="course-navbar-link" href="./index.html" data-page="index.qmd">Overview</a> <a class="course-navbar-link" href="./content/index.html" data-page="content/index.qmd">Content</a> <a class="course-navbar-link" href="./schedule.html" data-page="schedule.qmd">Schedule</a>
+<div class="course-navbar-dropdown">
+<button class="course-navbar-link course-navbar-dropdown-toggle" type="button" aria-haspopup="true">
+Information<i class="bi bi-chevron-down course-navbar-dropdown-icon"></i>
+</button>
+<div class="course-navbar-dropdown-menu">
+<p><a class="course-navbar-dropdown-link" href="./practicalities.html" data-page="practicalities.qmd">Practicalities</a> <a class="course-navbar-dropdown-link" href="./resources.html" data-page="resources.qmd">Resources</a> <a class="course-navbar-dropdown-link" href="./team.html" data-page="team.qmd">Team</a> <a class="course-navbar-dropdown-link" href="./syllabus.html" data-page="syllabus.qmd">Syllabus</a></p>
 </div>
 </div>
-<div class="callout-body-container callout-body">
-<p><strong>Organizers:</strong> SciLifeLab Training Hub, NBIS Training, SND training<br>
-<strong>First teaching instance:</strong> May 5-9 (in-person) &amp; May 27 (online), 2025<br>
-<strong>Location:</strong> SciLifeLab Solna, room Air&amp;Fire<br>
-<strong>Suggested number of credits:</strong> 2hp<br>
-<strong>Enrollment opens:</strong> November 25, 2024<br>
-<strong>Enrollment closes:</strong> February 28, 2025<br>
-<strong>Course fee:</strong> none</p>
-<p>Course leaders:</p>
-<ul>
-<li>Ineke Luijten (SciLifeLab Training Hub) <a href="https://orcid.org/0000-0001-5768-275X" rel="orcid"><img src="img/ORCID_Logomark.png" alt="" width="20" height="20"></a></li>
-<li>Elin Kronander (NBIS) <a href="https://orcid.org/0000-0003-0280-6318" rel="orcid"><img src="img/ORCID_Logomark.png" alt="" width="20" height="20"></a></li>
-<li>David Rayner (SND) <a href="https://orcid.org/0000-0003-0545-3634" rel="orcid"><img src="img/ORCID_Logomark.png" alt="" width="20" height="20"></a></li>
-</ul>
-<p>Course contact: ineke.luijten@scilifelab.se</p>
-<p><span style="font-size: 18px;"><strong>Course material: Full collection available <a href="https://figshare.scilifelab.se/collections/Open_Science_in_the_Swedish_Context/7890686">here</a>. DOI: 10.17044/scilifelab.c.7890686</strong>_</span></p>
-<!--
-**Registration is now closed** -->
 </div>
 </div>
-<section id="course-content" class="level2">
-<h2 class="anchored" data-anchor-id="course-content">Course content</h2>
-<p>In accordance with the international EUA Agenda for Open Science 2025, Sweden has now committed itself to implement Open Science into its higher education by 2026, with clear paths mapped by SUHFs ‘Färdplan för öppen vetenskap’ (2021), and KBs ‘Nationella riktlinjer för öppen vetenskap’ (2024).</p>
-<p>The training ‘Open Science in the Swedish context’ is designed to equip academics across all disciplines with a range of tools needed to implement Open Science practices into every step of their research project lifecycle. In this interactive, hands-on course, participants will learn about Open Science through interactive lectures, discussions with guest speakers, and practical assignments. Participants will gain first-hand experience with implementing Open Science practices into experimental planning &amp; design, data collection &amp; analysis, sharing &amp; disseminating research output, long-term data accessibility &amp; re-use, and project &amp; researcher evaluation.</p>
-<p>Completing this training will position participants as future leaders in the global shift towards more open and collaborative research practices, fostering a research environment where knowledge is freely exchanged and built upon.</p>
-<p>Topics covered include:</p>
-<ul>
-<li>Open Science: what’s in it for you?</li>
-<li>The state of Open Science in Sweden</li>
-<li>Eliminating publication bias: how to publish a registered report</li>
-<li>Data reuse with the help of data repositories</li>
-<li>Good research practice in Sweden</li>
-<li>New ways of academic publishing: Open Access and beyond</li>
-<li>Getting credit for all your research outputs: DOIs and licensing</li>
-<li>Advances in researcher evaluation: funder and institutional perspectives</li>
-<li>Science communication and citizen science</li>
-</ul>
+</div>
+<div class="course-navbar-brand">
+<p><img src="img/scilifelab-logo-full-neg.png" alt="SciLifeLab" class="course-navbar-logo course-navbar-logo-full" style="height: 46px; width: auto;"> <img src="img/scilifelab-logo-neg.png" alt="" class="course-navbar-logo course-navbar-logo-symbol" style="height: 46px; width: auto;"></p>
+</div>
+</div>
+</div>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const currentPage =
+        window.location.pathname.split("/").pop() || "index.html";
+
+    document.querySelectorAll("[data-page]").forEach(function (link) {
+        const page = link.dataset.page;
+
+        if (!page) {
+            return;
+        }
+
+        const expectedPage = page.replace(".qmd", ".html");
+
+        if (expectedPage !== currentPage) {
+            return;
+        }
+
+        if (link.classList.contains("course-navbar-dropdown-link")) {
+            link.classList.add("course-navbar-dropdown-link-active");
+        } else {
+            link.classList.add("course-navbar-link-active");
+        }
+    });
+});
+</script>
+<script>
+(function () {
+  var training = "Open Science in the Swedish context";
+
+  function apply() {
+    var path = window.location.pathname;
+    if (path.slice(-1) === "/") {
+      path += "index.html";
+    }
+
+    // The navigation link whose page this is. The longest match wins,
+    // so content/index.html is not taken for the overview page.
+    var best = null;
+    document.querySelectorAll("[data-page]").forEach(function (link) {
+      var target = "/" + link.dataset.page.replace(/\.qmd$/, ".html");
+      if (path.slice(-target.length) === target &&
+          (!best || target.length > best.target.length)) {
+        best = { target: target, label: link.textContent.trim() };
+      }
+    });
+
+    var page;
+    if (best && best.target === "/index.html") {
+      page = "";
+    } else if (best) {
+      page = best.label;
+    } else {
+      page = document.title.split(" \u2013 ")[0].trim();
+    }
+
+    document.title = page && page !== training
+      ? page + " \u2013 " + training
+      : training;
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", apply);
+  } else {
+    apply();
+  }
+})();
+</script>
+<div class="course-welcome">
+<div class="course-welcome-layout">
+<section id="open-science-in-the-swedish-context" class="level1 course-welcome-text">
+<h1>Open Science in the Swedish context</h1>
+<div class="course-welcome-meta">
+<p><span class="course-welcome-item"> <i class="bi bi-calendar2-event"></i> 05 May 2025 – 27 May 2025 </span></p>
+<p><span class="course-welcome-item"> <i class="bi bi-geo-alt"></i> SciLifeLab Solna, Stockholm </span></p>
+</div>
+<section id="open-science-in-the-swedish-context-2025" class="level2">
+<h2 data-anchor-id="open-science-in-the-swedish-context-2025">Open Science in the Swedish context 2025</h2>
+<p>Welcome to the May 2025 instance of ‘Open Science in the Swedish context’. Over five days at SciLifeLab Solna and one online session, we follow the research project lifecycle and look at the Open Science practices that fit each step. On this website you find the schedule, the slides and exercises of every session, the course team and further resources.</p>
 </section>
-<section id="learning-objectives-and-learning-outcomes" class="level2">
-<h2 class="anchored" data-anchor-id="learning-objectives-and-learning-outcomes">Learning Objectives and Learning Outcomes</h2>
-<section id="learning-objectives" class="level4">
-<h4 class="anchored" data-anchor-id="learning-objectives">Learning Objectives</h4>
-<p>This course is designed for participants to:</p>
-<ul>
-<li>Get acquainted with Open Science principles and how they will be implemented into Swedish academia within the coming years<br>
-</li>
-<li>Be able to execute every step of a research project according to Open Science principles</li>
-</ul>
 </section>
-<section id="learning-outcomes" class="level4">
-<h4 class="anchored" data-anchor-id="learning-outcomes">Learning Outcomes</h4>
-<p>Upon completion of this course, participants will be able to:</p>
-<ul>
-<li>Explain what Open Science is, and discuss the benefits and challenges that come with its implementation, specifically in the Swedish context</li>
-<li>Describe the most common Open Science practices throughout every step of the research project lifecycle</li>
-<li>Implement Open Science practices into their own workflow</li>
-</ul>
-</section>
-</section>
-<section id="target-audience-and-course-prerequisites" class="level2">
-<h2 class="anchored" data-anchor-id="target-audience-and-course-prerequisites">Target audience and course prerequisites</h2>
-<p><strong>Target audience:</strong> This is a nationally offered course open to PhD students, postdocs, researchers, PIs and other employees at all Swedish universities who would like to implement Open Science practices into every step of their research projects.<br>
-<strong>Course prerequisites:</strong> none<br>
-<strong>Level:</strong> beginner/intermediate</p>
-</section>
-<section id="forms-of-instruction-and-examination" class="level2">
-<h2 class="anchored" data-anchor-id="forms-of-instruction-and-examination">Forms of instruction and examination</h2>
-<p><strong>Forms of instruction:</strong> In-person (sessions 1-8), Online (session 9)<br>
-<strong>Forms of study:</strong> Interactive lectures, practical assignments, group activities, discussion seminars<br>
-<strong>Language:</strong> English<br>
-<strong>Examination:</strong> Active participation and a 3 min final presentation</p>
-</section>
-<section id="additional-notes" class="level2">
-<h2 class="anchored" data-anchor-id="additional-notes">Additional notes</h2>
-<ul>
-<li>This course is highly interactive and hence it is important that you, as a participant, actively contribute to all sessions and elements of the course.<br>
-</li>
-<li>Participants need to bring a laptop.</li>
-</ul>
+</div>
+</div>
+<div class="course-registration-switch" data-opening="2024-11-25" data-closing="2025-02-28">
+<div data-registration-state="before" hidden="">
+<div class="course-registration">
+<div class="course-registration-content">
+<div class="course-registration-title">
+<p>Registration opens soon</p>
+</div>
+<div class="course-registration-message">
+<p>Registration for this training opens on 25 November 2024.</p>
+</div>
+</div>
+</div>
+</div>
+<div data-registration-state="open" hidden="">
+<div class="course-registration">
+<div class="course-registration-content">
+<div class="course-registration-title">
+<p>Registration is open</p>
+</div>
+<div class="course-registration-deadline">
+Register by 28 February 2025.
+</div>
+<div class="course-registration-fee">
+Cost: 0 SEK
+</div>
+<div class="course-registration-note">
+There is no course fee.
+</div>
+</div>
+<p><a class="course-registration-button" href="https://docs.google.com/forms/d/e/1FAIpQLSc8qNaaBrPsM6BIHKiPCMNGeWQXzyjAp8mfC7sRk9oltbFJig/viewform"> Register for this training → </a></p>
+</div>
+</div>
+<div data-registration-state="closed">
+<div class="course-registration">
+<div class="course-registration-content">
+<div class="course-registration-title">
+<p>Registration is closed</p>
+</div>
+<div class="course-registration-message">
+<p>Registration for this training is now closed.</p>
+</div>
+<div class="course-registration-note">
+<p>For questions or more information, please contact the training team.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+(function () {
+  var banner = document.currentScript.previousElementSibling;
+  if (!banner || !banner.dataset.opening) {
+    return;
+  }
+
+  var now = new Date();
+  var today = [
+    now.getFullYear(),
+    String(now.getMonth() + 1).padStart(2, "0"),
+    String(now.getDate()).padStart(2, "0")
+  ].join("-");
+
+  var opening = banner.dataset.opening;
+  var closing = banner.dataset.closing;
+  var state =
+    today < opening ? "before" :
+    (!closing || today <= closing) ? "open" :
+    "closed";
+
+  banner.querySelectorAll("[data-registration-state]").forEach(function (part) {
+    part.hidden = part.dataset.registrationState !== state;
+  });
+})();
+</script>
+<div class="course-upcoming-section">
+<div class="course-section-label course-upcoming-label">
+<p>NEXT UP</p>
+</div>
+<div class="course-upcoming" data-events="[{&quot;title&quot;: &quot;Welcome&quot;, &quot;type&quot;: &quot;welcome&quot;, &quot;group&quot;: &quot;Day 1&quot;, &quot;start&quot;: &quot;2025-05-05T13:00:00&quot;, &quot;end&quot;: &quot;2025-05-05T13:15:00&quot;, &quot;location&quot;: &quot;SciLifeLab Solna&quot;, &quot;people&quot;: [&quot;Ineke Luijten&quot;], &quot;content&quot;: &quot;content/day-1/open-science-in-sweden.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Introduction to Open Science&quot;, &quot;type&quot;: &quot;lecture&quot;, &quot;group&quot;: &quot;Day 1&quot;, &quot;start&quot;: &quot;2025-05-05T13:15:00&quot;, &quot;end&quot;: &quot;2025-05-05T14:30:00&quot;, &quot;location&quot;: &quot;SciLifeLab Solna&quot;, &quot;people&quot;: [&quot;Ineke Luijten&quot;], &quot;content&quot;: &quot;content/day-1/open-science-in-sweden.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Coffee break&quot;, &quot;type&quot;: &quot;break&quot;, &quot;group&quot;: &quot;Day 1&quot;, &quot;start&quot;: &quot;2025-05-05T14:30:00&quot;, &quot;end&quot;: &quot;2025-05-05T15:00:00&quot;, &quot;location&quot;: &quot;&quot;, &quot;people&quot;: [], &quot;content&quot;: &quot;&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;The Roadmap for Open Science&quot;, &quot;type&quot;: &quot;lecture&quot;, &quot;group&quot;: &quot;Day 1&quot;, &quot;start&quot;: &quot;2025-05-05T15:00:00&quot;, &quot;end&quot;: &quot;2025-05-05T16:30:00&quot;, &quot;location&quot;: &quot;SciLifeLab Solna&quot;, &quot;people&quot;: [&quot;Sabina Anderberg&quot;], &quot;content&quot;: &quot;content/day-1/open-science-in-sweden.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Open Science in project planning &amp; design&quot;, &quot;type&quot;: &quot;lecture&quot;, &quot;group&quot;: &quot;Day 2&quot;, &quot;start&quot;: &quot;2025-05-06T09:00:00&quot;, &quot;end&quot;: &quot;2025-05-06T09:15:00&quot;, &quot;location&quot;: &quot;SciLifeLab Solna&quot;, &quot;people&quot;: [&quot;Ineke Luijten&quot;], &quot;content&quot;: &quot;content/day-2/plan-and-design.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Preregistration and registered reports&quot;, &quot;type&quot;: &quot;lecture&quot;, &quot;group&quot;: &quot;Day 2&quot;, &quot;start&quot;: &quot;2025-05-06T09:15:00&quot;, &quot;end&quot;: &quot;2025-05-06T10:15:00&quot;, &quot;location&quot;: &quot;SciLifeLab Solna&quot;, &quot;people&quot;: [&quot;Till Br\u00fcckner&quot;], &quot;content&quot;: &quot;content/day-2/plan-and-design.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Coffee break&quot;, &quot;type&quot;: &quot;break&quot;, &quot;group&quot;: &quot;Day 2&quot;, &quot;start&quot;: &quot;2025-05-06T10:15:00&quot;, &quot;end&quot;: &quot;2025-05-06T10:45:00&quot;, &quot;location&quot;: &quot;&quot;, &quot;people&quot;: [], &quot;content&quot;: &quot;&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Data management plans&quot;, &quot;type&quot;: &quot;workshop&quot;, &quot;group&quot;: &quot;Day 2&quot;, &quot;start&quot;: &quot;2025-05-06T10:45:00&quot;, &quot;end&quot;: &quot;2025-05-06T12:00:00&quot;, &quot;location&quot;: &quot;SciLifeLab Solna&quot;, &quot;people&quot;: [&quot;Elin Kronander&quot;], &quot;content&quot;: &quot;content/day-2/plan-and-design.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Lunch&quot;, &quot;type&quot;: &quot;lunch&quot;, &quot;group&quot;: &quot;Day 2&quot;, &quot;start&quot;: &quot;2025-05-06T12:00:00&quot;, &quot;end&quot;: &quot;2025-05-06T13:00:00&quot;, &quot;location&quot;: &quot;&quot;, &quot;people&quot;: [], &quot;content&quot;: &quot;&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Open Science in data collection &amp; analysis&quot;, &quot;type&quot;: &quot;lecture&quot;, &quot;group&quot;: &quot;Day 2&quot;, &quot;start&quot;: &quot;2025-05-06T13:00:00&quot;, &quot;end&quot;: &quot;2025-05-06T13:15:00&quot;, &quot;location&quot;: &quot;SciLifeLab Solna&quot;, &quot;people&quot;: [&quot;Ineke Luijten&quot;], &quot;content&quot;: &quot;content/day-2/collect-and-analyse.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Good research practice&quot;, &quot;type&quot;: &quot;lecture&quot;, &quot;group&quot;: &quot;Day 2&quot;, &quot;start&quot;: &quot;2025-05-06T13:15:00&quot;, &quot;end&quot;: &quot;2025-05-06T14:15:00&quot;, &quot;location&quot;: &quot;SciLifeLab Solna&quot;, &quot;people&quot;: [&quot;Jonas \u00c5kerman&quot;, &quot;Sara Belfrage&quot;], &quot;content&quot;: &quot;content/day-2/collect-and-analyse.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Coffee break&quot;, &quot;type&quot;: &quot;break&quot;, &quot;group&quot;: &quot;Day 2&quot;, &quot;start&quot;: &quot;2025-05-06T14:15:00&quot;, &quot;end&quot;: &quot;2025-05-06T14:45:00&quot;, &quot;location&quot;: &quot;&quot;, &quot;people&quot;: [], &quot;content&quot;: &quot;&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Data reuse&quot;, &quot;type&quot;: &quot;workshop&quot;, &quot;group&quot;: &quot;Day 2&quot;, &quot;start&quot;: &quot;2025-05-06T14:45:00&quot;, &quot;end&quot;: &quot;2025-05-06T16:30:00&quot;, &quot;location&quot;: &quot;SciLifeLab Solna&quot;, &quot;people&quot;: [&quot;David Rayner&quot;], &quot;content&quot;: &quot;content/day-2/collect-and-analyse.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Open Science in publishing: past and present&quot;, &quot;type&quot;: &quot;lecture&quot;, &quot;group&quot;: &quot;Day 3&quot;, &quot;start&quot;: &quot;2025-05-07T09:00:00&quot;, &quot;end&quot;: &quot;2025-05-07T09:45:00&quot;, &quot;location&quot;: &quot;SciLifeLab Solna&quot;, &quot;people&quot;: [&quot;Ineke Luijten&quot;], &quot;content&quot;: &quot;content/day-3/publish-and-spread.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Publishing sensitive data&quot;, &quot;type&quot;: &quot;lecture&quot;, &quot;group&quot;: &quot;Day 3&quot;, &quot;start&quot;: &quot;2025-05-07T09:45:00&quot;, &quot;end&quot;: &quot;2025-05-07T10:30:00&quot;, &quot;location&quot;: &quot;SciLifeLab Solna&quot;, &quot;people&quot;: [&quot;David Rayner&quot;], &quot;content&quot;: &quot;content/day-3/publish-and-spread.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Coffee break&quot;, &quot;type&quot;: &quot;break&quot;, &quot;group&quot;: &quot;Day 3&quot;, &quot;start&quot;: &quot;2025-05-07T10:30:00&quot;, &quot;end&quot;: &quot;2025-05-07T11:00:00&quot;, &quot;location&quot;: &quot;&quot;, &quot;people&quot;: [], &quot;content&quot;: &quot;&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;The future of publishing: SciFree&quot;, &quot;type&quot;: &quot;lecture&quot;, &quot;group&quot;: &quot;Day 3&quot;, &quot;start&quot;: &quot;2025-05-07T11:00:00&quot;, &quot;end&quot;: &quot;2025-05-07T12:00:00&quot;, &quot;location&quot;: &quot;SciLifeLab Solna&quot;, &quot;people&quot;: [&quot;Abeni Wickham&quot;], &quot;content&quot;: &quot;content/day-3/publish-and-spread.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Lunch&quot;, &quot;type&quot;: &quot;lunch&quot;, &quot;group&quot;: &quot;Day 3&quot;, &quot;start&quot;: &quot;2025-05-07T12:00:00&quot;, &quot;end&quot;: &quot;2025-05-07T13:00:00&quot;, &quot;location&quot;: &quot;&quot;, &quot;people&quot;: [], &quot;content&quot;: &quot;&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Open Science in data access and reuse&quot;, &quot;type&quot;: &quot;lecture&quot;, &quot;group&quot;: &quot;Day 3&quot;, &quot;start&quot;: &quot;2025-05-07T13:00:00&quot;, &quot;end&quot;: &quot;2025-05-07T13:15:00&quot;, &quot;location&quot;: &quot;SciLifeLab Solna&quot;, &quot;people&quot;: [&quot;Ineke Luijten&quot;], &quot;content&quot;: &quot;content/day-3/access-and-reuse.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Introduction to repositories and metadata&quot;, &quot;type&quot;: &quot;lecture&quot;, &quot;group&quot;: &quot;Day 3&quot;, &quot;start&quot;: &quot;2025-05-07T13:15:00&quot;, &quot;end&quot;: &quot;2025-05-07T14:10:00&quot;, &quot;location&quot;: &quot;SciLifeLab Solna&quot;, &quot;people&quot;: [&quot;Elin Kronander&quot;], &quot;content&quot;: &quot;content/day-3/access-and-reuse.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;DOIs&quot;, &quot;type&quot;: &quot;lecture&quot;, &quot;group&quot;: &quot;Day 3&quot;, &quot;start&quot;: &quot;2025-05-07T14:10:00&quot;, &quot;end&quot;: &quot;2025-05-07T14:30:00&quot;, &quot;location&quot;: &quot;SciLifeLab Solna&quot;, &quot;people&quot;: [&quot;Elin Kronander&quot;], &quot;content&quot;: &quot;content/day-3/access-and-reuse.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Coffee break&quot;, &quot;type&quot;: &quot;break&quot;, &quot;group&quot;: &quot;Day 3&quot;, &quot;start&quot;: &quot;2025-05-07T14:30:00&quot;, &quot;end&quot;: &quot;2025-05-07T15:00:00&quot;, &quot;location&quot;: &quot;&quot;, &quot;people&quot;: [], &quot;content&quot;: &quot;&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Licensing&quot;, &quot;type&quot;: &quot;lecture&quot;, &quot;group&quot;: &quot;Day 3&quot;, &quot;start&quot;: &quot;2025-05-07T15:00:00&quot;, &quot;end&quot;: &quot;2025-05-07T15:30:00&quot;, &quot;location&quot;: &quot;SciLifeLab Solna&quot;, &quot;people&quot;: [&quot;Elin Kronander&quot;], &quot;content&quot;: &quot;content/day-3/access-and-reuse.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Repositories and metadata in practice&quot;, &quot;type&quot;: &quot;practical&quot;, &quot;group&quot;: &quot;Day 3&quot;, &quot;start&quot;: &quot;2025-05-07T15:30:00&quot;, &quot;end&quot;: &quot;2025-05-07T16:30:00&quot;, &quot;location&quot;: &quot;SciLifeLab Solna&quot;, &quot;people&quot;: [&quot;Elin Kronander&quot;], &quot;content&quot;: &quot;content/day-3/access-and-reuse.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;The National Guidelines for Open Science&quot;, &quot;type&quot;: &quot;lecture&quot;, &quot;group&quot;: &quot;Day 4&quot;, &quot;start&quot;: &quot;2025-05-08T09:00:00&quot;, &quot;end&quot;: &quot;2025-05-08T10:30:00&quot;, &quot;location&quot;: &quot;Kungliga Biblioteket, Stockholm&quot;, &quot;people&quot;: [&quot;Erik Stattin&quot;], &quot;content&quot;: &quot;content/day-4/national-guidelines.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Coffee break&quot;, &quot;type&quot;: &quot;break&quot;, &quot;group&quot;: &quot;Day 4&quot;, &quot;start&quot;: &quot;2025-05-08T10:30:00&quot;, &quot;end&quot;: &quot;2025-05-08T11:00:00&quot;, &quot;location&quot;: &quot;&quot;, &quot;people&quot;: [], &quot;content&quot;: &quot;&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Presentation of KB and library collections&quot;, &quot;type&quot;: &quot;presentation&quot;, &quot;group&quot;: &quot;Day 4&quot;, &quot;start&quot;: &quot;2025-05-08T11:00:00&quot;, &quot;end&quot;: &quot;2025-05-08T12:00:00&quot;, &quot;location&quot;: &quot;Kungliga Biblioteket, Stockholm&quot;, &quot;people&quot;: [&quot;Erik Stattin&quot;], &quot;content&quot;: &quot;content/day-4/national-guidelines.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Lunch&quot;, &quot;type&quot;: &quot;lunch&quot;, &quot;group&quot;: &quot;Day 4&quot;, &quot;start&quot;: &quot;2025-05-08T12:00:00&quot;, &quot;end&quot;: &quot;2025-05-08T13:00:00&quot;, &quot;location&quot;: &quot;&quot;, &quot;people&quot;: [], &quot;content&quot;: &quot;&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Open Science in researcher evaluation practices&quot;, &quot;type&quot;: &quot;lecture&quot;, &quot;group&quot;: &quot;Day 4&quot;, &quot;start&quot;: &quot;2025-05-08T13:00:00&quot;, &quot;end&quot;: &quot;2025-05-08T13:30:00&quot;, &quot;location&quot;: &quot;SciLifeLab Solna&quot;, &quot;people&quot;: [&quot;Ineke Luijten&quot;], &quot;content&quot;: &quot;content/day-4/evaluate-and-build.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Innovations in researcher evaluation: CoARA&quot;, &quot;type&quot;: &quot;lecture&quot;, &quot;group&quot;: &quot;Day 4&quot;, &quot;start&quot;: &quot;2025-05-08T13:30:00&quot;, &quot;end&quot;: &quot;2025-05-08T14:30:00&quot;, &quot;location&quot;: &quot;SciLifeLab Solna&quot;, &quot;people&quot;: [&quot;Christopher Erdmann&quot;], &quot;content&quot;: &quot;content/day-4/evaluate-and-build.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Coffee break&quot;, &quot;type&quot;: &quot;break&quot;, &quot;group&quot;: &quot;Day 4&quot;, &quot;start&quot;: &quot;2025-05-08T14:30:00&quot;, &quot;end&quot;: &quot;2025-05-08T15:00:00&quot;, &quot;location&quot;: &quot;&quot;, &quot;people&quot;: [], &quot;content&quot;: &quot;&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Researcher evaluation: funders perspective&quot;, &quot;type&quot;: &quot;lecture&quot;, &quot;group&quot;: &quot;Day 4&quot;, &quot;start&quot;: &quot;2025-05-08T15:00:00&quot;, &quot;end&quot;: &quot;2025-05-08T16:30:00&quot;, &quot;location&quot;: &quot;SciLifeLab Solna&quot;, &quot;people&quot;: [&quot;Sanna Isabel Ulfsparre&quot;, &quot;Amanda Klein&quot;], &quot;content&quot;: &quot;content/day-4/evaluate-and-build.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Science communication&quot;, &quot;type&quot;: &quot;lecture&quot;, &quot;group&quot;: &quot;Day 5&quot;, &quot;start&quot;: &quot;2025-05-09T09:00:00&quot;, &quot;end&quot;: &quot;2025-05-09T10:15:00&quot;, &quot;location&quot;: &quot;SciLifeLab Solna&quot;, &quot;people&quot;: [&quot;Karin Westin Tikkanen&quot;], &quot;content&quot;: &quot;content/day-5/communicate-and-involve.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Coffee break&quot;, &quot;type&quot;: &quot;break&quot;, &quot;group&quot;: &quot;Day 5&quot;, &quot;start&quot;: &quot;2025-05-09T10:15:00&quot;, &quot;end&quot;: &quot;2025-05-09T10:45:00&quot;, &quot;location&quot;: &quot;&quot;, &quot;people&quot;: [], &quot;content&quot;: &quot;&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Citizen science in Sweden&quot;, &quot;type&quot;: &quot;lecture&quot;, &quot;group&quot;: &quot;Day 5&quot;, &quot;start&quot;: &quot;2025-05-09T10:45:00&quot;, &quot;end&quot;: &quot;2025-05-09T12:00:00&quot;, &quot;location&quot;: &quot;SciLifeLab Solna&quot;, &quot;people&quot;: [&quot;Lotta Waesterberg Tomasson&quot;], &quot;content&quot;: &quot;content/day-5/communicate-and-involve.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Lunch&quot;, &quot;type&quot;: &quot;lunch&quot;, &quot;group&quot;: &quot;Day 5&quot;, &quot;start&quot;: &quot;2025-05-09T12:00:00&quot;, &quot;end&quot;: &quot;2025-05-09T13:00:00&quot;, &quot;location&quot;: &quot;&quot;, &quot;people&quot;: [], &quot;content&quot;: &quot;&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Open Science and intellectual property rights&quot;, &quot;type&quot;: &quot;lecture&quot;, &quot;group&quot;: &quot;Day 5&quot;, &quot;start&quot;: &quot;2025-05-09T13:00:00&quot;, &quot;end&quot;: &quot;2025-05-09T14:30:00&quot;, &quot;location&quot;: &quot;SciLifeLab Solna&quot;, &quot;people&quot;: [&quot;Andreas Lundquist&quot;], &quot;content&quot;: &quot;content/day-5/intellectual-property.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Course wrap-up&quot;, &quot;type&quot;: &quot;feedback&quot;, &quot;group&quot;: &quot;Day 5&quot;, &quot;start&quot;: &quot;2025-05-09T14:30:00&quot;, &quot;end&quot;: &quot;2025-05-09T14:40:00&quot;, &quot;location&quot;: &quot;SciLifeLab Solna&quot;, &quot;people&quot;: [&quot;Ineke Luijten&quot;], &quot;content&quot;: &quot;content/day-5/intellectual-property.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Participant presentations&quot;, &quot;type&quot;: &quot;presentation&quot;, &quot;group&quot;: &quot;Online session&quot;, &quot;start&quot;: &quot;2025-05-27T09:00:00&quot;, &quot;end&quot;: &quot;2025-05-27T10:15:00&quot;, &quot;location&quot;: &quot;Online&quot;, &quot;people&quot;: [&quot;Ineke Luijten&quot;, &quot;Elin Kronander&quot;, &quot;David Rayner&quot;], &quot;content&quot;: &quot;content/online/future-of-open-science.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Round table: the future of Open Science&quot;, &quot;type&quot;: &quot;discussion&quot;, &quot;group&quot;: &quot;Online session&quot;, &quot;start&quot;: &quot;2025-05-27T10:15:00&quot;, &quot;end&quot;: &quot;2025-05-27T12:00:00&quot;, &quot;location&quot;: &quot;Online&quot;, &quot;people&quot;: [&quot;Richard Williams&quot;, &quot;Angeliki Adamaki&quot;, &quot;Sanna Isabel Ulfsparre&quot;, &quot;Stefan Ekman&quot;], &quot;content&quot;: &quot;content/online/future-of-open-science.html&quot;, &quot;period&quot;: false}]">
+<div class="course-upcoming-card">
+<div class="course-upcoming-day">
+<div class="course-upcoming-weekday">
+
+</div>
+<div class="course-upcoming-date">
+
+</div>
+<div class="course-upcoming-month">
+
+</div>
+</div>
+<div class="course-upcoming-details">
+<div class="course-upcoming-top">
+<p><span class="course-upcoming-time"></span> <span class="course-upcoming-type"></span></p>
+</div>
+<h3 class="course-upcoming-title">
+</h3>
+<div class="course-upcoming-speaker">
+
+</div>
+<div class="course-upcoming-location">
+
+</div>
+</div>
+<div class="course-upcoming-status">
+<div class="course-upcoming-countdown">
+
+</div>
+<p><a class="course-upcoming-link course-text-link" href="./schedule.html"> Full schedule → </a></p>
+</div>
+</div>
+</div>
+</div>
+<div class="course-links">
+<div class="course-section-label">
+<p>QUICK LINKS</p>
+</div>
+<div class="course-links-grid">
+<div class="course-link-card">
+<p><i class="bi bi-folder course-link-icon"></i></p>
+<div class="course-link-content">
+<h3>
+Content
+</h3>
+<p>
+Modules, slides and exercises
+</p>
+<p><a class="course-text-link" href="./content/index.html"> View content → </a></p>
+</div>
+</div>
+<div class="course-link-card">
+<p><i class="bi bi-journal-text course-link-icon"></i></p>
+<div class="course-link-content">
+<h3>
+Syllabus
+</h3>
+<p>
+Description, learning outcomes and prerequisites
+</p>
+<p><a class="course-text-link" href="./syllabus.html"> View syllabus → </a></p>
+</div>
+</div>
+<div class="course-link-card">
+<p><i class="bi bi-calendar2-event course-link-icon"></i></p>
+<div class="course-link-content">
+<h3>
+Schedule
+</h3>
+<p>
+Programme, sessions and timings
+</p>
+<p><a class="course-text-link" href="./schedule.html"> View schedule → </a></p>
+</div>
+</div>
+<div class="course-link-card">
+<p><i class="bi bi-geo-alt course-link-icon"></i></p>
+<div class="course-link-content">
+<h3>
+Practicalities
+</h3>
+<p>
+Venue, travel, accommodation and other practical information
+</p>
+<p><a class="course-text-link" href="./practicalities.html"> View practicalities → </a></p>
+</div>
+</div>
+</div>
+</div>
+<div class="course-home-bottom">
+<div class="course-announcements">
+<div class="course-announcements-content">
+<div class="course-section-label">
+<p>ANNOUNCEMENTS</p>
+</div>
+<div class="course-announcement-empty">
+<p>No active announcements.</p>
+</div>
+</div>
+</div>
+<div class="course-team">
+<div class="course-team-content">
+<div class="course-section-label">
+<p>TEAM</p>
+</div>
+<div class="course-team-member">
+<p><img class="course-team-photo" src="img/photos/InekeLuijten.png" alt="Ineke Luijten"></p>
+<div class="course-team-details">
+<div class="course-team-name">
+<p>Ineke Luijten</p>
+</div>
+<div class="course-team-role">
+<p>Training lead</p>
+</div>
+<div class="course-team-affiliation">
+<p>SciLifeLab Training Hub</p>
+</div>
+</div>
+</div>
+<div class="course-team-member">
+<p><img class="course-team-photo" src="img/photos/ElinKronander.png" alt="Elin Kronander"></p>
+<div class="course-team-details">
+<div class="course-team-name">
+<p>Elin Kronander</p>
+</div>
+<div class="course-team-role">
+<p>Training lead</p>
+</div>
+<div class="course-team-affiliation">
+<p>NBIS</p>
+</div>
+</div>
+</div>
+<p><a class="course-team-link course-text-link" href="./team.html"></a></p><a class="course-team-link course-text-link" href="./team.html">
+<p>View full team →</p>
+</a><p><a class="course-team-link course-text-link" href="./team.html"></a></p>
+</div>
+</div>
+</div>
+<div class="landing-footer">
+<div class="landing-footer__meta">
+<p>
+By SciLifeLab Training Hub, NBIS and SND. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+</p>
+<p>
+This website was built using the <a href="https://github.com/SciLifeLab-Training/scilifelab-training-template">SciLifeLab Training Webpage Template</a> and is hosted on GitHub Pages.
+</p>
+</div>
+<div class="landing-footer__actions">
+<a href="https://github.com/SciLifeLab-Training/open-science" class="landing-footer__image-link"><img src="img/github-neg.png" alt="GitHub repository" class="landing-footer__image"></a>
+</div>
+</div>
+</div>
 
 
-</section>
-</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -310,13 +806,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     
