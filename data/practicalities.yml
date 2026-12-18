@@ -1,0 +1,27 @@
+practicalities:
+
+  intro: >
+    The course takes place at SciLifeLab Solna, except for the morning of
+    8 May, which is an excursion to Kungliga Biblioteket (the National
+    Library of Sweden) in Stockholm. The last session, on 27 May, is online.
+
+  venue:
+    name: "SciLifeLab Solna"
+    address: |
+      Tomtebodavägen 23
+      171 65 Solna
+      Sweden
+    room: "Air&Fire"
+    instructions: ""
+    map_url: ""
+
+  additional:
+    - title: "What to bring"
+      content: >
+        Participants need to bring a laptop.
+
+    - title: "Participation"
+      content: >
+        This course is highly interactive, so it is important that you, as a
+        participant, actively contribute to all sessions and elements of the
+        course.

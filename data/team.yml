@@ -1,0 +1,327 @@
+team:
+
+  intro: >
+    The course is led by the SciLifeLab Training Hub, NBIS and SND, and taught together with guest speakers from Swedish universities, funders and national infrastructures.
+
+  members:
+
+    - given_names: "Ineke"
+      family_names: "Luijten"
+      roles:
+        - Training lead
+      job_title: "Scientific Training Officer"
+      affiliation: "SciLifeLab Training Hub"
+      email: "ineke.luijten@scilifelab.se"
+      course_contact: true
+      bio: >
+        Ineke develops and delivers cross-disciplinary training modules on Open Science and FAIR principles. She is a member of the Open Science community and a strong advocate for Open Science and FAIR.
+      orcid: "https://orcid.org/0000-0001-5768-275X"
+      linkedin: "https://www.linkedin.com/in/inekeluijten/?originalSubdomain=se"
+      github: "https://github.com/InekeL"
+      website: ""
+      image: "img/photos/InekeLuijten.png"
+      citation_author: true
+
+    - given_names: "Elin"
+      family_names: "Kronander"
+      roles:
+        - Training lead
+      job_title: "Head of Training and Data Steward"
+      affiliation: "NBIS"
+      email: "elin.kronander@scilifelab.se"
+      course_contact: false
+      bio: >
+        Elin leads initiatives to enhance data management and bioinformatics education. With expertise in implementing FAIR data principles, she supports researchers across Sweden's scientific community in managing and sharing data effectively to promote open science.
+      orcid: "https://orcid.org/0000-0003-0280-6318"
+      linkedin: "https://www.linkedin.com/in/elin-kronander/"
+      github: "https://github.com/elinkronander"
+      website: ""
+      image: "img/photos/ElinKronander.png"
+      citation_author: true
+
+    - given_names: "David"
+      family_names: "Rayner"
+      roles:
+        - Training lead
+      job_title: "Training Coordinator"
+      affiliation: "SND"
+      email: "david.rayner@gu.se"
+      course_contact: false
+      bio: >
+        David coordinates education ventures for the Swedish National Data service. He liaises with researchers and domain specialists to identify new functionality and training needs.
+      orcid: "https://orcid.org/0000-0003-0545-3634"
+      linkedin: ""
+      github: ""
+      website: "https://snd.se/en"
+      image: "img/photos/DavidRayner.jpg"
+      citation_author: true
+
+    - given_names: "Sabina"
+      family_names: "Anderberg"
+      roles:
+        - Instructor
+      job_title: "Senior Advisor"
+      affiliation: "SUHF & Stockholm University"
+      email: ""
+      course_contact: false
+      bio: >
+        As vice-chairman of SUHFs group on Research Data, Sabina specializes in strategically monitoring national and international developments in the field of open data. She also promotes the development and implementation of local infrastructures for open data at Swedish universities.
+      orcid: "https://orcid.org/0000-0002-3344-8130"
+      linkedin: "https://www.linkedin.com/in/sabina-anderberg-0a393960/"
+      github: ""
+      website: ""
+      image: "img/photos/SabinaAnderberg.jpg"
+      citation_author: false
+
+    - given_names: "Till"
+      family_names: "Brückner"
+      roles:
+        - Instructor
+      job_title: "Postdoctoral fellow, clinical trial reporting"
+      affiliation: "Karolinska Institutet"
+      email: ""
+      course_contact: false
+      bio: >
+        Till focuses on improving transparency and accountability in medical research, and is the founder of TranspariMED, a project in which he campaigns for all clinical trial results to be rapidly made public, thereby ending evidence distortion in medicine.
+      orcid: "https://orcid.org/0000-0001-9346-3319"
+      linkedin: "https://www.linkedin.com/in/tillbruckner/?originalSubdomain=uk"
+      github: "https://github.com/TillBruckner"
+      website: ""
+      image: "img/photos/TillBruckner.png"
+      citation_author: false
+
+    - given_names: "Jonas"
+      family_names: "Åkerman"
+      roles:
+        - Instructor
+      job_title: "Coordinator for research ethics"
+      affiliation: "Stockholm University"
+      email: ""
+      course_contact: false
+      bio: >
+        Jonas is an expert on research ethics. He is a member of SUHFs expert group for ethical issues, and has written the first (2017) and second (2024) edition of “God forskningssed” / “Good research practices”, in collaboration with the Swedish Research council (VR).
+      orcid: "https://orcid.org/0000-0001-8852-5458"
+      linkedin: "https://www.linkedin.com/in/jonas-åkerman-a30a7b190/"
+      github: ""
+      website: ""
+      image: "img/photos/JonasAkerman.jpg"
+      citation_author: false
+
+    - given_names: "Sara"
+      family_names: "Belfrage"
+      roles:
+        - Instructor
+      job_title: ""
+      affiliation: "Stockholm University"
+      email: ""
+      course_contact: false
+      bio: ""
+      orcid: "https://orcid.org/0000-0002-4152-9045"
+      linkedin: ""
+      github: ""
+      website: ""
+      image: ""
+      citation_author: false
+
+    - given_names: "Abeni"
+      family_names: "Wickham"
+      roles:
+        - Instructor
+      job_title: "Founder/CEO"
+      affiliation: "SciFree"
+      email: ""
+      course_contact: false
+      bio: >
+        After having completed a PhD in Molecular Physics, Abeni founded SciFree, where she develops software infrastructure tools to streamline the Open Access publishing workflow. SciFree is now serving over 60 universities worldwide.
+      orcid: "https://orcid.org/0000-0002-2106-0665"
+      linkedin: "https://www.linkedin.com/in/abeni-wickham-phd-a8220620/"
+      github: ""
+      website: ""
+      image: "img/photos/AbeniWickham.jpeg"
+      citation_author: false
+
+    - given_names: "Christopher"
+      family_names: "Erdmann"
+      roles:
+        - Instructor
+      job_title: "Head of Open Science"
+      affiliation: "SciLifeLab Data Centre"
+      email: ""
+      course_contact: false
+      bio: >
+        Chris leads SciLifeLab's efforts to embed FAIR and open practices into research infrastructure and workflows. A seasoned open science advocate, he previously served as Associate Director for Open Science at the Michael J. Fox Foundation and Assistant Director for Data Leadership at the American Geophysical Union.
+      orcid: "https://orcid.org/0000-0003-2554-180X"
+      linkedin: "https://www.linkedin.com/in/christopher-erdmann-1213a456/"
+      github: ""
+      website: ""
+      image: "img/photos/ChristopherErdmann.png"
+      citation_author: false
+
+    - given_names: "Sanna Isabel"
+      family_names: "Ulfsparre"
+      roles:
+        - Instructor
+      job_title: "Analyst"
+      affiliation: "Vetenskapsrådet"
+      email: ""
+      course_contact: false
+      bio: >
+        With a background as a librarian (Umeå university) within the field of Open Science and data management, Sanna Isabel now supports the development of (inter)national structures & strategies for open and FAIR research data and the European Open Science Cloud (EOSC) at VR.
+      orcid: "https://orcid.org/0000-0002-4474-8366"
+      linkedin: "https://www.linkedin.com/in/sanna-isabel-ulfsparre/"
+      github: ""
+      website: ""
+      image: "img/photos/SannaIsabelUlfsparre.jpg"
+      citation_author: false
+
+    - given_names: "Amanda"
+      family_names: "Klein"
+      roles:
+        - Instructor
+      job_title: "Senior Research Officer"
+      affiliation: "Vetenskapsrådet"
+      email: ""
+      course_contact: false
+      bio: >
+        At VR, Amanda specializes in managing grant applications and the peer review process. With over a decade of experience in experimental obesity and diabetes research, as well as expertise in clinical research funding, eCRF design, and science communication, she is passionate about improving research structure and funding systems.
+      orcid: "https://orcid.org/0000-0003-3998-920X"
+      linkedin: "https://www.linkedin.com/in/amanda-klein-28b36a1a/?originalSubdomain=se"
+      github: ""
+      website: ""
+      image: "img/photos/AmandaKlein.jpeg"
+      citation_author: false
+
+    - given_names: "Erik"
+      family_names: "Stattin"
+      roles:
+        - Instructor
+      job_title: "Unit manager, Research Collaboration"
+      affiliation: "Kungliga Biblioteket"
+      email: ""
+      course_contact: false
+      bio: >
+        As author of the “National guidelines for Open Science” (KB, 2024), Erik has extensive knowledge on the state of Open Science in Sweden. He works to make research more accessible to all and is a frequent contributor to Tidningen Curie.
+      orcid: "https://orcid.org/0000-0002-1520-2022"
+      linkedin: "https://www.linkedin.com/in/erik-stattin-351b361/"
+      github: ""
+      website: ""
+      image: "img/photos/ErikStattin.jpg"
+      citation_author: false
+
+    - given_names: "Karin"
+      family_names: "Westin Tikkanen"
+      roles:
+        - Instructor
+      job_title: "Journalist/Senior Advisor"
+      affiliation: "SND / University of Gothenburg"
+      email: ""
+      course_contact: false
+      bio: >
+        Karin has long experience when it comes to writing and lecturing on popular science communication. Her background is in the Humanities sector (Classical languages and Comparative Philology), but she regularly writes popular science pieces also on scientific research. She is a board member of Minerva, the section for narrative non-fiction of the Swedish Writers’ Union.
+      orcid: "https://orcid.org/0000-0002-9101-0479"
+      linkedin: "https://www.linkedin.com/in/karin-westin-tikkanen/"
+      github: ""
+      website: ""
+      image: "img/photos/KarinWestinTikkanen.jpg"
+      citation_author: false
+
+    - given_names: "Lotta"
+      family_names: "Waesterberg Tomasson"
+      roles:
+        - Instructor
+      job_title: "Head of Communications"
+      affiliation: "Vetenskap & Allmänhet"
+      email: ""
+      course_contact: false
+      bio: >
+        Lotta is dedicated to promoting dialogue between science and the public. She is involved in several projects related to open science and citizen science for example VAs 'Mass experiments'. She is also the citizen science ambassador for the European Citizen Science project (ECS) in Sweden.
+      orcid: "https://orcid.org/0000-0001-9106-5843"
+      linkedin: "https://www.linkedin.com/in/lottawtomasson/"
+      github: ""
+      website: ""
+      image: "img/photos/LottaWaesterbergTomasson.jpeg"
+      citation_author: false
+
+    - given_names: "Andreas"
+      family_names: "Lundquist"
+      roles:
+        - Instructor
+      job_title: "Business Coach"
+      affiliation: "Karolinska Institutet Innovations / Stockholm School of Entrepreneurship"
+      email: ""
+      course_contact: false
+      bio: >
+        Andreas has a background in engineering, business development, and design methodology with a focus on the early stages of product development. He has extensive experience with delivering trainings on the topic of intellectual property rights and how they can be used to support and impact academic research.
+      orcid: ""
+      linkedin: "https://www.linkedin.com/in/andreas-lundquist/"
+      github: ""
+      website: ""
+      image: "img/photos/AndreasLundquist.jpeg"
+      citation_author: false
+
+    - given_names: "Richard"
+      family_names: "Williams"
+      roles:
+        - Instructor
+      job_title: "Postdoctoral researcher in the Philosophy of Open Science"
+      affiliation: "Technical University of Munich"
+      email: ""
+      course_contact: false
+      bio: >
+        As a postdoc in the group of Sabina Leonelli (author of “The philosophy of Open Science” (2023)), Richard explores how Open Science practices across diverse research environments can inform and shape public policy. Previously, he has taught political theory at Sheffield University.
+      orcid: "https://orcid.org/0000-0003-0039-7450"
+      linkedin: "https://www.linkedin.com/in/richard-williams-1aa378148/"
+      github: ""
+      website: ""
+      image: "img/photos/RichardWilliams.jpeg"
+      citation_author: false
+
+    - given_names: "Sabina"
+      family_names: "Leonelli"
+      roles:
+        - Instructor
+      job_title: ""
+      affiliation: "Technical University of Munich"
+      email: ""
+      course_contact: false
+      bio: ""
+      orcid: "https://orcid.org/0000-0002-7815-6609"
+      linkedin: ""
+      github: ""
+      website: ""
+      image: ""
+      citation_author: false
+
+    - given_names: "Angeliki"
+      family_names: "Adamaki"
+      roles:
+        - Instructor
+      job_title: "Project manager"
+      affiliation: "Lund University"
+      email: ""
+      course_contact: false
+      bio: >
+        As a member of the working group for Open Science at Lund university, Angeliki chairs the expert group Open Science champions, with which she promotes increased knowledge and awareness on open science.
+      orcid: "https://orcid.org/0000-0001-7070-8352"
+      linkedin: "https://www.linkedin.com/in/angeliki-adamaki/"
+      github: ""
+      website: ""
+      image: "img/photos/AngelikiAdamaki.png"
+      citation_author: false
+
+    - given_names: "Stefan"
+      family_names: "Ekman"
+      roles:
+        - Instructor
+      job_title: "Senior Advisor"
+      affiliation: "SND"
+      email: ""
+      course_contact: false
+      bio: >
+        Stefan is a researcher and Open Science advocate with a background that bridges English literature, data management, and strategic research support. A docent in English Literature, he combines deep expertise in the humanities with hands-on experience from roles at SND, Karlstad University, and the CAPTURE project at Uppsala University, where he works on paradata and qualitative research infrastructure.
+      orcid: "https://orcid.org/0000-0003-0902-5637"
+      linkedin: "https://www.linkedin.com/in/stefanuekman/"
+      github: ""
+      website: ""
+      image: "img/photos/StefanEkman.jpg"
+      citation_author: false

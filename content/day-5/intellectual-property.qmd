@@ -1,0 +1,34 @@
+---
+title: "Open Science and intellectual property rights"
+order: 2
+---
+
+## Learning Outcomes
+
+Upon completion of this module, students will be able to:
+
+- Summarize researchers' rights to intellectual assets in Sweden
+- Explain how openly sharing research results can affect legal possibilities to protect them
+- Identify ethical considerations of patenting in relation to open science  
+
+  
+
+## Materials & Reuse  
+  
+### Open science and intellectual property rights  
+  
+<iframe src="https://drive.google.com/file/d/1P-wqBiCT8xGg0ocMooSJJ61QhHzDhdUp/preview" width="700" height="420" allow="autoplay"></iframe>    
+  
+<div class="os-material-box">
+  <strong>Author(s):</strong> Andreas Lundquist<br>
+  <strong>License:</strong> [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.en) <br>
+  <strong>DOI:</strong> <a href="https://doi.org/10.17044/scilifelab.29366075.v1">https://doi.org/10.17044/scilifelab.29366075.v1</a><br>
+  <strong>Citation:</strong> Lundquist, A. (2025). *Open Science in the Swedish context - Open Science and intellectual property rights*. KI Innovations AB. DOI: 10.17044/scilifelab.29366075.v1<br>
+  <strong>Download:</strong> 
+    <a href="https://drive.google.com/uc?export=download&id=1P-wqBiCT8xGg0ocMooSJJ61QhHzDhdUp" download>Download a copy (PDF)</a> 
+</div>  
+    
+<br>   
+
+## License details
+<a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.en" rel="orcid"><img src="../../img/CCBYNCND4.0.png" alt="" height="20"/></a> You are free to share (copy and redistribute) this material for non-commercial purposes — as long as you give appropriate credit to the original authors. You may not remix, transform, or build upon the material.

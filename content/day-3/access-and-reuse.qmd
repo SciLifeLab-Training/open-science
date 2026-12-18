@@ -1,0 +1,80 @@
+---
+title: "Access & reuse"
+order: 2
+---
+
+## Learning Outcomes
+
+Upon completion of this module, students will be able to:
+
+- Attach a license and DOI to research outputs  
+- Articulate the importance of attaching metadata to research outputs   
+
+
+
+## Materials & Reuse 
+  
+### Open Science in data access and reuse
+  
+<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vRk64lUaU-bhgpXu9y44NUAsv0uLaK6KC5jrYFaB9HxsKgN29LbSKQdW-NVnbul3EjsO2EGjRPyLEfW/pubembed?start=false&loop=false&delayms=3000"  frameborder="0" width="700" height="420"></iframe>   
+   
+<div class="os-material-box">
+  <strong>Author(s):</strong> Ineke Luijten <a href="https://orcid.org/0000-0001-5768-275X" rel="orcid"><img src="../../img/ORCID_Logomark.png" alt="" width="20" height="20"/></a><br>
+  <strong>License:</strong> [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) <br>
+  <strong>DOI:</strong> <a href="https://doi.org/10.17044/scilifelab.29352653.v2">https://doi.org/10.17044/scilifelab.29352653.v2</a><br>
+  <strong>Citation:</strong> Luijten, I. (2025). *Open Science in the Swedish context - Open Science in data access and reuse*. SciLifeLab Training Hub. DOI: 10.17044/scilifelab.29352653.v2<br>
+  <strong>Download:</strong> 
+    <a href="https://docs.google.com/presentation/d/1ul7YiMF8ppa1XDhjdLmevUoW22tfUDVzOnmOpAFnWjE/view" target="_blank">View in Google Slides</a> | 
+    <a href="https://docs.google.com/presentation/d/1ul7YiMF8ppa1XDhjdLmevUoW22tfUDVzOnmOpAFnWjE/copy" target="_blank">Make a Copy</a> 
+</div>  
+    
+<br>   
+   
+  
+### Repositories, metadata, DOIs, licensing  
+  
+<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vSdtLWzGLDtTZzPh6t1zi1EceWxKcoSeV3Rea_K1XSl-nT_v8w_aOIYLlGAgmhpFSyco_U2x-fkfEef/pubembed?start=false&loop=false&delayms=3000" frameborder="0" width="700" height="420"></iframe>    
+  
+   
+Exercise instructions and files:  
+
+- Instructions for the Zenodo Sandbox exercise: 
+  <a href="https://docs.google.com/document/d/1IMOT6eyZZlDnyzx0jNgZGgNJLouLtQAVLrJIGIfWnWg/edit" target="_blank">View</a> | 
+  <a href="https://docs.google.com/document/d/1IMOT6eyZZlDnyzx0jNgZGgNJLouLtQAVLrJIGIfWnWg/copy" target="_blank">Make a Copy</a>  
+- Research output: bird populations: 
+  <a href="https://drive.google.com/file/d/1bJkfhMObB8JbMCcL5WIWv5FUSNxeG1TQ/view" target="_blank">View</a> | 
+  <a href="https://drive.google.com/uc?export=download&id=1bJkfhMObB8JbMCcL5WIWv5FUSNxeG1TQ" target="_blank">Download</a>  
+- Research output: interview transcript: 
+  <a href="https://drive.google.com/file/d/1wa6vKiXBB4YV4-vSxXSVKTSJFQGlVcSW/view" target="_blank">View</a> | 
+  <a href="https://drive.google.com/uc?export=download&id=1wa6vKiXBB4YV4-vSxXSVKTSJFQGlVcSW" target="_blank">Download</a>  
+- Research output: conference presentation slides: 
+  <a href="https://docs.google.com/presentation/d/1yRxLUyAhegxhs5dlo6v2ZXC2S2kUHUxl/view" target="_blank">View</a> | 
+  <a href="https://docs.google.com/presentation/d/1yRxLUyAhegxhs5dlo6v2ZXC2S2kUHUxl/copy" target="_blank">Make a copy</a> 
+- Research output: educational resources: 
+  <a href="https://drive.google.com/file/d/1WrbNGsEUqzzm8hkYh_32yJS9oOk6STLc/view" target="_blank">View</a> | 
+  <a href="https://drive.google.com/uc?export=download&id=1WrbNGsEUqzzm8hkYh_32yJS9oOk6STLc" target="_blank">Download</a>  
+- Research output: software tool 1: 
+  <a href="https://drive.google.com/file/d/1ErXeGuCEb_g6dvpe3bIEeENvf_tb8tRf/view" target="_blank">View</a> | 
+  <a href="https://drive.google.com/uc?export=download&id=1ErXeGuCEb_g6dvpe3bIEeENvf_tb8tRf" target="_blank">Download</a>    
+- Research output: software tool 2: 
+  <a href="https://drive.google.com/file/d/1Gs_ac5CuERc3HQkGUEbpSOwne2ZX4Xyj/view" target="_blank">View</a> | 
+  <a href="https://drive.google.com/uc?export=download&id=1Gs_ac5CuERc3HQkGUEbpSOwne2ZX4Xyj" target="_blank">Download</a>  
+- Research output: software tool 3: 
+  <a href="https://drive.google.com/file/d/1W9Q-aEcy0UkfUHz_fhbjC0jORO4foLIc/view" target="_blank">View</a> | 
+  <a href="https://drive.google.com/uc?export=download&id=1W9Q-aEcy0UkfUHz_fhbjC0jORO4foLIc" target="_blank">Download</a>  
+ 
+<div class="os-material-box">
+  <strong>Author(s):</strong> Elin Kronander <a href="https://orcid.org/0000-0003-0280-6318" rel="orcid"><img src="../../img/ORCID_Logomark.png" alt="" width="20" height="20"/></a><br>
+  <strong>License:</strong> [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) <br>
+  <strong>DOI:</strong> <a href="https://doi.org/10.17044/scilifelab.29352653.v2">https://doi.org/10.17044/scilifelab.29352653.v2</a><br>
+  <strong>Citation:</strong> Kronander, E. (2025). *Open Science in the Swedish context - Open Science in the project lifecycle: access and reuse*. NBIS. DOI: 10.17044/scilifelab.29352653.v2<br>
+  <strong>Download:</strong> 
+    <a href="https://docs.google.com/presentation/d/1_8S4bf_wrMQssxUcIaTcaF74R5LN2VpH59BKPN3IbEk/view" target="_blank">View in Google Slides</a> | 
+    <a href="https://docs.google.com/presentation/d/1_8S4bf_wrMQssxUcIaTcaF74R5LN2VpH59BKPN3IbEk/copy" target="_blank">Make a Copy</a> 
+</div>  
+    
+<br>  
+
+
+## License details
+<a href="https://creativecommons.org/licenses/by/4.0/" rel="orcid"><img src="../../img/CCBY4.0.png" alt="" height="20"/></a> You are free to share (copy and redistribute) and adapt (remix, transform, and build upon) this material for any purpose, even commercially — as long as you give appropriate credit to the original authors. 

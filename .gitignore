@@ -1,2 +1,12 @@
 /.quarto/
-2505/
+/tools/
+/_generated/
+/_site/
+/course_page_redesign/
+/PLAN_*
+/PLAN-*
+__pycache__/
+*.egg-info/
+
+.venv/
+.DS_Store

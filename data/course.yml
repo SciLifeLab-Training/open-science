@@ -1,0 +1,108 @@
+course:
+
+  # Training information for the May 2025 instance of the full course.
+  # See the template's README for what each field does.
+
+  title: "Open Science in the Swedish context"
+  subtitle: "Implementing Open Science practices in every step of the research project lifecycle."
+  description: >
+    In accordance with the international EUA Agenda for Open Science 2025,
+    Sweden has committed itself to implement Open Science into its higher
+    education by 2026, with clear paths mapped by SUHF's 'Färdplan för öppen
+    vetenskap' (2021) and KB's 'Nationella riktlinjer för öppen vetenskap'
+    (2024). The training 'Open Science in the Swedish context' is designed to
+    equip academics across all disciplines with a range of tools needed to
+    implement Open Science practices into every step of their research project
+    lifecycle. In this interactive, hands-on course, participants learn about
+    Open Science through interactive lectures, discussions with guest speakers,
+    and practical assignments. Participants gain first-hand experience with
+    implementing Open Science practices into experimental planning & design,
+    data collection & analysis, sharing & disseminating research output,
+    long-term data accessibility & re-use, and project & researcher evaluation.
+
+  credits:
+    value: 2
+    unit: "hp"
+    note: "Suggested number of credits. Formal approval of credits is decided by the participant's home university."
+
+  start_date: "2025-05-05"
+  end_date: "2025-05-27"
+
+  duration: "5 days in person (5–9 May) and one online session (27 May)"
+  mode: "In-person"
+  instruction:
+    - "Interactive lectures"
+    - "Practical assignments"
+    - "Group activities"
+    - "Discussion seminars with guest speakers"
+    - "An excursion to Kungliga Biblioteket"
+    - "An online round table (session 10)"
+
+  location: "SciLifeLab Solna, Stockholm"
+  language: "English"
+
+  target_audience: >
+    This is a nationally offered course open to PhD students, postdocs,
+    researchers, PIs and other employees at all Swedish universities who would
+    like to implement Open Science practices into every step of their research
+    projects.
+  expertise_level: "Beginner / Intermediate"
+
+  prerequisites:
+    technical:
+      - "Basic computer knowledge"
+      - "Participants need to bring a laptop"
+
+  learning_outcomes:
+    - "Explain what Open Science is, and discuss the benefits and challenges that come with its implementation, specifically in the Swedish context"
+    - "Describe the most common Open Science practices throughout every step of the research project lifecycle"
+    - "Implement Open Science practices into their own workflow"
+
+  keywords:
+    - "Open Science"
+    - "Open Access"
+    - "FAIR"
+    - "Data reuse"
+    - "Researcher evaluation"
+    - "Citizen science"
+    - "Science communication"
+
+  examination:
+    description: >
+      Active participation in all sessions, and a 3-minute final presentation
+      in the online session on 27 May.
+
+  organizers:
+    - "SciLifeLab Training Hub"
+    - "NBIS"
+    - "SND"
+
+  content_providers:
+    - "SciLifeLab Training Hub"
+    - "NBIS"
+    - "SND"
+
+  contact:
+    email: "ineke.luijten@scilifelab.se"
+
+  reuse:
+    licence: "CC BY 4.0"
+    licence_url: "https://creativecommons.org/licenses/by/4.0/"
+    licence_id: ""
+
+    # Use the same subjects on main and on every release-YYMM branch.
+    subjects:
+      - name: "Data management"
+        url: "http://edamontology.org/topic_3071"
+
+    # The "Cite all versions" DOI on Zenodo, after the first release.
+    doi: ""
+    # Add after publishing this instance on Zenodo. The course materials of
+    # this instance are archived as a SciLifeLab Figshare collection, DOI
+    # 10.17044/scilifelab.c.7890686 (linked from the Content page).
+    version_doi: ""
+    release_date: ""
+    version: ""
+    website_url: ""
+    zenodo_communities: []
+    preferred_citation: ""

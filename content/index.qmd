@@ -1,0 +1,23 @@
+---
+title: "Course content"
+---
+
+The course follows the research project lifecycle, from planning and
+designing a project to communicating it and evaluating researchers. Each
+page has the learning outcomes of a session and its materials: the slides,
+exercises and recordings, with their authors, licence and DOI.
+
+- [**Day 1 – Open Science in Sweden:**](day-1/open-science-in-sweden.qmd) what Open Science is, and the Swedish Roadmap for Open Science.
+- [**Day 2 – Plan & design:**](day-2/plan-and-design.qmd) preregistration, registered reports and data management plans.
+- [**Day 2 – Collect & analyse:**](day-2/collect-and-analyse.qmd) good research practice and data reuse.
+- [**Day 3 – Publish & spread:**](day-3/publish-and-spread.qmd) Open Access publishing, sensitive data and new publishing models.
+- [**Day 3 – Access & reuse:**](day-3/access-and-reuse.qmd) repositories, metadata, DOIs and licensing.
+- [**Day 4 – The National Guidelines for Open Science:**](day-4/national-guidelines.qmd) a visit to Kungliga Biblioteket.
+- [**Day 4 – Evaluate & build:**](day-4/evaluate-and-build.qmd) CoARA and researcher evaluation, from a funder's perspective too.
+- [**Day 5 – Communicate & involve:**](day-5/communicate-and-involve.qmd) science communication and citizen science.
+- [**Day 5 – Intellectual property rights:**](day-5/intellectual-property.qmd) Open Science and the protection of research results.
+- [**Online – The future of Open Science:**](online/future-of-open-science.qmd) participant presentations and a round table.
+
+The full collection of course materials is archived on
+[SciLifeLab Figshare](https://figshare.scilifelab.se/collections/Open_Science_in_the_Swedish_Context/7890686)
+(DOI: [10.17044/scilifelab.c.7890686](https://doi.org/10.17044/scilifelab.c.7890686)).

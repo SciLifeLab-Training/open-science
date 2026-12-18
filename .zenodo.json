@@ -1,0 +1,146 @@
+{
+  "title": "Open Science in the Swedish context",
+  "upload_type": "lesson",
+  "description": "<p>In accordance with the international EUA Agenda for Open Science 2025, Sweden has committed itself to implement Open Science into its higher education by 2026, with clear paths mapped by SUHF&#x27;s &#x27;Färdplan för öppen vetenskap&#x27; (2021) and KB&#x27;s &#x27;Nationella riktlinjer för öppen vetenskap&#x27; (2024). The training &#x27;Open Science in the Swedish context&#x27; is designed to equip academics across all disciplines with a range of tools needed to implement Open Science practices into every step of their research project lifecycle. In this interactive, hands-on course, participants learn about Open Science through interactive lectures, discussions with guest speakers, and practical assignments. Participants gain first-hand experience with implementing Open Science practices into experimental planning &amp; design, data collection &amp; analysis, sharing &amp; disseminating research output, long-term data accessibility &amp; re-use, and project &amp; researcher evaluation.</p>\n<p>Training dates: 2025-05-05 – 2025-05-27.</p>\n<p>Training website: <a href=\"https://scilifelab-training.github.io/open-science/2505/\">https://scilifelab-training.github.io/open-science/2505/</a></p>",
+  "creators": [
+    {
+      "name": "Luijten, Ineke",
+      "affiliation": "SciLifeLab Training Hub",
+      "orcid": "0000-0001-5768-275X"
+    },
+    {
+      "name": "Kronander, Elin",
+      "affiliation": "NBIS",
+      "orcid": "0000-0003-0280-6318"
+    },
+    {
+      "name": "Rayner, David",
+      "affiliation": "SND",
+      "orcid": "0000-0003-0545-3634"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Anderberg, Sabina",
+      "affiliation": "SUHF & Stockholm University",
+      "orcid": "0000-0002-3344-8130",
+      "type": "ProjectMember"
+    },
+    {
+      "name": "Brückner, Till",
+      "affiliation": "Karolinska Institutet",
+      "orcid": "0000-0001-9346-3319",
+      "type": "ProjectMember"
+    },
+    {
+      "name": "Åkerman, Jonas",
+      "affiliation": "Stockholm University",
+      "orcid": "0000-0001-8852-5458",
+      "type": "ProjectMember"
+    },
+    {
+      "name": "Belfrage, Sara",
+      "affiliation": "Stockholm University",
+      "orcid": "0000-0002-4152-9045",
+      "type": "ProjectMember"
+    },
+    {
+      "name": "Wickham, Abeni",
+      "affiliation": "SciFree",
+      "orcid": "0000-0002-2106-0665",
+      "type": "ProjectMember"
+    },
+    {
+      "name": "Erdmann, Christopher",
+      "affiliation": "SciLifeLab Data Centre",
+      "orcid": "0000-0003-2554-180X",
+      "type": "ProjectMember"
+    },
+    {
+      "name": "Ulfsparre, Sanna Isabel",
+      "affiliation": "Vetenskapsrådet",
+      "orcid": "0000-0002-4474-8366",
+      "type": "ProjectMember"
+    },
+    {
+      "name": "Klein, Amanda",
+      "affiliation": "Vetenskapsrådet",
+      "orcid": "0000-0003-3998-920X",
+      "type": "ProjectMember"
+    },
+    {
+      "name": "Stattin, Erik",
+      "affiliation": "Kungliga Biblioteket",
+      "orcid": "0000-0002-1520-2022",
+      "type": "ProjectMember"
+    },
+    {
+      "name": "Westin Tikkanen, Karin",
+      "affiliation": "SND / University of Gothenburg",
+      "orcid": "0000-0002-9101-0479",
+      "type": "ProjectMember"
+    },
+    {
+      "name": "Waesterberg Tomasson, Lotta",
+      "affiliation": "Vetenskap & Allmänhet",
+      "orcid": "0000-0001-9106-5843",
+      "type": "ProjectMember"
+    },
+    {
+      "name": "Lundquist, Andreas",
+      "affiliation": "Karolinska Institutet Innovations / Stockholm School of Entrepreneurship",
+      "type": "ProjectMember"
+    },
+    {
+      "name": "Williams, Richard",
+      "affiliation": "Technical University of Munich",
+      "orcid": "0000-0003-0039-7450",
+      "type": "ProjectMember"
+    },
+    {
+      "name": "Leonelli, Sabina",
+      "affiliation": "Technical University of Munich",
+      "orcid": "0000-0002-7815-6609",
+      "type": "ProjectMember"
+    },
+    {
+      "name": "Adamaki, Angeliki",
+      "affiliation": "Lund University",
+      "orcid": "0000-0001-7070-8352",
+      "type": "ProjectMember"
+    },
+    {
+      "name": "Ekman, Stefan",
+      "affiliation": "SND",
+      "orcid": "0000-0003-0902-5637",
+      "type": "ProjectMember"
+    }
+  ],
+  "keywords": [
+    "Open Science",
+    "Open Access",
+    "FAIR",
+    "Data reuse",
+    "Researcher evaluation",
+    "Citizen science",
+    "Science communication"
+  ],
+  "subjects": [
+    {
+      "term": "Data management",
+      "identifier": "http://edamontology.org/topic_3071",
+      "scheme": "url"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "version": "2505",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://scilifelab-training.github.io/open-science/2505/",
+      "relation": "isSupplementedBy",
+      "resource_type": "other"
+    }
+  ]
+}
