@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.3.340">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Overview</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./img/favicon.png" rel="icon" type="image/png">
+<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap.min.css" rel="stylesheet" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 20,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit"
+  }
+}</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org/",
+  "@type": "Course",
+  "@id": "https://scilifelab-training.github.io/open-science/#course",
+  "http://purl.org/dc/terms/conformsTo": {
+    "@id": "https://bioschemas.org/profiles/Course/1.0-RELEASE"
+  },
+  "name": "Open Science in the Swedish context",
+  "description": "This interdisciplinary course equips researchers with practical tools and strategies for integrating Open Science practices throughout the research lifecycle. The 2027 STEM edition focuses on the practices that matter most in science, technology, engineering and mathematics: planning and preregistering studies, managing and reusing research data, sharing code and software, choosing repositories, persistent identifiers and licences, and publishing results Open Access in the formats common in STEM. Through interactive lectures, discussions with guest speakers and hands-on activities, participants also explore intellectual property, citizen science, sharing research in the age of AI, new ways of assessing researchers, and communicating research to the public.",
+  "keywords": "Open Science, FAIR, Data sharing, Research software, Open Access, Preregistration, Citizen science, Science communication, STEM",
+  "about": [
+    {
+      "@type": "DefinedTerm",
+      "@id": "http://edamontology.org/topic_3071",
+      "name": "Data management",
+      "url": "http://edamontology.org/topic_3071",
+      "termCode": "topic_3071",
+      "inDefinedTermSet": "http://edamontology.org"
+    }
+  ],
+  "url": "https://scilifelab-training.github.io/open-science/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "educationalLevel": "Beginner",
+  "teaches": [
+    "Explain what Open Science is, and discuss the benefits and challenges that come with its implementation, specifically in the Swedish context",
+    "Describe the most common Open Science practices throughout every step of the research project lifecycle",
+    "Share research data and software openly, with suitable repositories, persistent identifiers, metadata and licences",
+    "Implement Open Science practices into their own workflow"
+  ],
+  "coursePrerequisites": [
+    "The principles of scientific research and methodology",
+    "How research outputs are usually shared, for example in journals and at conferences",
+    "How the Swedish research system is organised, including universities and funding bodies",
+    "A laptop"
+  ],
+  "audience": {
+    "@type": "Audience",
+    "audienceType": "PhD students, postdocs, researchers, PIs and other employees at Swedish universities, in particular in science, technology, engineering and mathematics (STEM)."
+  },
+  "provider": [
+    {
+      "@type": "Organization",
+      "name": "NBIS"
+    },
+    {
+      "@type": "Organization",
+      "name": "SND"
+    },
+    {
+      "@type": "Organization",
+      "name": "SciLifeLab Training Hub"
+    }
+  ],
+  "creator": [
+    {
+      "@type": "Person",
+      "name": "Carolin Rebernig-Hedman",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "NBIS"
+      }
+    },
+    {
+      "@type": "Person",
+      "name": "Ineke Luijten",
+      "@id": "https://orcid.org/0000-0001-5768-275X",
+      "identifier": "https://orcid.org/0000-0001-5768-275X",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "SciLifeLab Training Hub"
+      }
+    },
+    {
+      "@type": "Person",
+      "name": "David Rayner",
+      "@id": "https://orcid.org/0000-0003-0545-3634",
+      "identifier": "https://orcid.org/0000-0003-0545-3634",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "SND"
+      }
+    }
+  ],
+  "hasCourseInstance": [
+    {
+      "@type": "CourseInstance",
+      "@id": "https://scilifelab-training.github.io/open-science/2705/#course-instance",
+      "http://purl.org/dc/terms/conformsTo": {
+        "@id": "https://bioschemas.org/profiles/CourseInstance/1.0-RELEASE"
+      },
+      "courseMode": "In-person",
+      "location": "BMC, Uppsala",
+      "startDate": "2027-05-10",
+      "endDate": "2027-05-13",
+      "inLanguage": "en",
+      "instructor": [
+        {
+          "@type": "Person",
+          "name": "Carolin Rebernig-Hedman",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "NBIS"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Ineke Luijten",
+          "@id": "https://orcid.org/0000-0001-5768-275X",
+          "identifier": "https://orcid.org/0000-0001-5768-275X",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "SciLifeLab Training Hub"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "David Rayner",
+          "@id": "https://orcid.org/0000-0003-0545-3634",
+          "identifier": "https://orcid.org/0000-0003-0545-3634",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "SND"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Sarosh Bejai Ramachandra",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "SLU Holding"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Till Brückner",
+          "@id": "https://orcid.org/0000-0001-9346-3319",
+          "identifier": "https://orcid.org/0000-0001-9346-3319",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "Karolinska Institutet"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Lotta Waesterberg Tomasson",
+          "@id": "https://orcid.org/0000-0001-9106-5843",
+          "identifier": "https://orcid.org/0000-0001-9106-5843",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "Vetenskap & Allmänhet"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Elin Kronander",
+          "@id": "https://orcid.org/0000-0003-0280-6318",
+          "identifier": "https://orcid.org/0000-0003-0280-6318",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "NBIS"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Sonja Mathias",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "NBIS"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Sanja Halling",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "Vetenskapsrådet"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Karin Westin Tikkanen",
+          "@id": "https://orcid.org/0000-0002-9101-0479",
+          "identifier": "https://orcid.org/0000-0002-9101-0479",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "SND / University of Gothenburg"
+          }
+        }
+      ],
+      "organizer": [
+        {
+          "@type": "Organization",
+          "name": "NBIS"
+        },
+        {
+          "@type": "Organization",
+          "name": "SND"
+        },
+        {
+          "@type": "Organization",
+          "name": "SciLifeLab Training Hub"
+        }
+      ],
+      "url": "https://scilifelab-training.github.io/open-science/2705/"
+    }
+  ]
+}
+</script>
+<script src="js/schedule.js"></script>
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div id="quarto-search-results"></div>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content column-page" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Overview</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+</header>
+
+<div class="course-shell">
+<div class="template-banner previous-instance-banner" data-instance="2705" hidden="">
+<p><strong>This is an older instance of this training.</strong> For the latest information, visit the newest training instance: <a href="#"><span data-current-label=""></span> →</a></p>
+</div>
+<script>
+(function () {
+  var banner = document.currentScript.previousElementSibling;
+  var slug = banner && banner.dataset.instance;
+  if (!slug || !window.fetch) {
+    return;
+  }
+
+  var path = window.location.pathname;
+  var position = path.indexOf("/" + slug + "/");
+  if (position < 0) {
+    return;
+  }
+
+  var root = window.location.origin + path.slice(0, position + 1);
+
+  fetch(root + "instances.json", { cache: "no-cache" })
+    .then(function (response) {
+      return response.ok ? response.json() : null;
+    })
+    .then(function (data) {
+      var instances = (data && data.instances) || [];
+      var self = instances.filter(function (item) {
+        return item.slug === slug;
+      })[0];
+      var current = instances.filter(function (item) {
+        return item.status === "current";
+      })[0];
+
+      if (!self || !current || self.status !== "previous") {
+        return;
+      }
+
+      var link = banner.querySelector("a");
+      link.href = new URL(current.url, root).href;
+      banner.querySelector("[data-current-label]").textContent = current.label;
+      banner.hidden = false;
+    })
+    .catch(function () {});
+})();
+</script>
+<div class="course-navbar">
+<div class="course-navbar-layout">
+<div class="course-navbar-content">
+<div class="course-navbar-title">
+<h1>
+Open Science in the Swedish context
+</h1>
+</div>
+<div class="course-navbar-menu">
+<div class="course-navbar-links">
+<a class="course-navbar-link" href="./index.html" data-page="index.qmd">Overview</a> <a class="course-navbar-link" href="./content/index.html" data-page="content/index.qmd">Content</a> <a class="course-navbar-link" href="./schedule.html" data-page="schedule.qmd">Schedule</a>
+<div class="course-navbar-dropdown">
+<button class="course-navbar-link course-navbar-dropdown-toggle" type="button" aria-haspopup="true">
+Information<i class="bi bi-chevron-down course-navbar-dropdown-icon"></i>
+</button>
+<div class="course-navbar-dropdown-menu">
+<p><a class="course-navbar-dropdown-link" href="./preparation.html" data-page="preparation.qmd">Preparation</a> <a class="course-navbar-dropdown-link" href="./practicalities.html" data-page="practicalities.qmd">Practicalities</a> <a class="course-navbar-dropdown-link" href="./team.html" data-page="team.qmd">Team</a> <a class="course-navbar-dropdown-link" href="./syllabus.html" data-page="syllabus.qmd">Syllabus</a></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="course-navbar-brand">
+<p><img src="img/scilifelab-logo-full-neg.png" alt="SciLifeLab" class="course-navbar-logo course-navbar-logo-full" style="height: 46px; width: auto;"> <img src="img/scilifelab-logo-neg.png" alt="" class="course-navbar-logo course-navbar-logo-symbol" style="height: 46px; width: auto;"></p>
+</div>
+</div>
+</div>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const currentPage =
+        window.location.pathname.split("/").pop() || "index.html";
+
+    document.querySelectorAll("[data-page]").forEach(function (link) {
+        const page = link.dataset.page;
+
+        if (!page) {
+            return;
+        }
+
+        const expectedPage = page.replace(".qmd", ".html");
+
+        if (expectedPage !== currentPage) {
+            return;
+        }
+
+        if (link.classList.contains("course-navbar-dropdown-link")) {
+            link.classList.add("course-navbar-dropdown-link-active");
+        } else {
+            link.classList.add("course-navbar-link-active");
+        }
+    });
+});
+</script>
+<script>
+(function () {
+  var training = "Open Science in the Swedish context";
+
+  function apply() {
+    var path = window.location.pathname;
+    if (path.slice(-1) === "/") {
+      path += "index.html";
+    }
+
+    // The navigation link whose page this is. The longest match wins,
+    // so content/index.html is not taken for the overview page.
+    var best = null;
+    document.querySelectorAll("[data-page]").forEach(function (link) {
+      var target = "/" + link.dataset.page.replace(/\.qmd$/, ".html");
+      if (path.slice(-target.length) === target &&
+          (!best || target.length > best.target.length)) {
+        best = { target: target, label: link.textContent.trim() };
+      }
+    });
+
+    var page;
+    if (best && best.target === "/index.html") {
+      page = "";
+    } else if (best) {
+      page = best.label;
+    } else {
+      page = document.title.split(" \u2013 ")[0].trim();
+    }
+
+    document.title = page && page !== training
+      ? page + " \u2013 " + training
+      : training;
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", apply);
+  } else {
+    apply();
+  }
+})();
+</script>
+<div class="course-welcome">
+<div class="course-welcome-layout">
+<section id="open-science-in-the-swedish-context" class="level1 course-welcome-text">
+<h1>Open Science in the Swedish context</h1>
+<div class="course-welcome-meta">
+<p><span class="course-welcome-item"> <i class="bi bi-calendar2-event"></i> 10 May 2027 – 13 May 2027 </span></p>
+<p><span class="course-welcome-item"> <i class="bi bi-geo-alt"></i> BMC, Uppsala </span></p>
+</div>
+<section id="open-science-in-the-swedish-context-2027-stem-edition" class="level2">
+<h2 data-anchor-id="open-science-in-the-swedish-context-2027-stem-edition">Open Science in the Swedish context 2027: STEM edition</h2>
+<p>Welcome to the 2027 instance of ‘Open Science in the Swedish context’, four days at BMC in Uppsala. This year’s STEM edition focuses on sharing data and software, and on publishing in the formats used in science, technology, engineering and mathematics. On this website you find the schedule, the session materials, what to prepare, and practical information.</p>
+</section>
+</section>
+</div>
+</div>
+<div class="course-upcoming-section">
+<div class="course-section-label course-upcoming-label">
+<p>NEXT UP</p>
+</div>
+<div class="course-upcoming" data-events="[{&quot;title&quot;: &quot;Introduction to Open Science&quot;, &quot;type&quot;: &quot;lecture&quot;, &quot;group&quot;: &quot;Day 1&quot;, &quot;start&quot;: &quot;2027-05-10T13:00:00&quot;, &quot;end&quot;: &quot;2027-05-10T14:30:00&quot;, &quot;location&quot;: &quot;BMC, Uppsala&quot;, &quot;people&quot;: [&quot;Ineke Luijten&quot;], &quot;content&quot;: &quot;content/day-1/introduction-to-open-science.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Coffee break&quot;, &quot;type&quot;: &quot;break&quot;, &quot;group&quot;: &quot;Day 1&quot;, &quot;start&quot;: &quot;2027-05-10T14:30:00&quot;, &quot;end&quot;: &quot;2027-05-10T15:00:00&quot;, &quot;location&quot;: &quot;&quot;, &quot;people&quot;: [], &quot;content&quot;: &quot;&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Open Science and intellectual property&quot;, &quot;type&quot;: &quot;lecture&quot;, &quot;group&quot;: &quot;Day 1&quot;, &quot;start&quot;: &quot;2027-05-10T15:00:00&quot;, &quot;end&quot;: &quot;2027-05-10T16:30:00&quot;, &quot;location&quot;: &quot;BMC, Uppsala&quot;, &quot;people&quot;: [&quot;Sarosh Bejai Ramachandra&quot;], &quot;content&quot;: &quot;content/day-1/open-science-and-intellectual-property.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Preregistration and registered reports&quot;, &quot;type&quot;: &quot;lecture&quot;, &quot;group&quot;: &quot;Day 2&quot;, &quot;start&quot;: &quot;2027-05-11T09:00:00&quot;, &quot;end&quot;: &quot;2027-05-11T10:15:00&quot;, &quot;location&quot;: &quot;BMC, Uppsala&quot;, &quot;people&quot;: [&quot;Till Br\u00fcckner&quot;], &quot;content&quot;: &quot;content/day-2/preregistration-and-registered-reports.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Coffee break&quot;, &quot;type&quot;: &quot;break&quot;, &quot;group&quot;: &quot;Day 2&quot;, &quot;start&quot;: &quot;2027-05-11T10:15:00&quot;, &quot;end&quot;: &quot;2027-05-11T10:45:00&quot;, &quot;location&quot;: &quot;&quot;, &quot;people&quot;: [], &quot;content&quot;: &quot;&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Citizen science&quot;, &quot;type&quot;: &quot;lecture&quot;, &quot;group&quot;: &quot;Day 2&quot;, &quot;start&quot;: &quot;2027-05-11T10:45:00&quot;, &quot;end&quot;: &quot;2027-05-11T12:00:00&quot;, &quot;location&quot;: &quot;BMC, Uppsala&quot;, &quot;people&quot;: [&quot;Lotta Waesterberg Tomasson&quot;], &quot;content&quot;: &quot;content/day-2/citizen-science.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Lunch&quot;, &quot;type&quot;: &quot;lunch&quot;, &quot;group&quot;: &quot;Day 2&quot;, &quot;start&quot;: &quot;2027-05-11T12:00:00&quot;, &quot;end&quot;: &quot;2027-05-11T13:00:00&quot;, &quot;location&quot;: &quot;&quot;, &quot;people&quot;: [], &quot;content&quot;: &quot;&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Data management plans&quot;, &quot;type&quot;: &quot;workshop&quot;, &quot;group&quot;: &quot;Day 2&quot;, &quot;start&quot;: &quot;2027-05-11T13:00:00&quot;, &quot;end&quot;: &quot;2027-05-11T14:30:00&quot;, &quot;location&quot;: &quot;BMC, Uppsala&quot;, &quot;people&quot;: [&quot;Carolin Rebernig-Hedman&quot;], &quot;content&quot;: &quot;content/day-2/data-management-plans.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Coffee break&quot;, &quot;type&quot;: &quot;break&quot;, &quot;group&quot;: &quot;Day 2&quot;, &quot;start&quot;: &quot;2027-05-11T14:30:00&quot;, &quot;end&quot;: &quot;2027-05-11T15:00:00&quot;, &quot;location&quot;: &quot;&quot;, &quot;people&quot;: [], &quot;content&quot;: &quot;&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Data reuse&quot;, &quot;type&quot;: &quot;workshop&quot;, &quot;group&quot;: &quot;Day 2&quot;, &quot;start&quot;: &quot;2027-05-11T15:00:00&quot;, &quot;end&quot;: &quot;2027-05-11T16:30:00&quot;, &quot;location&quot;: &quot;BMC, Uppsala&quot;, &quot;people&quot;: [&quot;David Rayner&quot;], &quot;content&quot;: &quot;content/day-2/data-reuse.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Publishing and types of Open Access&quot;, &quot;type&quot;: &quot;lecture&quot;, &quot;group&quot;: &quot;Day 3&quot;, &quot;start&quot;: &quot;2027-05-12T09:00:00&quot;, &quot;end&quot;: &quot;2027-05-12T10:15:00&quot;, &quot;location&quot;: &quot;BMC, Uppsala&quot;, &quot;people&quot;: [&quot;Ineke Luijten&quot;], &quot;content&quot;: &quot;content/day-3/publishing-and-types-of-open-access.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Coffee break&quot;, &quot;type&quot;: &quot;break&quot;, &quot;group&quot;: &quot;Day 3&quot;, &quot;start&quot;: &quot;2027-05-12T10:15:00&quot;, &quot;end&quot;: &quot;2027-05-12T10:45:00&quot;, &quot;location&quot;: &quot;&quot;, &quot;people&quot;: [], &quot;content&quot;: &quot;&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Publishing code and software&quot;, &quot;type&quot;: &quot;practical&quot;, &quot;group&quot;: &quot;Day 3&quot;, &quot;start&quot;: &quot;2027-05-12T10:45:00&quot;, &quot;end&quot;: &quot;2027-05-12T12:00:00&quot;, &quot;location&quot;: &quot;BMC, Uppsala&quot;, &quot;people&quot;: [&quot;Sonja Mathias&quot;], &quot;content&quot;: &quot;content/day-3/publishing-code-and-software.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Lunch&quot;, &quot;type&quot;: &quot;lunch&quot;, &quot;group&quot;: &quot;Day 3&quot;, &quot;start&quot;: &quot;2027-05-12T12:00:00&quot;, &quot;end&quot;: &quot;2027-05-12T13:00:00&quot;, &quot;location&quot;: &quot;&quot;, &quot;people&quot;: [], &quot;content&quot;: &quot;&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Repositories, DOIs, metadata and licences&quot;, &quot;type&quot;: &quot;workshop&quot;, &quot;group&quot;: &quot;Day 3&quot;, &quot;start&quot;: &quot;2027-05-12T13:00:00&quot;, &quot;end&quot;: &quot;2027-05-12T14:30:00&quot;, &quot;location&quot;: &quot;BMC, Uppsala&quot;, &quot;people&quot;: [&quot;Elin Kronander&quot;], &quot;content&quot;: &quot;content/day-3/repositories-dois-metadata-and-licences.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Coffee break&quot;, &quot;type&quot;: &quot;break&quot;, &quot;group&quot;: &quot;Day 3&quot;, &quot;start&quot;: &quot;2027-05-12T14:30:00&quot;, &quot;end&quot;: &quot;2027-05-12T15:00:00&quot;, &quot;location&quot;: &quot;&quot;, &quot;people&quot;: [], &quot;content&quot;: &quot;&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Sharing research in the age of AI&quot;, &quot;type&quot;: &quot;lecture&quot;, &quot;group&quot;: &quot;Day 3&quot;, &quot;start&quot;: &quot;2027-05-12T15:00:00&quot;, &quot;end&quot;: &quot;2027-05-12T16:30:00&quot;, &quot;location&quot;: &quot;BMC, Uppsala&quot;, &quot;people&quot;: [], &quot;content&quot;: &quot;content/day-3/sharing-research-in-the-age-of-ai.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Merit assessment: CoARA and discussion&quot;, &quot;type&quot;: &quot;discussion&quot;, &quot;group&quot;: &quot;Day 4&quot;, &quot;start&quot;: &quot;2027-05-13T09:00:00&quot;, &quot;end&quot;: &quot;2027-05-13T10:15:00&quot;, &quot;location&quot;: &quot;BMC, Uppsala&quot;, &quot;people&quot;: [&quot;Sanja Halling&quot;], &quot;content&quot;: &quot;content/day-4/merit-assessment-and-coara.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Coffee break&quot;, &quot;type&quot;: &quot;break&quot;, &quot;group&quot;: &quot;Day 4&quot;, &quot;start&quot;: &quot;2027-05-13T10:15:00&quot;, &quot;end&quot;: &quot;2027-05-13T10:45:00&quot;, &quot;location&quot;: &quot;&quot;, &quot;people&quot;: [], &quot;content&quot;: &quot;&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Science communication&quot;, &quot;type&quot;: &quot;workshop&quot;, &quot;group&quot;: &quot;Day 4&quot;, &quot;start&quot;: &quot;2027-05-13T10:45:00&quot;, &quot;end&quot;: &quot;2027-05-13T12:00:00&quot;, &quot;location&quot;: &quot;BMC, Uppsala&quot;, &quot;people&quot;: [&quot;Karin Westin Tikkanen&quot;], &quot;content&quot;: &quot;content/day-4/science-communication.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Lunch&quot;, &quot;type&quot;: &quot;lunch&quot;, &quot;group&quot;: &quot;Day 4&quot;, &quot;start&quot;: &quot;2027-05-13T12:00:00&quot;, &quot;end&quot;: &quot;2027-05-13T13:00:00&quot;, &quot;location&quot;: &quot;&quot;, &quot;people&quot;: [], &quot;content&quot;: &quot;&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Science Communication Grand Finale&quot;, &quot;type&quot;: &quot;presentation&quot;, &quot;group&quot;: &quot;Day 4&quot;, &quot;start&quot;: &quot;2027-05-13T13:00:00&quot;, &quot;end&quot;: &quot;2027-05-13T14:30:00&quot;, &quot;location&quot;: &quot;BMC, Uppsala&quot;, &quot;people&quot;: [&quot;Karin Westin Tikkanen&quot;], &quot;content&quot;: &quot;content/day-4/grand-finale.html&quot;, &quot;period&quot;: false}]">
+<div class="course-upcoming-card">
+<div class="course-upcoming-day">
+<div class="course-upcoming-weekday">
+
+</div>
+<div class="course-upcoming-date">
+
+</div>
+<div class="course-upcoming-month">
+
+</div>
+</div>
+<div class="course-upcoming-details">
+<div class="course-upcoming-top">
+<p><span class="course-upcoming-time"></span> <span class="course-upcoming-type"></span></p>
+</div>
+<h3 class="course-upcoming-title">
+</h3>
+<div class="course-upcoming-speaker">
+
+</div>
+<div class="course-upcoming-location">
+
+</div>
+</div>
+<div class="course-upcoming-status">
+<div class="course-upcoming-countdown">
+
+</div>
+<p><a class="course-upcoming-link course-text-link" href="./schedule.html"> Full schedule → </a></p>
+</div>
+</div>
+</div>
+</div>
+<div class="course-links">
+<div class="course-section-label">
+<p>QUICK LINKS</p>
+</div>
+<div class="course-links-grid">
+<div class="course-link-card">
+<p><i class="bi bi-folder course-link-icon"></i></p>
+<div class="course-link-content">
+<h3>
+Content
+</h3>
+<p>
+Modules, slides and exercises
+</p>
+<p><a class="course-text-link" href="./content/index.html"> View content → </a></p>
+</div>
+</div>
+<div class="course-link-card">
+<p><i class="bi bi-journal-text course-link-icon"></i></p>
+<div class="course-link-content">
+<h3>
+Syllabus
+</h3>
+<p>
+Description, learning outcomes and prerequisites
+</p>
+<p><a class="course-text-link" href="./syllabus.html"> View syllabus → </a></p>
+</div>
+</div>
+<div class="course-link-card">
+<p><i class="bi bi-calendar2-event course-link-icon"></i></p>
+<div class="course-link-content">
+<h3>
+Schedule
+</h3>
+<p>
+Programme, sessions and timings
+</p>
+<p><a class="course-text-link" href="./schedule.html"> View schedule → </a></p>
+</div>
+</div>
+<div class="course-link-card">
+<p><i class="bi bi-geo-alt course-link-icon"></i></p>
+<div class="course-link-content">
+<h3>
+Practicalities
+</h3>
+<p>
+Venue, travel, accommodation and other practical information
+</p>
+<p><a class="course-text-link" href="./practicalities.html"> View practicalities → </a></p>
+</div>
+</div>
+</div>
+</div>
+<div class="course-home-bottom">
+<div class="course-announcements">
+<div class="course-announcements-content">
+<div class="course-section-label">
+<p>ANNOUNCEMENTS</p>
+</div>
+<div class="course-announcement-empty">
+<p>No active announcements.</p>
+</div>
+</div>
+</div>
+<div class="course-team">
+<div class="course-team-content">
+<div class="course-section-label">
+<p>TEAM</p>
+</div>
+<div class="course-team-member">
+<div class="course-team-details">
+<div class="course-team-name">
+<p>Carolin Rebernig-Hedman</p>
+</div>
+<div class="course-team-role">
+<p>Training lead</p>
+</div>
+<div class="course-team-affiliation">
+<p>NBIS</p>
+</div>
+</div>
+</div>
+<div class="course-team-member">
+<p><img class="course-team-photo" src="img/photos/InekeLuijten.png" alt="Ineke Luijten"></p>
+<div class="course-team-details">
+<div class="course-team-name">
+<p>Ineke Luijten</p>
+</div>
+<div class="course-team-role">
+<p>Training lead</p>
+</div>
+<div class="course-team-affiliation">
+<p>SciLifeLab Training Hub</p>
+</div>
+</div>
+</div>
+<p><a class="course-team-link course-text-link" href="./team.html"></a></p><a class="course-team-link course-text-link" href="./team.html">
+<p>View full team →</p>
+</a><p><a class="course-team-link course-text-link" href="./team.html"></a></p>
+</div>
+</div>
+</div>
+<div class="landing-footer">
+<div class="landing-footer__meta">
+<p>
+By NBIS, SND and SciLifeLab Training Hub. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+</p>
+<p>
+This website was built using the <a href="https://github.com/SciLifeLab-Training/scilifelab-training-template">SciLifeLab Training Webpage Template</a> and is hosted on GitHub Pages.
+</p>
+</div>
+<div class="landing-footer__actions">
+<a href="https://github.com/SciLifeLab-Training/open-science" class="landing-footer__image-link"><img src="img/github-neg.png" alt="GitHub repository" class="landing-footer__image"></a>
+</div>
+</div>
+</div>
+
+
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button', {
+    text: function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+  });
+  clipboard.on('success', function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  });
+  function tippyHover(el, contentFn) {
+    const config = {
+      allowHTML: true,
+      content: contentFn,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start'
+    };
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      return note.innerHTML;
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+</div> <!-- /content -->
+
+
+
+</body></html>

@@ -1,0 +1,3484 @@
+/* ==========================================================================
+   Fonts
+   ========================================================================== */
+
+/* Main typeface used throughout the training instance website. */
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@300;400;600;700&display=swap");
+
+/* ==========================================================================
+   Course page design settings
+   ========================================================================== */
+
+/* Defines shared layout values used across the course website.*/
+:root {
+    /* Horizontal padding used around course content. */
+    --course-content-padding: 2.5rem;
+    /* Maximum width of the navbar, page content and footer. */
+    --course-shell-max-width: 1135px;
+    /* White space kept on each side of the page. */
+    --course-shell-gutter: 1.35rem;
+
+    /* Colours used across the course website. */
+    --course-color-primary: #045c64;
+    --course-color-link: #087584;
+    --course-color-accent: #9cc31c;
+    --course-color-text: #222;
+    --course-color-muted: #777;
+    --course-color-border: #d9e0e3;
+    --course-color-border-light: #ececec;
+    --course-color-surface: #f7f9fa;
+}
+
+/* Style standard text links. */
+.course-text-link {
+    color: var(--course-color-link);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* Underline standard text links when hovered. */
+.course-text-link:hover {
+    color: var(--course-color-primary);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+/* ==========================================================================
+   Quarto layout overrides
+   ========================================================================== */
+
+/* Hide Quarto's default page title because training page titles are rendered
+ * by the training website components. */
+#title-block-header {
+    display: none;
+}
+
+/* ==========================================================================
+   Base page layout
+   ========================================================================== */
+
+/* Remove the browser's default body margin and set the main typeface. */
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Lato", "Helvetica Neue", sans-serif;
+    font-size: 0.90rem;
+}
+
+/* Remove Quarto's default content width, margins, and padding so the course
+ * website can control the page layout.*/
+#quarto-content {
+    width: 100%;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    min-height: 100vh;
+}
+
+/* Remove Quarto's default margins and padding from the main content area. */
+#quarto-content main.content {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Define the content row in Quarto's page grid. */
+#quarto-content.page-rows-contents {
+    grid-template-rows: [content-top] 1fr [content-bottom];
+}
+
+/* Place the main content in the content row and use a vertical flex layout
+ * for its child elements.*/
+#quarto-content.page-rows-contents>main.content {
+    grid-row: content-top;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Let normal course pages span the full Quarto grid so the course shell,
+ * not Quarto's grid columns, controls the side spacing. */
+#quarto-content>main.content:has(> .course-shell) {
+    grid-column: screen-start / screen-end;
+}
+
+/* Use a vertical flex layout for the course page, centred with a shared maximum width and side gutter.
+ * The flexible height allows shorter pages to fill the viewport. */
+.course-shell {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    width: min(var(--course-shell-max-width),
+            calc(100% - 2 * var(--course-shell-gutter)));
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+}
+
+/* ==========================================================================
+   Shared training content
+   ========================================================================== */
+
+/* Make the main content sections fill their container.*/
+.course-page-header,
+.course-welcome,
+.course-links,
+.course-announcements,
+.course-team,
+.course-team-page,
+.course-preparation,
+.course-schedule {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Add standard spacing around the training page header. */
+.course-page-header {
+    padding: 1rem var(--course-content-padding);
+}
+
+/* ==========================================================================
+   TEMPLATE AND ARCHIVED BANNER
+   ========================================================================== */
+
+/* Display a banner above the page content to identify a template or direct
+ * visitors to a newer training instance. */
+.template-banner {
+    padding: 0.8rem 2rem;
+    text-align: center;
+    font-size: 0.95rem;
+    background: #f3dfb3;
+    color: #292929;
+}
+
+/* The banner for older instances stays hidden until the script in the
+ * page finds that a newer instance is current. */
+.template-banner[hidden] {
+    display: none;
+}
+
+/* Remove the default paragraph margin inside the banner. */
+.template-banner p {
+    margin: 0;
+}
+
+/* Emphasise links in the banner and make them visibly underlined. */
+.template-banner a {
+    color: #292929;
+    font-weight: 700;
+    margin-left: 0.4rem;
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+}
+
+/* ==========================================================================
+    NAVBAR
+   ========================================================================== */
+
+/* Provide the full-width teal gradient background for the navbar. */
+.course-navbar {
+    background:
+        linear-gradient(135deg,
+            var(--course-color-primary) 0%,
+            #0d6d75 55%,
+            var(--course-color-primary) 100%);
+    color: white;
+    border-radius: 0 0 6px 6px;
+}
+
+/* Define the two-column grid used to arrange the navbar content. */
+.course-navbar-layout {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-rows: auto auto;
+    padding: 1rem var(--course-content-padding);
+}
+
+/* Allow the title and navigation menu to participate directly in the navbar grid. */
+.course-navbar-content {
+    display: contents;
+}
+
+/* Place the training title in the upper-left area of the navbar. */
+.course-navbar-title {
+    align-self: center;
+}
+
+/* Style the training title displayed in the navbar. */
+.course-navbar-title h1 {
+    margin: 0;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: 0.025em;
+}
+
+/* Arrange the navbar logo elements in a horizontal row. */
+.course-navbar .course-navbar-brand {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 1rem;
+}
+
+/* Prevent Quarto-generated paragraphs from affecting the logo layout. */
+.course-navbar .course-navbar-brand p {
+    display: contents;
+}
+
+/* Display the navbar logo without distorting its proportions. */
+.course-navbar .course-navbar-logo {
+    display: block;
+    width: auto;
+    object-fit: contain;
+    flex: 0 0 auto;
+}
+
+.course-navbar .course-navbar-logo-symbol {
+    display: none;
+}
+
+/* Place the navigation menu below the course title. */
+.course-navbar-menu {
+    grid-row: 2;
+    padding-top: 0.85rem;
+}
+
+/* Arrange the main navigation items horizontally. */
+.course-navbar-links {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+    height: 30px;
+}
+
+/* Prevent Quarto-generated paragraphs from affecting the navigation layout. */
+.course-navbar-links p {
+    display: contents;
+}
+
+/* Define the shared appearance of main navbar links and the Information dropdown toggle. */
+.course-navbar-link {
+    display: inline-flex;
+    align-items: center;
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 0.80rem;
+    font-weight: 400;
+    line-height: 1.2;
+    text-transform: uppercase;
+    text-decoration: none;
+    white-space: nowrap;
+    border: none;
+    border-radius: 6px;
+    background: transparent;
+    transition:
+        color 0.15s ease;
+}
+
+/* Brighten navigation links when the pointer is over them. */
+.course-navbar-link:hover {
+    color: white;
+}
+
+/* Highlight the page currently being viewed in the navigation menu. */
+.course-navbar-link-active {
+    padding: 0.45rem 0.85rem;
+    color: white;
+    font-weight: 600;
+    background: #43858B;
+    border-radius: 6px;
+}
+
+/* Provide the positioning context for the dropdown menu. */
+.course-navbar-dropdown {
+    position: relative;
+}
+
+/* Style the small downward arrow beside the Information label. */
+.course-navbar-dropdown-icon {
+    margin-left: 0.4rem;
+    font-size: 0.7rem;
+    line-height: 1;
+    transition: transform 0.15s ease;
+}
+
+/* Rotate the arrow when the dropdown is hovered or receives keyboard focus. */
+.course-navbar-dropdown:hover .course-navbar-dropdown-icon,
+.course-navbar-dropdown:focus-within .course-navbar-dropdown-icon {
+    transform: rotate(180deg);
+}
+
+/* Shows the dropdown when hovering over Information or when it receives keyboard focus. */
+.course-navbar-dropdown:hover .course-navbar-dropdown-menu,
+.course-navbar-dropdown:focus-within .course-navbar-dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* Position and style the dropdown panel. */
+.course-navbar-dropdown-menu {
+    position: absolute;
+    z-index: 1000;
+    min-width: 180px;
+    padding: 0.35rem 0;
+    background: white;
+    border: 1px solid var(--course-color-border);
+    border-radius: 4px;
+    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.12);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-4px);
+    transition:
+        opacity 0.15s ease,
+        transform 0.15s ease,
+        visibility 0.15s ease;
+    top: calc(100% + 0.45rem);
+    left: 0;
+}
+
+/* Style individual links inside the dropdown. */
+.course-navbar-dropdown-link {
+    display: block;
+    padding: 0.55rem 0.9rem;
+    color: var(--course-color-text);
+    font-size: 0.85rem;
+    font-weight: 400;
+    line-height: 1.3;
+    text-decoration: none;
+    transition:
+        color 0.15s ease,
+        background-color 0.15s ease;
+}
+
+/* Highlight dropdown links when hovered or focused. */
+.course-navbar-dropdown-link:hover,
+.course-navbar-dropdown-link:focus {
+    color: var(--course-color-link);
+    background: var(--course-color-surface);
+    text-decoration: none;
+}
+
+/* Highlight the active page within the dropdown. */
+.course-navbar-dropdown-link-active {
+    color: var(--course-color-primary);
+    font-weight: 600;
+    background: var(--course-color-surface);
+}
+
+/* ==========================================================================
+   FOOTER
+   ========================================================================== */
+
+/* Control footer layout and padding. */
+.landing-footer {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    margin-top: auto;
+    padding: 0.9rem clamp(0.75rem, 2vw, 1rem);
+    min-height: 4.2rem;
+    background: #b8b8b8;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    border-radius: 6px 6px 0 0;
+}
+
+/* Position the footer text and allow it to use the available width. */
+.landing-footer__meta {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Style footer text. */
+.landing-footer__meta p {
+    margin: 0;
+    font-size: 0.70rem;
+    line-height: 1.25;
+    color: rgba(255, 255, 255, .9);
+}
+
+/* Position footer text. */
+.landing-footer__meta p+p {
+    margin-top: 0.45rem;
+}
+
+/* Position and size the repository logo. */
+.landing-footer__image {
+    display: block;
+    height: 2rem;
+    width: auto;
+}
+
+/* Style the footer links. */
+.landing-footer a {
+    color: inherit;
+    text-decoration: underline;
+}
+
+/* Change footer link colour on hover. */
+.landing-footer a:hover {
+    color: var(--course-color-primary);
+}
+
+/* ==========================================================================
+   WELCOME SECTION - Overview page 
+   ========================================================================== */
+
+/* Create a two-column layout for the welcome text and supporting image. */
+.course-welcome-layout {
+    display: grid;
+    grid-template-columns: 3fr 3fr;
+    gap: 1rem;
+}
+
+/* Add consistent spacing around the welcome section. */
+.course-welcome {
+    position: relative;
+    padding: 1rem var(--course-content-padding);
+}
+
+/* Style the main course heading displayed at the top of the welcome section. */
+.course-welcome h1 {
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-bottom: 1.25rem;
+    max-width: 26ch;
+}
+
+/* Arrange the course metadata - dates and location - in a horizontal row. */
+.course-welcome-meta {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 1.0rem;
+}
+
+/* Control the size of custom icons within metadata row. */
+.course-welcome-icon {
+    width: 18px;
+    height: 18px;
+}
+
+/* Control the color of custom icons within metadata row. */
+.course-welcome-item i {
+    color: var(--course-color-accent);
+}
+
+/* Style and align the metadata item text. */
+.course-welcome-item {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    color: #555;
+    font-size: 0.80rem;
+}
+
+/* Style the introductory heading shown beneath the course metadata. */
+.course-welcome h2 {
+    color: var(--course-color-primary);
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-top: 0;
+    margin-bottom: 1rem;
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+/* Limit the line length of the welcome text. */
+.course-welcome p {
+    max-width: 55ch;
+}
+
+/* Control the welcome graphic to the right of the welcome text. */
+.course-welcome-graphic {
+    display: block;
+    height: 340px;
+    width: auto;
+    max-width: none;
+    margin-left: auto;
+
+}
+
+/* Control the welcome graphic overflow on smaller screens. */
+.course-welcome-image {
+    overflow: hidden;
+}
+
+/* Style the divider between the welcome section and the next section. */
+.course-welcome::after {
+    content: "";
+    position: absolute;
+    left: var(--course-content-padding);
+    right: var(--course-content-padding);
+    bottom: 0;
+    height: 1px;
+    background: var(--course-color-border-light);
+}
+
+/* ==========================================================================
+    REGISTRATION SECTION - Overview page 
+   ========================================================================== */
+
+/* Control the registration section positioning and styling. */
+.course-registration {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    column-gap: 2.5rem;
+    margin: 1.5rem var(--course-content-padding);
+    padding: 0.7rem 1.5rem;
+    background: #eef7f7;
+    border: 1px solid #dcebec;
+    border-radius: 6px;
+}
+
+/* Control the vertical alignment of section text. */
+.course-registration-content {
+    transform: translateY(0.45rem);
+}
+
+/* Style the 'registration is open' title text. */
+.course-registration-title {
+    margin: 0 0 0.2rem;
+    color: var(--course-color-primary);
+    font-size: 0.85rem;
+    font-weight: 700;
+    line-height: 1.35;
+    letter-spacing: 0.10em;
+    text-transform: uppercase;
+}
+
+/* Style the registration deadline text. */
+.course-registration-deadline {
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.6;
+    color: var(--course-color-text);
+}
+
+/* Style the training fee text. */
+.course-registration-fee {
+    margin: 0.05rem 0 0;
+    font-size: 0.85rem;
+    font-weight: 400;
+    line-height: 1.4;
+    color: var(--course-color-text);
+}
+
+/* Style the training fee note text. */
+.course-registration-note {
+    max-width: 75ch;
+    margin: 0.1rem 0 0;
+    color: #666;
+    font-size: 0.75rem;
+    line-height: 1.35;
+}
+
+/* Style the registration link button. */
+.course-registration-button {
+    display: inline-flex;
+    padding: 0.65rem 1.1rem;
+    background: var(--course-color-accent);
+    border-radius: 6px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    line-height: 1.2;
+    text-decoration: none;
+    color: #ffffff;
+    transform: translateY(0.45rem);
+}
+
+/* Style hover effect for the registration link button. */
+.course-registration-button:hover {
+    background: #8aad18;
+    text-decoration: none;
+}
+
+/* ==========================================================================
+   NEXT UP SECTION - Overview page 
+   ========================================================================== */
+
+/* Add spacing around the next up section. */
+.course-upcoming-section {
+    padding: 1.5rem var(--course-content-padding) 0;
+}
+
+/* Style the section label displayed above the next up section. */
+.course-section-label {
+    color: var(--course-color-primary);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.10em;
+    text-transform: uppercase;
+}
+
+/* Position and style the next up card. */
+.course-upcoming-card {
+    position: relative;
+    display: grid;
+    grid-template-columns: 80px 1fr 150px;
+    gap: 3rem;
+    padding: 1.5rem 2rem;
+    border: 1px solid var(--course-color-border-light);
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .03);
+}
+
+/* Add the accent stripe to the left edge of the next up card. */
+.course-upcoming-card::before {
+    content: "";
+    position: absolute;
+    left: -1px;
+    top: -1px;
+    bottom: -1px;
+    width: 4px;
+    background: var(--course-color-accent);
+    border-radius: 6px 0 0 6px;
+}
+
+/* Arrange the event date as a vertically centered column. */
+.course-upcoming-day {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    font-size: 0.80rem;
+    font-weight: 400;
+}
+
+/* Style the day of the month within the event date column. */
+.course-upcoming-date {
+    color: var(--course-color-primary);
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.1;
+    margin: 0.15rem 0;
+}
+
+/* Style the month beneath the event date. */
+.course-upcoming-month {
+    color: var(--course-color-text);
+    font-size: 0.80rem;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+/* Control the divider between the date column and the event details. */
+.course-upcoming-day::after {
+    content: "";
+    position: absolute;
+    right: -1rem;
+    top: 5%;
+    bottom: 5%;
+    width: 1px;
+    background: var(--course-color-border-light);
+}
+
+/* Style the scheduled start time for the upcoming event. */
+.course-upcoming-time,
+.course-schedule-time {
+    font-size: 0.80rem;
+    font-weight: 600;
+    color: #555;
+}
+
+/* Highlight the event type using a coloured badge.
+ * The colours come from the event type variables below. */
+.course-upcoming-type {
+    display: inline-block;
+    padding: 0.2rem 0.6rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    border-radius: 999px;
+    margin-left: 1rem;
+    background: var(--course-type-bg, var(--course-color-border-light));
+    color: var(--course-type-color, #555);
+}
+
+/* Event type colours, used by the badges and the schedule timeline dots.
+ * Each type only sets variables, so the class can sit on any element. */
+.course-type-lecture {
+    --course-type-bg: #e8f3f4;
+    --course-type-color: var(--course-color-primary);
+}
+
+.course-type-workshop {
+    --course-type-bg: #eef6e8;
+    --course-type-color: #5f7f15;
+}
+
+.course-type-practical {
+    --course-type-bg: #fff2dc;
+    --course-type-color: #9b6200;
+}
+
+.course-type-discussion {
+    --course-type-bg: #f3e8f8;
+    --course-type-color: #6b3f8f;
+}
+
+.course-type-break {
+    --course-type-bg: #eceff1;
+    --course-type-color: #5f6b72;
+}
+
+.course-type-welcome {
+    --course-type-bg: #e8f3f4;
+    --course-type-color: var(--course-color-primary);
+}
+
+.course-type-lunch {
+    --course-type-bg: #eef6e8;
+    --course-type-color: #5f7f15;
+}
+
+.course-type-presentation {
+    --course-type-bg: #e9eef8;
+    --course-type-color: #405a8a;
+}
+
+.course-type-assessment {
+    --course-type-bg: #f8e8e8;
+    --course-type-color: #9a4040;
+}
+
+.course-type-group-work {
+    --course-type-bg: #f3e8f8;
+    --course-type-color: #6b3f8f;
+}
+
+.course-type-exercise {
+    --course-type-bg: #fff2dc;
+    --course-type-color: #9b6200;
+}
+
+.course-type-consultation {
+    --course-type-bg: #e8f1f7;
+    --course-type-color: #416b85;
+}
+
+.course-type-quiz {
+    --course-type-bg: #f0eaf7;
+    --course-type-color: #704c91;
+}
+
+.course-type-feedback {
+    --course-type-bg: #e8f4ed;
+    --course-type-color: #39704f;
+}
+
+.course-type-seminar {
+    --course-type-bg: var(--course-color-border-light);
+    --course-type-color: #555;
+}
+
+/* Style the upcoming event title. */
+.course-upcoming-title {
+    margin: 0.75rem 0;
+    font-size: 1.15rem;
+    font-weight: 600;
+    line-height: 1.35;
+    color: var(--course-color-text);
+}
+
+/* Style the upcoming event title when it's a link. */
+.course-upcoming-title a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Style the upcoming event title when hovered. */
+.course-upcoming-title a:hover {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
+
+/* Align and style the upcoming event presenter and location metadata. */
+.course-upcoming-speaker,
+.course-upcoming-location {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--course-color-muted);
+    font-size: 0.75rem;
+    margin-top: 0.35rem;
+}
+
+/* Arrange the countdown and full schedule link within the right-hand column of the next up card. */
+.course-upcoming-status {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+    text-align: right;
+}
+
+/* Style the relative time remaining until the event begins. */
+.course-upcoming-countdown {
+    font-size: 0.80rem;
+    color: #555;
+}
+
+/* Size the link to the full course schedule. */
+.course-upcoming-link {
+    font-size: 0.85rem;
+}
+
+/* ==========================================================================
+   QUICK LINKS SECTION - Overview page 
+   ========================================================================== */
+
+/* Add spacing around the quick links section. */
+.course-links {
+    padding: 2rem var(--course-content-padding) 0;
+}
+
+/* Display the quick links as a responsive two-column grid. */
+.course-links-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 2.5rem;
+    row-gap: 0.5rem;
+    border-bottom: 1px solid var(--course-color-border-light);
+}
+
+/* Layout for an individual quick link card. */
+.course-link-card {
+    display: flex;
+    gap: 1.8rem;
+    padding: 1rem 0;
+    border-top: 1px solid var(--course-color-border-light);
+}
+
+/* Style the Bootstrap icon displayed to the left of each quick link. */
+.course-link-icon {
+    color: var(--course-color-accent);
+    font-size: 1.7rem;
+    margin-top: 0.15rem;
+}
+
+/* Style the title of the quick link. */
+.course-link-content h3 {
+    margin: 0 0 0.35rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--course-color-primary);
+}
+
+/* Style the text of the quick link. */
+.course-link-content p {
+    margin: 0 0 0.45rem;
+    font-size: 0.80rem;
+}
+
+/* Size the quick link. */
+.course-link-content a {
+    font-size: 0.80rem;
+}
+
+/* ==========================================================================
+   ANNOUNCEMENTS SECTION - Overview page 
+   ========================================================================== */
+
+/* Display the announcements and team preview side by side. */
+.course-home-bottom {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-top: 0.5rem;
+}
+
+/* Add spacing around the announcements/team section. */
+.course-announcements {
+    padding: 2rem var(--course-content-padding) 0;
+}
+
+/* Add spacing around the announcements section.*/
+.course-announcements-content {
+    padding-top: 1.5rem;
+    margin-top: -2rem;
+}
+
+/* Add timeline before announcements.*/
+.course-announcement::before {
+    content: "";
+    position: absolute;
+    left: 7px;
+    top: 0.7rem;
+    bottom: 0;
+    width: 1px;
+    background: var(--course-color-border-light);
+}
+
+/* Add green circle in the timeline before announcements.*/
+.course-announcement::after {
+    content: "";
+    position: absolute;
+    left: 3px;
+    top: 0.35rem;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--course-color-accent);
+}
+
+/* Position each individual announcement. */
+.course-announcement {
+    position: relative;
+    padding-left: 1.8rem;
+    padding-bottom: 0.8rem;
+    max-width: 55ch;
+}
+
+/* Style individual announcement date. */
+.course-announcement-date {
+    font-size: 0.80rem;
+    font-weight: 600;
+    color: var(--course-color-text);
+    margin-bottom: 0.1rem;
+}
+
+/* Style individual announcement title. */
+.course-announcement-title {
+    margin: 0 0 0.15rem;
+    font-size: 0.80rem;
+    font-weight: 600;
+    color: var(--course-color-text);
+}
+
+/* Style individual announcement text. */
+.course-announcement p {
+    margin: 0;
+    color: #666;
+    font-size: 0.75rem;
+    line-height: 1.4;
+}
+
+/* Position and size the 'view all announcements' link. */
+.course-announcements-link {
+    display: inline-block;
+    margin-top: 0.75rem;
+    margin-bottom: 1.8rem;
+    font-size: 0.80rem;
+}
+
+/* Style empty announcement box. */
+.course-announcement-empty {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100px;
+    color: #666;
+    font-size: 0.80rem;
+    line-height: 1.5;
+}
+
+/* ==========================================================================
+   TEAM SECTION - Overview page 
+   ========================================================================== */
+
+/* Add spacing around the team section.*/
+.course-team {
+    padding: 2rem var(--course-content-padding) 0;
+}
+
+/* Add spacing around the content of the team section.*/
+.course-team-content {
+    padding-top: 1.5rem;
+    margin-top: -2rem;
+}
+
+/* Control spacing between each team member card. */
+.course-team-member {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 0.1rem;
+}
+
+/* Style team member photo. */
+.course-team-photo {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+/* Group team member text. */
+.course-team-details p {
+    margin: 0;
+}
+
+/* Style team member name. */
+.course-team-name {
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+/* Style team member role. */
+.course-team-role {
+    font-size: 0.75rem;
+    color: #666;
+}
+
+/* Style team member affiliation. */
+.course-team-affiliation {
+    font-size: 0.80rem;
+}
+
+/* Size the 'view full team' link. */
+.course-team-link {
+    font-size: 0.80rem;
+}
+
+/* ==========================================================================
+   CONTENT Pages
+   ========================================================================== */
+
+/* Add spacing and positioning around the page. */
+html.course-content-page #quarto-content>main.content {
+    padding: 3.0rem var(--course-content-padding) 0 !important;
+}
+
+/* Add spacing and positioning around the page. */
+html.course-content-page body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Let the content grid fill the page, so the footer stays at the bottom of short pages. The footer and previous / next navigation are moved
+ * into this grid by the content page script. */
+html.course-content-page #quarto-content {
+    min-height: 0 !important;
+    flex: 1 0 auto;
+    grid-template-rows: [content-top] auto [content-bottom] auto 1fr;
+}
+
+/* Place the previous / next navigation and the footer below the content, across the full width of the grid. */
+html.course-content-page #quarto-content > .course-content-next-navigation {
+    grid-column: screen-start / screen-end;
+    grid-row: 2;
+    padding-top: 1.5rem;
+}
+
+html.course-content-page #quarto-content > .landing-footer {
+    grid-column: screen-start / screen-end;
+    grid-row: 3;
+    align-self: end;
+    padding-top: 0.9rem;
+}
+
+/* Let the table of contents column run down to the end of the page, so the table of contents stays visible while the footer comes into view. */
+html.course-content-page #quarto-margin-sidebar {
+    grid-row: 1 / 4;
+    align-self: start;
+    height: auto;
+}
+
+/* Centre the content-page chrome using the same width and gutter
+ * as normal course pages. */
+html.course-content-page .course-content-page-shell,
+html.course-content-page .course-content-next-navigation,
+html.course-content-page .landing-footer {
+    width: min(var(--course-shell-max-width),
+            calc(100% - 2 * var(--course-shell-gutter)));
+    max-width: none;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+}
+
+/* Position the content navigation bar. */
+html.course-content-page .course-content-navigation {
+    --course-content-nav-bg: #f5f8f8;
+    width: 100%;
+    background: var(--course-content-nav-bg);
+    border-bottom: none;
+    border-radius: 0 0 6px 6px;
+    overflow: hidden;
+}
+
+/* Position the content navigation bar. */
+html.course-content-page .course-content-navigation-inner {
+    display: flex;
+    position: relative;
+    align-items: center;
+    min-height: 54px;
+    padding: 0 var(--course-content-padding);
+}
+
+/* Position the content inside the content navigation bar. Let the content navigation bar scroll sideways when the modules don't fit.  */
+html.course-content-page .course-content-navigation-scroll {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    flex: 1 1 auto;
+    min-width: 0;
+    padding: 0.35rem 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: thin;
+    scrollbar-color: var(--course-color-border) transparent;
+}
+
+/* Show a fade with an arrow at an edge of the content navigation bar
+ * when there are more modules to scroll to in that direction. */
+html.course-content-page .course-content-navigation-arrow {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    width: 3.5rem;
+    padding: 0 0.6rem;
+    border: none;
+    color: var(--course-color-primary);
+    font-size: 0.85rem;
+    cursor: pointer;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.15s ease;
+}
+
+/* Fade the left edge into the navigation bar. */
+html.course-content-page .course-content-navigation-arrow-left {
+    left: 0;
+    justify-content: flex-start;
+    background: linear-gradient(to right,
+            var(--course-content-nav-bg) 45%,
+            transparent);
+}
+
+/* Fade the right edge into the navigation bar. */
+html.course-content-page .course-content-navigation-arrow-right {
+    right: 0;
+    justify-content: flex-end;
+    background: linear-gradient(to left,
+            var(--course-content-nav-bg) 45%,
+            transparent);
+}
+
+/* Show each arrow only when there is more to scroll to on that side. */
+html.course-content-page .course-content-navigation.can-scroll-left .course-content-navigation-arrow-left,
+html.course-content-page .course-content-navigation.can-scroll-right .course-content-navigation-arrow-right {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* Darken the arrow when hovered. */
+html.course-content-page .course-content-navigation-arrow:hover {
+    color: var(--course-color-text);
+}
+
+/* Style navigation toggle for content navigation bar. */
+html.course-content-page .course-content-navigation-toggle {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.55rem 0.8rem;
+    border: none;
+    border-radius: 6px;
+    background: transparent;
+    color: var(--course-color-text);
+    font-family: inherit;
+    font-size: 0.80rem;
+    line-height: 1.2;
+    flex: 0 0 auto;
+    white-space: nowrap;
+}
+
+/* Style navigation arrow icon for content navigation bar. */
+html.course-content-page .course-content-navigation-icon {
+    margin-left: 0.4rem;
+    font-size: 0.65rem;
+    transition: transform 0.15s ease;
+}
+
+/* Rotate navigation arrow icon when content navigation bar dropdown is open. */
+html.course-content-page .course-content-navigation-dropdown.is-open .course-content-navigation-icon {
+    transform: rotate(180deg);
+}
+
+/* Change font color and background upon hover over content link. */
+html.course-content-page .course-content-navigation-toggle:hover,
+html.course-content-page .course-content-navigation-toggle:focus-visible {
+    background: #e5f0f1;
+    color: var(--course-color-primary);
+}
+
+/* Show dropdown navigation menus upon hover over content link. */
+html.course-content-page .course-content-navigation-dropdown {
+    position: relative;
+    flex: 0 0 auto;
+}
+
+/* Show dropdown navigation menus upon hover over content link. */
+html.course-content-page .course-content-navigation-dropdown.is-open .course-content-navigation-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* Style dropdown navigation menus. */
+html.course-content-page .course-content-navigation-menu {
+    position: fixed;
+    z-index: 1000;
+    min-width: 190px;
+    padding: 0.35rem 0;
+    background: white;
+    border: 1px solid var(--course-color-border);
+    border-radius: 6px;
+    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.12);
+    visibility: hidden;
+}
+
+/* Style items within dropdown navigation menus. */
+html.course-content-page .course-content-navigation-link {
+    display: block;
+    padding: 0.55rem 0.9rem;
+    color: var(--course-color-text);
+    font-size: 0.80rem;
+    line-height: 1.3;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+/* Change color of items within dropdown navigation menus on hover. */
+html.course-content-page .course-content-navigation-link:hover {
+    background: var(--course-color-surface);
+    color: var(--course-color-link);
+}
+
+/* Style active item within dropdown navigation menus. */
+html.course-content-page .course-content-navigation-link-active {
+    background: #e5f0f1;
+    color: var(--course-color-primary) !important;
+    font-weight: 600;
+}
+
+/* Style content navigation bar active item. */
+html.course-content-page .course-content-navigation-toggle-active {
+    background: #dcecee;
+    color: var(--course-color-primary);
+    font-weight: 600;
+}
+
+/* Remove underline on content navigation bar active item. */
+html.course-content-page .course-content-navigation-introduction,
+html.course-content-page .course-content-navigation-introduction:hover,
+html.course-content-page .course-content-navigation-introduction:focus {
+    text-decoration: none;
+}
+
+/* Add spacing and positioning around the content area. */
+html.course-content-page #quarto-document-content {
+    min-width: 0;
+}
+
+/* Display the training content pages header. */
+html.course-content-page #title-block-header {
+    display: block;
+}
+
+/* Position the TOC. */
+html.course-content-page #quarto-margin-sidebar #TOC {
+    margin-top: 2rem;
+}
+
+/* Style the TOC heading. */
+html.course-content-page #quarto-margin-sidebar #toc-title {
+    color: var(--course-color-primary);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding-bottom: 0.6rem;
+    margin-bottom: 0.6rem;
+    border-bottom: 2px solid #e5ebed;
+}
+
+/* Style the TOC links. */
+html.course-content-page #quarto-margin-sidebar #TOC .nav-link {
+    display: block;
+    padding: 0.15rem 0;
+    color: #5f6669;
+    font-size: 0.8rem;
+    font-weight: 400;
+    line-height: 1.5;
+    text-decoration: none;
+    border-left: none !important;
+}
+
+/* Change color of TOC link on hover. */
+html.course-content-page #quarto-margin-sidebar #TOC .nav-link:hover,
+html.course-content-page #quarto-margin-sidebar #TOC .nav-link:focus-visible {
+    color: var(--course-color-primary) !important;
+    text-decoration: none;
+}
+
+/* Style active TOC link. */
+html.course-content-page #quarto-margin-sidebar #TOC .nav-link.active {
+    color: var(--course-color-primary) !important;
+    font-weight: 600;
+    border-left: none !important;
+}
+
+/* Position Previous / next navigation. */
+html.course-content-page .course-content-next-navigation {
+    margin-top: 2.5rem;
+    margin-bottom: 1.5rem;
+    padding: 1.5rem var(--course-content-padding) 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    border-top: 1px solid #d7e2e3;
+}
+
+/* Position Previous navigation on the left. */
+html.course-content-page .course-content-prev-link {
+    align-items: flex-start;
+    text-align: left;
+    margin-right: auto;
+}
+
+/* Position Next navigation on the right. */
+html.course-content-page .course-content-next-link {
+    align-items: flex-end;
+    text-align: right;
+    margin-left: auto;
+}
+
+/* Position Previous / next navigation links. */
+html.course-content-page .course-content-prev-link,
+html.course-content-page .course-content-next-link {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    max-width: 48%;
+    padding: 0;
+    text-decoration: none;
+}
+
+/* Style Previous / next navigation labels. */
+html.course-content-page .course-content-next-label {
+    color: #52666a;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+/* Style Previous / next navigation links. */
+html.course-content-page .course-content-next-title {
+    color: var(--course-color-primary);
+    font-weight: 600;
+}
+
+/* Underline Previous / next navigation links on hover. */
+html.course-content-page .course-content-prev-link:hover .course-content-next-title,
+html.course-content-page .course-content-next-link:hover .course-content-next-title,
+html.course-content-page .course-content-prev-link:focus-visible .course-content-next-title,
+html.course-content-page .course-content-next-link:focus-visible .course-content-next-title {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+}
+
+/* ==========================================================================
+   SCHEDULE PAGE
+   ========================================================================== */
+
+/* Make schedule page a grid and add spacing around it. */
+.course-schedule {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 2rem;
+    margin: 2rem auto;
+    padding: 0 var(--course-content-padding);
+}
+
+/* Style metadata - date and venue - below page title. */
+.course-page-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    color: #555;
+    font-size: 0.80rem;
+}
+
+/* Style day selector menu sidebar. */
+.course-schedule-day-link {
+    display: block;
+    width: 170px;
+    box-sizing: border-box;
+    padding: 0.9rem 0.75rem 0.25rem 0.75rem;
+    border: none;
+    border-bottom: 1px solid var(--course-color-border-light);
+    background: transparent;
+    text-align: left;
+    color: var(--course-color-text);
+    cursor: pointer;
+    font-family: inherit;
+    line-height: 1.3;
+}
+
+/* Style day name in day selector menu sidebar. */
+.course-schedule-day-name {
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+/* Style date in day selector menu sidebar. */
+.course-schedule-day-date {
+    font-size: 0.8rem;
+    line-height: 1.3;
+    color: #666;
+}
+
+/* Hover-effect for day selector menu sidebar. */
+.course-schedule-day-link:hover {
+    transform: translateY(-2px);
+}
+
+/* Style active day in day selector menu sidebar. */
+.course-schedule-day-link.is-active {
+    background: var(--course-color-border-light);
+    border-radius: 6px;
+}
+
+/* Hide schedule display of day links that are not active. */
+.course-schedule-day {
+    display: none;
+}
+
+/* Displays schedule of day link that is active. */
+.course-schedule-day.is-active {
+    display: block;
+}
+
+/* Position and style the box that displays the schedule for the active day link. */
+.course-schedule-timeline {
+    position: relative;
+    border: 1px solid var(--course-color-border-light);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+/* Position and style the heading inside the schedule box. */
+.course-schedule-day-heading {
+    margin: 0;
+    padding: 1.5rem 2rem 1.25rem;
+    border-bottom: none;
+    font-size: 1.2rem;
+    line-height: 1.2;
+}
+
+/* Make schedule box a grid and add spacing around it.
+ * The variables also position the timeline dots and lines. */
+.course-schedule-event {
+    --course-schedule-padding-x: 2rem;
+    --course-schedule-time-width: 130px;
+    --course-schedule-dot-offset: 4px;
+    --course-schedule-dot-size: 14px;
+    --course-schedule-line-width: 1.5px;
+    /* Horizontal centre of the timeline, calculated from the values above. */
+    --course-schedule-timeline-x: calc(var(--course-schedule-padding-x) + var(--course-schedule-time-width) - var(--course-schedule-dot-offset));
+    display: grid;
+    grid-template-columns:
+        var(--course-schedule-time-width) minmax(0, 1fr) 200px;
+    column-gap: 2rem;
+    padding: 0.9rem var(--course-schedule-padding-x) 0.10rem;
+    position: relative;
+}
+
+/* Style the time inside the schedule box. */
+.course-schedule-time {
+    font-size: 0.80rem;
+    font-weight: 600;
+    color: #555;
+}
+
+/* Position and style the dots of the timeline in the schedule box.
+ * The dot colour comes from the event type variables. */
+.course-schedule-event::after {
+    content: "";
+    position: absolute;
+    left: calc(var(--course-schedule-timeline-x) - var(--course-schedule-dot-size) / 2);
+    top: 0.95rem;
+    width: var(--course-schedule-dot-size);
+    height: var(--course-schedule-dot-size);
+    box-sizing: border-box;
+    border-radius: 50%;
+    border: 2px solid white;
+    background: var(--course-type-color, #555);
+}
+
+/* Connect each timeline dot to the next dot. */
+.course-schedule-event:not(:last-child)::before {
+    content: "";
+    position: absolute;
+    left: calc(var(--course-schedule-timeline-x) - var(--course-schedule-line-width) / 2);
+    top: 1.65rem;
+    bottom: -1.65rem;
+    width: var(--course-schedule-line-width);
+    background: #d9e5e6;
+    z-index: 0;
+}
+
+/* Position colored event type badges. Event type badges 
+styled under NEXT UP section - Overview page. */
+.course-schedule .course-upcoming-type {
+    margin-left: 0;
+}
+
+/* Style event title in the schedule box. */
+.course-schedule .course-schedule-title {
+    margin: 0.25rem 0 0.45rem;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.55;
+    color: var(--course-color-text);
+}
+
+/* Style event titles that are links in the schedule box. */
+.course-schedule-title a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Underline event title link when hovered. */
+.course-schedule-title a:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+}
+
+/* Style event speaker in the schedule box. */
+.course-schedule-speaker {
+    color: #666;
+    font-size: 0.80rem;
+    line-height: 1.2;
+}
+
+/* Position event location column in the schedule box. */
+.course-schedule-location-column {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+/* Style event location in the schedule box. */
+.course-schedule-location {
+    color: #666;
+    font-size: 0.80rem;
+    line-height: 1.2;
+}
+
+/* Style separator line between two events in the schedule box. */
+.course-schedule-separator {
+    position: absolute;
+    top: 0;
+    left: 30px;
+    right: 30px;
+    height: 1px;
+    background: var(--course-color-border-light);
+}
+
+/* ==========================================================================
+INFORMATION PAGES - SHARED STYLES
+   ========================================================================== */
+
+/* Style the small uppercase label above the page title. */
+.course-page-label {
+    margin-bottom: 0.85rem;
+    color: var(--course-color-primary);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.10em;
+    text-transform: uppercase;
+}
+
+/* Style the page title. */
+.course-page-title {
+    max-width: 28ch;
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 600;
+    line-height: 1.25;
+}
+
+/* Style the intro text below the page title. */
+.course-page-intro {
+    max-width: 70ch;
+    margin: 0.75rem 0 0;
+    color: var(--course-color-muted);
+    font-size: 1.05rem;
+    line-height: 1.5;
+}
+
+/* Use a narrower intro, for example next to a contact box. */
+.course-page-intro-narrow {
+    max-width: 55ch;
+}
+
+/* Let the syllabus title and subtitle use the full width. */
+.course-syllabus-header .course-page-title,
+.course-syllabus-header .course-page-intro {
+    max-width: none;
+}
+
+/* Position and style the contact box in the header. */
+.course-page-contact {
+    align-self: start;
+    padding: 1.35rem 1.5rem;
+    border: none;
+    border-radius: 6px;
+    background: var(--course-color-surface);
+}
+
+/* Position and style the email icon in the contact box. */
+.course-page-contact-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    margin-bottom: 0.75rem;
+    border-radius: 50%;
+    background: #C0D6D8;
+    color: var(--course-color-primary);
+    font-size: 1.05rem;
+}
+
+/* Style the title of the contact box. */
+.course-page-contact-title {
+    margin-bottom: 0.4rem;
+    font-weight: 700;
+}
+
+/* Style the text in the contact box. */
+.course-page-contact p {
+    margin: 0 0 0.65rem;
+    color: #526476;
+    line-height: 1.45;
+}
+
+/* ==========================================================================
+   PREPARATION Page
+   ========================================================================== */
+/* Position the preparation header and contact box. */
+.course-preparation-header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 280px;
+    gap: 3rem;
+    width: 100%;
+    margin: 2.5rem auto 0;
+    padding: 0 var(--course-content-padding);
+}
+
+/* Add spacing and positioning around the page. */
+.course-preparation {
+    margin: 2.75rem auto 2rem;
+    padding: 0 var(--course-content-padding);
+}
+
+/* Style divider line between each section. */
+.course-preparation-section {
+    padding: 1.5rem 0;
+    border-top: 1px solid var(--course-color-border);
+}
+
+/* Style section text at the start of each section. */
+.course-preparation-text {
+    margin: 0 0 1.25rem;
+    color: #3f474d;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* General positioning and styling for all section boxes. */
+.course-preparation-box {
+    margin: 1.25rem 0;
+    box-sizing: border-box;
+    border: 1px solid var(--course-color-border);
+    border-radius: 6px;
+    background: #fff;
+    overflow: hidden;
+}
+
+/* General positioning for the body of all section boxes. */
+.course-preparation-box-body {
+    padding: 1.1rem 1.2rem 1.2rem;
+}
+
+/* Position of the checklist box. */
+.course-preparation-checklist {
+    width: fit-content;
+    max-width: 100%;
+}
+
+/* Position and style content inside the checklist box. */
+.course-preparation-checklist ul {
+    padding: 0;
+    list-style: none;
+}
+
+/* Position the check boxes inside the checklist box. */
+.course-preparation-checklist li label {
+    display: flex;
+    gap: 0.80rem;
+}
+
+/* Style the check boxes inside the checklist box. */
+.course-preparation-checkbox {
+    width: 13px;
+    min-width: 13px;
+    height: 13px;
+    margin: 0.18rem 0 0;
+    cursor: pointer;
+}
+
+/* Position and style individual checklist items inside the checklist box. */
+.course-preparation-checklist li {
+    padding: 0.22rem 0;
+    font-size: 0.88rem;
+    line-height: 1.45;
+}
+
+/* Positioning for general checklist box. */
+.course-preparation ul,
+.course-preparation ol {
+    margin-bottom: 0;
+}
+
+/* Style section headings. */
+.course-preparation-section>h2 {
+    margin: 0 0 0.9rem;
+    color: var(--course-color-text);
+    font-size: 1.35rem;
+    font-weight: 600;
+    line-height: 1.3;
+    border: none;
+}
+
+/* Turn account and software sections into columns. */
+.course-preparation-account,
+.course-preparation-software {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Position account section columns. */
+.course-preparation-account-grid .course-preparation-box {
+    margin: 0;
+}
+
+/* Turn content of account and software section columns into columns. */
+.course-preparation-account .course-preparation-box-body,
+.course-preparation-software .course-preparation-box-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+/* Position column grid inside account section columns. */
+.course-preparation-account-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+/* Position and style column headings for all sections. */
+.course-preparation-box-header {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.7rem 1.1rem;
+    background: var(--course-color-surface);
+    border-bottom: 1px solid var(--course-color-border-light);
+}
+
+/* Style column heading text for all sections. */
+.course-preparation-box-title {
+    margin: 0;
+    color: var(--course-color-text);
+    font-size: 0.9rem;
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+/* Style column heading icons for all sections. */
+.course-preparation-box-icon {
+    color: #0b7180;
+    font-size: 0.95rem;
+}
+
+/* Style resource description text for all sections. */
+.course-preparation-resource-description {
+    font-size: 0.88rem;
+    line-height: 1.55;
+}
+
+/* Position resource instruction text for all sections, add top divider. */
+.course-preparation-instructions {
+    margin: 1.1rem 0 0;
+    padding: 1rem 0 0;
+    border-top: 1px solid var(--course-color-border-light);
+}
+
+/* Style resource instruction heading for all sections. */
+.course-preparation-instructions h4 {
+    margin: 0 0 0.55rem;
+    color: var(--course-color-text);
+    font-size: 0.85rem;
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+/* Style resource instruction text for all sections. */
+.course-preparation-instructions p {
+    margin: 0 0 0.7rem;
+    font-size: 0.88rem;
+    line-height: 1.55;
+}
+
+/* Position instructions lists for all sections. */
+.course-preparation-instructions ol li {
+    margin: 0.25rem 0;
+    padding-left: 0.15rem;
+}
+
+/* Position links for all sections. */
+.course-preparation-links {
+    padding: 0;
+    list-style: none;
+}
+
+/* Position links specifically in account and software section columns. */
+.course-preparation-account .course-preparation-links,
+.course-preparation-software .course-preparation-links {
+    margin-top: auto;
+    padding-top: 1rem;
+}
+
+/* Position links list for all sections. */
+.course-preparation-links li {
+    padding: 0.35rem 0;
+    font-size: 0.86rem;
+    line-height: 1.4;
+}
+
+/* Position column grid inside software section columns. */
+.course-preparation-software-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+/* Position software section columns. */
+.course-preparation-software-grid .course-preparation-box {
+    margin: 0;
+}
+
+/* Add and position divider line in hardware section requirements table. */
+.course-preparation-requirements {
+    margin: 1rem 0 0;
+    border-top: 1px solid var(--course-color-border-light);
+}
+
+/* Position requirements table in hardware section. */
+.course-preparation-requirements>div {
+    display: grid;
+    grid-template-columns: minmax(120px, 0.35fr) minmax(0, 1fr);
+    padding: 0.6rem 0;
+    border-bottom: 1px solid var(--course-color-border-light);
+}
+
+/* Style individual items in requirements table in hardware section. */
+.course-preparation-requirements dt {
+    font-size: 0.82rem;
+    font-weight: 600;
+}
+
+/* Style individual item text in requirements table in hardware section. */
+.course-preparation-requirements dd {
+    margin: 0;
+    font-size: 0.86rem;
+}
+
+/* Remove inherent divider line for last item of requirements table in hardware section. */
+.course-preparation-requirements>div:last-child {
+    border-bottom: none;
+}
+
+/* Style citation box in required reading section. */
+.course-preparation-citation {
+    margin: 0.9rem 0 0;
+    padding: 0.75rem;
+    border-left: 2px solid #c9d8dc;
+    background: var(--course-color-surface);
+    font-size: 0.82rem;
+    line-height: 1.5;
+}
+
+/* Remove default paragraph spacing inside citation boxes. */
+.course-preparation-citation p {
+    margin: 0;
+}
+
+/* Style citation that is also a link in required reading section. */
+.course-preparation-citation a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Style citation that is also a link when hovered in required reading section. */
+.course-preparation-citation a:hover {
+    color: var(--course-color-link);
+}
+
+/* Style reflection prompt box in required reading section. */
+.course-preparation-prompt {
+    margin: 1rem 0 0;
+    padding: 0.9rem 1rem;
+    border: 1px solid var(--course-color-border);
+    border-radius: 3px;
+    background: var(--course-color-surface);
+    color: #414b50;
+    font-size: 0.85rem;
+    line-height: 1.5;
+}
+
+/* Style reflection prompt title in required reading section. */
+.course-preparation-prompt-title {
+    margin-bottom: 0.5rem;
+    font-size: 0.83rem;
+    font-weight: 600;
+}
+
+/* Position gap between reflection prompt icon and title in required reading section. */
+.course-preparation-prompt-title p {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+/* Style reflection prompt icon in required reading section. */
+.course-preparation-prompt-title i {
+    color: #0b7180;
+}
+
+/* --------------------------------------------------------------------------
+   Callouts
+   -------------------------------------------------------------------------- */
+
+/* Positioning and styling for general callout boxes, for specific styling per box type, see below. */
+.course-preparation-callout {
+    margin: 1.25rem 0;
+    padding: 1.15rem 1.35rem;
+    box-sizing: border-box;
+    border: 1px solid #c7dfe3;
+    border-left: 3px solid;
+    border-radius: 6px;
+}
+
+/* Styling for general callout boxes headings, for specific styling per box type, see below. */
+.course-preparation-callout-title {
+    margin: 0 0 0.85rem;
+    font-size: 0.9rem;
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+/* Position of gap between icon and header title, for specific styling per box type, see below. */
+.course-preparation-callout-title p {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+}
+
+/* Styling for general callout boxes icons, for specific styling per box type, see below. */
+.course-preparation-callout-icon {
+    font-size: 1rem;
+}
+
+/* Styling for general callout boxes text. */
+.course-preparation-callout-content {
+    color: #3f4d52;
+    font-size: 0.88rem;
+    line-height: 1.55;
+}
+
+/* Styling for 'important' callout box. */
+.course-preparation-callout-important {
+    background: #edf7f8;
+    border-color: #c7dfe3;
+    border-left-color: #0b7180;
+}
+
+.course-preparation-callout-important .course-preparation-callout-title {
+    color: #075f68;
+}
+
+.course-preparation-callout-important .course-preparation-callout-icon {
+    color: #0b7180;
+}
+
+/* Styling for 'warning' callout box. */
+.course-preparation-callout-warning {
+    background: #faf7ed;
+    border-color: #e7dfc7;
+    border-left-color: #9b7a2d;
+}
+
+.course-preparation-callout-warning .course-preparation-callout-title {
+    color: #765d22;
+}
+
+.course-preparation-callout-warning .course-preparation-callout-icon {
+    color: #9b7a2d;
+}
+
+/* Styling for 'note' callout box. */
+.course-preparation-callout-note {
+    background: #f1f7f3;
+    border-color: #d3e3d8;
+    border-left-color: #6f967b;
+}
+
+.course-preparation-callout-note .course-preparation-callout-title {
+    color: #526b5a;
+}
+
+.course-preparation-callout-note .course-preparation-callout-icon {
+    color: #6f967b;
+}
+
+/* Positioning every last paragraph. */
+.course-preparation p:last-child {
+    margin-bottom: 0;
+}
+
+/* ==================================================
+   PRACTICALITIES Page
+   ================================================== */
+
+/* Add spacing and positioning around the page. */
+.course-practicalities-page {
+    margin: 2.5rem auto 4rem;
+    padding: 0 var(--course-content-padding);
+}
+
+/* Position the practicalities header and contact box. */
+.course-practicalities-header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 280px;
+    gap: 3rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--course-color-border);
+}
+
+/* Add padding before the start of the practicalities main content. */
+.course-practicalities-section {
+    padding: 2rem 0 0;
+}
+
+/* Style practicalities section headings. */
+.course-practicalities-section h2 {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin: 0 0 0.55rem;
+    color: var(--course-color-text);
+    font-size: 1.35rem;
+    font-weight: 600;
+    line-height: 1.25;
+    border: none;
+}
+
+/* Style practicalities section heading icons. */
+.course-practicalities-section h2 i {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    min-width: 28px;
+    color: var(--course-color-accent);
+    font-size: 1.45rem;
+}
+
+/* Style main text line height. */
+.course-practicalities-section>p {
+    line-height: 1.55;
+}
+
+/* Position the venue section in a grid with 2 columns. */
+.course-practicalities-venue {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.4fr);
+    gap: 1.25rem;
+    margin-top: 0.75rem;
+}
+
+/* Style the box with the venue details. */
+.course-practicalities-venue-details {
+    padding: 1.25rem 1.35rem;
+    background: var(--course-color-surface);
+    border-radius: 6px;
+}
+
+/* Add padding between venue detail items. */
+.course-practicalities-venue-details>div {
+    padding: 0 0 1rem;
+}
+
+/* Add divider line between venue detail items. */
+.course-practicalities-venue-details>div+div {
+    padding-top: 1rem;
+    border-top: 1px solid var(--course-color-border);
+}
+
+/* Reduce passing after last venue detail item. */
+.course-practicalities-venue-details>div:last-child {
+    padding-bottom: 0;
+}
+
+/* Style venue detail headings. */
+.course-practicalities-venue-details strong {
+    display: block;
+    margin-bottom: 0.3rem;
+    color: var(--course-color-text);
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+/* Position venue map. */
+.course-practicalities-map-column {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Position venue map. */
+.course-practicalities-map {
+    flex: 1;
+    overflow: hidden;
+    border-radius: 6px;
+}
+
+/* Control venue map height and width. */
+.course-practicalities-map iframe {
+    width: 100%;
+    height: 100%;
+}
+
+/* Style venue map 'open map' link text. */
+.course-practicalities-map-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin-top: 0.65rem;
+    color: var(--course-color-link);
+    text-decoration: none;
+}
+
+/* Style venue map link icon. */
+.course-practicalities-map-link .bi {
+    font-size: 0.95rem;
+}
+
+/* Underline venue map link and icon on hover. */
+.course-practicalities-map-link:hover {
+    color: var(--course-color-primary);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+/* Position transport section links. */
+.course-practicalities-links {
+    padding: 0;
+    list-style: none;
+}
+
+/* Style transport section links list. */
+.course-practicalities-links li {
+    padding: 0.35rem 0;
+    font-size: 0.86rem;
+    line-height: 1.4;
+}
+
+/* Position accomodation section table. */
+.course-practicalities-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 1px solid var(--course-color-border);
+    border-radius: 6px;
+    font-size: 0.85rem;
+}
+
+/* Style accomodation section table heading. */
+.course-practicalities-table th {
+    padding: 0.55rem 0.75rem;
+    background: #f1f6f8;
+    color: var(--course-color-text);
+    font-weight: 600;
+    text-align: left;
+    border-bottom: 1px solid var(--course-color-border);
+}
+
+/* Style accomodation section table item. */
+.course-practicalities-table td {
+    padding: 0.45rem 0.75rem;
+    border-bottom: 1px solid var(--course-color-border);
+}
+
+/* Remove automatic border from last item of accomodation section table. */
+.course-practicalities-table tr:last-child td {
+    border-bottom: none;
+}
+
+/* Position other information boxes in a grid. */
+.course-practicalities-additional {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+/* Position text within other information boxes. */
+.course-practicalities-additional-item {
+    padding: 1.15rem 1.25rem;
+    background: var(--course-color-surface);
+    border-radius: 6px;
+}
+
+/* Style headings within other information boxes. */
+.course-practicalities-additional-item h3 {
+    margin: 0;
+    color: var(--course-color-text);
+    font-size: 0.9rem;
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+/* Style text within other information boxes. */
+.course-practicalities-additional-item p {
+    margin: 0.45rem 0 0;
+    font-size: 0.85rem;
+    line-height: 1.5;
+}
+
+/* ==================================================
+   ANNOUNCEMENTS Page
+   ================================================== */
+/* Add spacing and positioning around the page. */
+.course-announcements-header {
+    margin: 2.5rem auto 0;
+    padding: 0 var(--course-content-padding);
+}
+
+/* Position the announcement list. */
+.course-announcements-list {
+    margin: 2.75rem auto 4rem;
+    padding: 0 var(--course-content-padding);
+}
+
+/* Add timeline before announcements.*/
+.course-announcement-page-item {
+    position: relative;
+    max-width: 900px;
+    padding: 0 0 1.75rem 2rem;
+    margin: 0 0 1.75rem;
+    border-left: 1px solid var(--course-color-border-light);
+}
+
+/* Add green circle in the timeline before announcements.*/
+.course-announcement-page-item::before {
+    content: "";
+    position: absolute;
+    left: -5px;
+    top: 0.35rem;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--course-color-accent);
+}
+
+/* Style announcement date.*/
+.course-announcement-page-date {
+    margin-bottom: 0.3rem;
+    color: var(--course-color-primary);
+    font-size: 0.80rem;
+    font-weight: 600;
+}
+
+/* Style announcement title.*/
+.course-announcement-page-title {
+    margin: 0 0 0.45rem;
+    color: var(--course-color-text);
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.4;
+    border: none;
+}
+
+/* Style announcement text.*/
+.course-announcement-page-text {
+    max-width: 70ch;
+    margin: 0;
+    font-size: 0.90rem;
+    line-height: 1.55;
+}
+
+/* ==================================================
+   RESOURCES Page
+   ================================================== */
+/* Add spacing and positioning around the page. */
+.course-resources-header {
+    margin: 2.5rem auto 0;
+    padding: 0 var(--course-content-padding);
+}
+
+/* Add spacing and positioning around the resource section. */
+.course-resources-section {
+    margin: 2.5rem auto 0;
+    padding: 0 var(--course-content-padding);
+}
+
+/* Position the resource type headings. */
+.course-resources-section-header {
+    display: grid;
+    grid-template-columns: 2rem minmax(0, 1fr);
+    column-gap: 0.65rem;
+    row-gap: 0.35rem;
+    margin-bottom: 1rem;
+}
+
+/* Position and style the resource type headings. */
+.course-resources-section-heading h2 {
+    grid-column: 2;
+    grid-row: 1;
+    margin: 0;
+    border: none;
+    font-size: 1.35rem;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+/* Position and style the resource type icons. */
+.course-resources-section-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2rem;
+    min-width: 2rem;
+    color: var(--course-color-accent);
+    font-size: 1.35rem;
+    line-height: 1;
+    grid-column: 1;
+    grid-row: 1;
+}
+
+/* Let the heading and explanatory text participate directly in the section header grid. */
+.course-resources-section-heading {
+    display: contents;
+}
+
+/* Style the resource type expanatory text. */
+.course-resources-section-heading p {
+    grid-column: 2;
+    grid-row: 2;
+    margin: 0;
+    font-size: 0.9rem;
+    line-height: 1.45;
+}
+
+/* Position the resource list. */
+.course-resources-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+    margin-left: 4rem;
+}
+
+/* Position the text within the resource list. */
+.course-resource {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    padding: 0.85rem 1rem;
+    background: var(--course-color-surface);
+}
+
+/* Style the resource heading. */
+.course-resource h3 {
+    margin: 0 0 0.2rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+/* Style the resource text. */
+.course-resource p {
+    margin: 0;
+    font-size: 0.82rem;
+    line-height: 1.45;
+}
+
+/* Position and size the view resource link. */
+.course-resource-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.82rem;
+    white-space: nowrap;
+}
+
+/* Style the view resource link icon. */
+.course-resource-link .bi {
+    font-size: 0.75rem;
+}
+
+/* Add padding below the last resource. */
+.course-resources-page {
+    padding-bottom: 4rem;
+}
+
+/* ==================================================
+    TEAM Page
+   ================================================== */
+
+/* Add spacing and positioning around the page. */
+.course-team-page {
+    margin: 2.5rem auto 4rem;
+    padding: 0 var(--course-content-padding);
+}
+
+/* Position and style horizontal divider. */
+.course-team-page-header {
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--course-color-border);
+}
+
+/* Add spacing around the team section. */
+.course-team-section {
+    padding: 2rem 0 0;
+}
+
+/* Style team member type headings. */
+.course-team-section h2 {
+    margin: 0;
+    font-size: 1.35rem;
+    font-weight: 600;
+    line-height: 1.25;
+    border: none;
+}
+
+/* Style team member type descriptions. */
+.course-team-section-description {
+    margin: 0.45rem 0 1.25rem;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+/* Position training lead cards in a grid. */
+.course-team-grid-leads {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+}
+
+/* Position training instructor and contributor cards in a grid. */
+.course-team-grid-members {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+}
+
+/* Position and style all team cards. */
+.course-team-card {
+    display: flex;
+    align-items: flex-start;
+    padding: 1.4rem;
+    background: var(--course-color-surface);
+    border-radius: 6px;
+}
+
+/* Position all team cards photos. */
+.course-team-card-photo {
+    width: 105px;
+    height: 105px;
+    border-radius: 50%;
+    /* Keep photos round and the same size: never let the text beside
+       them squeeze them, and crop rather than stretch. */
+    flex: 0 0 auto;
+    object-fit: cover;
+}
+
+/* Resize training lead cards photos. */
+.course-team-grid-leads .course-team-card-photo {
+    width: 120px;
+    height: 120px;
+}
+
+/* Position content within team cards for all team cards. */
+.course-team-card-body {
+    margin-left: 1.15rem;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-width: 0;
+}
+
+/* Style all training team names. */
+.course-team-card-name {
+    margin: 0;
+    font-size: 1.0rem;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+/* Style training lead names. */
+.course-team-grid-leads .course-team-card-name {
+    font-size: 1.15rem;
+}
+
+/* Style all training team job titles. */
+.course-team-card-job-title {
+    margin-top: 0.45rem;
+    font-size: 0.85rem;
+    line-height: 1.4;
+}
+
+/* Style all training team affiliations. */
+.course-team-card-affiliation {
+    margin-top: 0.1rem;
+    font-size: 0.80rem;
+    line-height: 1.4;
+}
+
+/* Position training contact button. */
+.course-team-card-contact {
+    margin-top: 0.75rem;
+}
+
+/* Style training contact button. */
+.course-team-contact-badge {
+    display: inline-flex;
+    padding: 0.25rem 0.6rem;
+    border-radius: 999px;
+    background: #dceff1;
+    color: var(--course-color-primary);
+    font-size: 0.75rem;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+/* Style all training team bios. */
+.course-team-card-bio {
+    margin: 0.75rem 0 0;
+    font-size: 0.82rem;
+    line-height: 1.45;
+}
+
+/* Position the row of training team contact links. */
+.course-team-card-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: auto;
+    padding-top: 0.9rem;
+}
+
+/* Position individual training team contact links. */
+.course-team-card-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    text-decoration: none;
+}
+
+/* Increase size of individual training team contact links. */
+.course-team-card-links i {
+    font-size: 1.1rem;
+}
+
+/* Style GitHub icon link. */
+.course-team-card-links .bi-github {
+    color: #181717;
+}
+
+/* Style LinkedIn icon link. */
+.course-team-card-links .bi-linkedin {
+    color: #0A66C2;
+}
+
+/* Style Envelope icon link. */
+.course-team-card-links .bi-envelope {
+    color: var(--course-color-text);
+}
+
+/* Style Globe icon link. */
+.course-team-card-links .bi-globe2 {
+    color: #B86F3E;
+}
+
+/* Style ORCID icon link. */
+.course-team-social-icon {
+    display: block;
+    width: 18px;
+    height: 18px;
+}
+
+/* Increase opacity of individual training team contact links on hover. */
+.course-team-card-links a:hover {
+    opacity: 0.75;
+}
+
+/* ==================================================
+   SYLLABUS Page
+   ================================================== */
+
+/* Add spacing and positioning around the page. */
+.course-syllabus-header {
+    width: 100%;
+    margin: 2.5rem auto 0;
+    padding: 0 var(--course-content-padding);
+}
+
+/* Add spacing and positioning around the whole syllabus section. */
+.course-syllabus {
+    width: 100%;
+    margin: 2.75rem auto 3rem;
+    padding: 0 var(--course-content-padding);
+}
+
+/* Style section headers. */
+.course-syllabus-section h2,
+.course-syllabus-section h3 {
+    border: none;
+    margin-top: 0;
+    font-weight: 600;
+    line-height: 1.25;
+}
+
+/* Style section heading 2. */
+.course-syllabus-section h2 {
+    margin: 0 0 0.65rem;
+    font-size: 1.45rem;
+    line-height: 1.25;
+}
+
+/* Style section heading 3. */
+.course-syllabus-section h3 {
+    margin: 0 0 0.55rem;
+    font-size: 0.9rem;
+    line-height: 1.3;
+}
+
+/* Style normal text. */
+.course-syllabus-section p {
+    max-width: 900px;
+    margin: 0 0 0.65rem;
+    line-height: 1.55;
+}
+
+/* Style keywords. */
+.course-syllabus-keywords {
+    margin-top: 0.85rem !important;
+    color: var(--course-color-muted);
+    font-size: 0.88rem;
+}
+
+/* Style the word 'keyword'. */
+.course-syllabus-keywords strong {
+    color: var(--course-color-text);
+}
+
+/* Add padding below end of each section. */
+.course-syllabus-section {
+    padding: 0 0 1.5rem;
+}
+
+/* Add divider line below end of each section. */
+.course-syllabus-section+.course-syllabus-section {
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--course-color-border);
+}
+
+/* Position details section as a grid. */
+.course-syllabus-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 4rem;
+    width: 100%;
+    max-width: 950px;
+    margin: 0;
+}
+
+/* Position one column within the details grid as a grid. */
+.course-syllabus-details>div {
+    display: grid;
+    grid-template-columns: 90px minmax(0, 1fr);
+    gap: 0.8rem;
+    padding: 0.3rem 0;
+}
+
+/* Styles details property text. */
+.course-syllabus-details dt {
+    font-weight: 700;
+}
+
+/* Styles details text. */
+.course-syllabus-details dd {
+    margin: 0;
+    line-height: 1.45;
+}
+
+/* Styles credit detail note text. */
+.course-syllabus-note {
+    display: inline-block;
+    margin-top: 0.15rem;
+    color: var(--course-color-muted);
+    font-size: 0.75rem;
+    line-height: 1.4;
+}
+
+/* Style learning outcomes. */
+.course-syllabus-outcomes {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    max-width: 900px;
+    margin: 0.9rem 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+/* Style learning outcomes list. */
+.course-syllabus-outcomes li {
+    display: grid;
+    grid-template-columns: 28px minmax(0, 1fr);
+    gap: 0.65rem;
+    counter-increment: syllabus-outcome;
+}
+
+/* Style learning outcomes list number circles. */
+.course-syllabus-outcome-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    margin-top: 0.05rem;
+    border-radius: 50%;
+    background: #C0D6D8;
+    color: var(--course-color-primary);
+    font-size: 0.72rem;
+    font-weight: 700;
+}
+
+/* Get learning outcomes list numbers. */
+.course-syllabus-outcome-number::before {
+    content: counter(syllabus-outcome);
+}
+
+/* Position learning outcomes text. */
+.course-syllabus-outcome-text {
+    padding-top: 0.1rem;
+}
+
+/* Position prerequisites, forms of instruction, administration sections as a grid. */
+.course-syllabus-columns {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 3.5rem;
+    max-width: 950px;
+}
+
+/* Position prerequisites, forms of instruction, administration section lists. */
+.course-syllabus-column ul {
+    margin: 0;
+    padding-left: 1.15rem;
+}
+
+/* Position prerequisites, forms of instruction, administration section list items. */
+.course-syllabus-column li {
+    margin-bottom: 0.25rem;
+    line-height: 1.5;
+}
+
+/* Style list in 'administration' section. */
+.course-syllabus-column ul+h3 {
+    margin-top: 2.5rem;
+}
+
+/* Position team lead(s) within administration section as a grid. */
+.course-syllabus-leaders {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    max-width: 400px;
+}
+
+/* Position team lead(s) boxes within administration section. */
+.course-syllabus-leader {
+    padding: 0.7rem 0.9rem;
+    border-left: 2px solid var(--course-color-primary);
+    background: var(--course-color-surface);
+}
+
+/* Position team lead(s) names within administration section. */
+.course-syllabus-leader strong {
+    display: block;
+    margin-bottom: 0.2rem;
+}
+
+/* Style team lead(s) institutions within administration section. */
+.course-syllabus-leader span {
+    display: block;
+    color: var(--course-color-muted);
+    font-size: 0.86rem;
+    line-height: 1.45;
+}
+
+/* Position team lead(s) email link within administration section. */
+.course-syllabus-leader a {
+    display: block;
+    font-size: 0.86rem;
+    line-height: 1.45;
+}
+
+/* Set max width for reuse section. */
+.course-syllabus-reuse {
+    max-width: 950px;
+}
+
+/* Position reuse section as a grid. */
+.course-syllabus-reuse>div {
+    display: grid;
+    grid-template-columns: 130px minmax(0, 1fr);
+    gap: 1rem;
+    padding: 0.3rem 0;
+}
+
+/* Position 'preferred citation' throughout the grid. */
+.course-syllabus-reuse .course-syllabus-preferred-citation {
+    grid-column: 1 / -1;
+}
+
+/* ==================================================
+   FREQUENTLY ASKED QUESTIONS - FAQ page
+   ================================================== */
+
+/* Add spacing and positioning around the page. */
+.course-faq-page {
+    width: 100%;
+    margin: 2.5rem auto 4rem;
+    padding: 0 var(--course-content-padding);
+}
+
+/* Style the divider below the heading. */
+.course-faq-header {
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--course-color-border);
+}
+
+/* Position the FAQ list. */
+.course-faq-list {
+    margin: 2.25rem 0 0;
+}
+
+/* Style each FAQ item box. */
+.course-faq-item {
+    border: 1px solid var(--course-color-border);
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+/* Style each FAQ item. */
+.course-faq-item summary {
+    display: flex;
+    width: 100%;
+    padding: 1rem 1.15rem;
+    color: var(--course-color-text);
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+/* Style the number in each FAQ item. */
+.course-faq-number {
+    width: 1.8rem;
+    color: #0b7180;
+    font-weight: 600;
+}
+
+/* Change color of the FAQ item when hovered. */
+.course-faq-item summary:hover {
+    background: var(--course-color-surface);
+}
+
+/* Push arrow to the right of the FAQ box. */
+.course-faq-question {
+    flex: 1;
+}
+
+/* Style arrow to the right of the FAQ box. */
+.course-faq-item summary .bi {
+    margin-left: 1rem;
+    color: #0b7180;
+    font-size: 0.8rem;
+    transition: transform 0.2s ease;
+}
+
+/* Rotate arrow to the right of the FAQ box when FAQ box is open. */
+.course-faq-item[open] summary .bi {
+    transform: rotate(180deg);
+}
+
+/* Style FAQ item when it's open. */
+.course-faq-item[open] summary {
+    background: var(--course-color-surface);
+    border-bottom: 1px solid var(--course-color-border);
+}
+
+/* Style FAQ answer. */
+.course-faq-answer {
+    padding: 1rem 1.15rem 1.15rem 2.95rem;
+    background: #ffffff;
+}
+
+/* Style FAQ answer. */
+.course-faq-answer p {
+    margin: 0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+
+/* ==========================================================================
+   RESPONSIVE LAYOUT
+/* --------------------------------------------------------------------------
+   Standard breakpoints:
+     1100px  large tablets / small laptops
+      850px  tablets: two-column layouts become one column
+      750px  mobile: page layout, navbar and footer go full width
+      600px  small mobile: compact spacing
+      450px  very small mobile
+
+   Navbar-specific exceptions:
+      950px  switch from the full logo to the symbol logo
+      751px–1200px  extra space beside the navbar title
+
+    ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Shared layout values
+   -------------------------------------------------------------------------- */
+@media (max-width: 750px) {
+    :root {
+        --course-content-padding: 0.2rem;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   Navbar and Template / Archived Banner
+   -------------------------------------------------------------------------- */
+@media (max-width: 750px) {
+    .course-navbar-layout {
+        grid-template-columns: minmax(0, 1fr);
+        row-gap: 1.25rem;
+        padding-left: 1.25rem;
+        padding-right: 1.25rem;
+    }
+
+    .course-navbar-brand {
+        grid-row: 1;
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .course-navbar .course-navbar-logo {
+        max-width: 42%;
+        max-height: 36px;
+        flex: 0 1 auto;
+    }
+
+    .course-navbar-title {
+        grid-row: 2;
+        min-width: 0;
+    }
+
+    .course-navbar-menu {
+        grid-row: 3;
+        min-width: 0;
+    }
+
+    .course-navbar-links {
+        flex-wrap: wrap;
+        height: auto;
+        gap: 0.75rem 1.25rem;
+    }
+
+    .template-banner,
+    .course-navbar,
+    html.course-content-page .course-content-navigation {
+        width: 100vw;
+        margin-left: calc(50% - 50vw);
+        margin-right: calc(50% - 50vw);
+        border-radius: 0;
+    }
+}
+
+@media (max-width: 950px) {
+    .course-navbar .course-navbar-logo-full {
+        display: none;
+    }
+
+    .course-navbar .course-navbar-logo-symbol {
+        display: block;
+    }
+}
+
+@media (min-width: 751px) and (max-width: 1200px) {
+    .course-navbar-title {
+        width: 100%;
+        box-sizing: border-box;
+        padding-right: 3rem;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   Footer
+   -------------------------------------------------------------------------- */
+@media (max-width: 750px) {
+
+    .landing-footer,
+    html.course-content-page .landing-footer {
+        width: 100vw;
+        margin-left: calc(50% - 50vw);
+        margin-right: calc(50% - 50vw);
+        border-radius: 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .landing-footer {
+        column-gap: 1.25rem;
+    }
+
+    .landing-footer__meta p {
+        font-size: 0.68rem;
+        line-height: 1.55;
+    }
+
+    .landing-footer__meta p + p {
+        margin-top: 0.6rem;
+    }
+
+    .landing-footer a {
+        text-underline-offset: 2px;
+    }
+}
+
+/* --------------------------------------------------------------------------
+  WELCOME SECTION - Overview page 
+   -------------------------------------------------------------------------- */
+@media (max-width: 750px) {
+    .course-welcome {
+        padding-bottom: 0;
+    }
+
+    .course-welcome-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .course-welcome-graphic {
+        display: none;
+    }
+
+    .course-welcome h1 {
+        max-width: none;
+    }
+
+    .course-welcome p {
+        max-width: none;
+    }
+}
+
+@media (max-width: 450px) {
+    .course-welcome-meta {
+        flex-direction: column;
+        gap: 0.05rem;
+        margin-bottom: 1rem;
+    }
+
+    .course-welcome-item {
+        font-size: 0.75rem;
+    }
+}
+
+/* --------------------------------------------------------------------------
+    REGISTRATION SECTION - Overview page 
+   -------------------------------------------------------------------------- */
+@media (max-width: 750px) {
+    .course-registration {
+        margin-top: 2.5rem;
+        grid-template-columns: 1fr;
+        row-gap: 1rem;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   NEXT UP SECTION - Overview page
+   -------------------------------------------------------------------------- */
+@media (max-width: 750px) {
+    .course-upcoming-card {
+        grid-template-columns: 80px 1fr;
+        column-gap: 2rem;
+        row-gap: 1rem;
+        padding: 1rem 0.5rem;
+    }
+
+    .course-upcoming-status {
+        grid-column: 1 / -1;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        text-align: left;
+        padding-left: 0.5rem;
+    }
+
+    .course-upcoming-status p {
+        margin: 0;
+    }
+
+    .course-upcoming-top p {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+        margin: 0;
+    }
+
+    .course-upcoming-type {
+        margin-left: 0;
+    }
+
+    .course-upcoming-day::after {
+        right: -0.5rem;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   QUICK LINKS SECTION - Overview page
+   -------------------------------------------------------------------------- */
+@media (max-width: 750px) {
+    .course-links {
+        margin-top: 1.5rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .course-link-card {
+        gap: 1rem;
+    }
+
+    .course-link-icon {
+        font-size: 1.4rem;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   ANNOUNCEMENTS and TEAM SECTIONS - Overview page
+   -------------------------------------------------------------------------- */
+@media (max-width: 600px) {
+    .course-home-bottom {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .course-team {
+        border-top: 1px solid var(--course-color-border-light);
+        padding-top: 2.5rem;
+        padding-bottom: 2rem;
+    }
+
+    .course-announcements-content>p {
+        margin-bottom: 0;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   SCHEDULE Page
+   -------------------------------------------------------------------------- */
+@media (max-width: 1100px) {
+    .course-schedule {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        margin-top: 1rem;
+        margin-bottom: 2rem;
+    }
+
+    .course-schedule-sidebar {
+        display: flex;
+        gap: 0.5rem;
+        overflow-x: auto;
+        min-width: 0;
+        padding-bottom: 0.25rem;
+    }
+
+    .course-schedule-day-link {
+        width: auto;
+        min-width: 105px;
+        flex: 0 0 auto;
+        padding: 0.7rem 0.75rem;
+        border: 1px solid var(--course-color-border-light);
+        border-radius: 6px;
+    }
+}
+
+@media (max-width: 850px) {
+    .course-schedule-event {
+        grid-template-columns:
+            var(--course-schedule-time-width) minmax(0, 1fr);
+    }
+
+    .course-schedule-location-column {
+        grid-column: 2;
+        padding-left: 0;
+        justify-content: flex-start;
+    }
+}
+
+@media (max-width: 600px) {
+    .course-schedule-day-heading {
+        padding: 1rem 1rem 0.9rem;
+        font-size: 1.05rem;
+    }
+
+    .course-schedule-event {
+        --course-schedule-padding-x: 1rem;
+        --course-schedule-time-width: 65px;
+        --course-schedule-dot-offset: 6px;
+        column-gap: 1rem;
+        row-gap: 0.35rem;
+        padding: 0.9rem var(--course-schedule-padding-x);
+    }
+
+    .course-schedule-time {
+        max-width: 55px;
+        line-height: 1.35;
+    }
+
+    .course-schedule .course-schedule-title {
+        font-size: 0.95rem;
+        line-height: 1.45;
+    }
+}
+
+@media (max-width: 450px) {
+    .course-page-meta {
+        row-gap: 0.1rem;
+    }
+}
+
+/* --------------------------------------------------------------------------
+INFORMATION PAGES - SHARED STYLES
+   -------------------------------------------------------------------------- */
+@media (max-width: 850px) {
+    .course-page-contact {
+        display: grid;
+        grid-template-columns: 38px minmax(0, 1fr);
+        column-gap: 1rem;
+        align-items: start;
+        padding: 1rem 1.25rem;
+    }
+
+    .course-page-contact-icon {
+        grid-column: 1;
+        grid-row: 1 / span 3;
+        margin-bottom: 0;
+    }
+
+    .course-page-contact-title,
+    .course-page-contact p,
+    .course-page-contact a {
+        grid-column: 2;
+    }
+}
+
+@media (max-width: 450px) {
+    .course-page-contact {
+        display: block;
+        padding: 1.35rem 1.5rem;
+    }
+
+    .course-page-contact-icon {
+        display: flex;
+        margin-bottom: 0.75rem;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   PREPARATION Page
+   -------------------------------------------------------------------------- */
+@media (max-width: 850px) {
+    .course-preparation-header {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .course-preparation-account-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .course-preparation-software-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   PRACTICALITIES Page
+   -------------------------------------------------------------------------- */
+@media (max-width: 850px) {
+    .course-practicalities-header {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .course-practicalities-venue {
+        grid-template-columns: 1fr;
+    }
+
+    .course-practicalities-map {
+        flex: none;
+        height: 300px;
+    }
+}
+
+@media (max-width: 600px) {
+    .course-practicalities-additional {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   RESOURCES Page
+   -------------------------------------------------------------------------- */
+@media (max-width: 850px) {
+
+    .course-resources-section-heading p {
+        grid-column: 1 / -1;
+    }
+
+    .course-resources-list {
+        margin-left: 0;
+    }
+
+    .course-resource {
+        gap: 1rem;
+        padding: 0.75rem 0.9rem;
+    }
+
+    .course-resource h3 {
+        font-size: 0.85rem;
+    }
+
+    .course-resource p {
+        font-size: 0.78rem;
+        line-height: 1.4;
+    }
+
+    .course-resource-link {
+        font-size: 0.78rem;
+    }
+
+    .course-resource-link .bi {
+        font-size: 0.7rem;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   TEAM Page
+   -------------------------------------------------------------------------- */
+@media (max-width:1100px) {
+    .course-team-card {
+        min-width: 0;
+    }
+}
+
+@media (max-width:850px) {
+
+    .course-team-grid-leads,
+    .course-team-grid-members {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+@media (max-width:600px) {
+    .course-team-card {
+        padding: 1.1rem;
+    }
+
+    .course-team-card-body {
+        margin-left: 1rem;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   SYLLABUS Page
+   -------------------------------------------------------------------------- */
+@media (max-width:750px) {
+    .course-syllabus-details {
+        grid-template-columns: 1fr;
+        row-gap: 1rem;
+    }
+
+    .course-syllabus-columns {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   FREQUENTLY ASKED QUESTIONS - FAQ Page
+   -------------------------------------------------------------------------- */
+@media (max-width: 750px) {
+    .course-faq-item summary {
+        padding: 0.85rem 0.9rem;
+    }
+
+    .course-faq-answer {
+        padding: 0.8rem 1rem 0.9rem 1rem;
+    }
+}
+
+/* ==========================================================================
+   Open Science course: extra styles for the course content pages
+   ========================================================================== */
+
+.os-material-box {
+    border: 1px solid var(--course-color-border, #ccc);
+    border-radius: 6px;
+    padding: 0.75rem 1rem;
+    margin: 0.75rem 0 1.5rem;
+    font-size: 0.9rem;
+    background-color: var(--course-color-surface, #f9f9f9);
+}
+
+#quarto-document-content iframe {
+    max-width: 100%;
+}
