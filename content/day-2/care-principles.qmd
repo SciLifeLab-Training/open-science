@@ -1,0 +1,12 @@
+---
+title: "CARE Principles"
+order: 3
+---
+
+::: {.callout-note}
+This was a parallel session: participants chose one of the sessions held at the same time.
+:::
+
+Instructors: [David Rayner](../../team.qmd) and [Stefan Ekman](../../team.qmd)
+
+This session provides an introduction to the CARE Principles for Indigenous Data Governance (Collective benefit, Authority to control, Responsibility, Ethics). The session will explain how these principles differ from traditional approaches to data management, focusing on the ethical, culturally responsive stewardship of Indigenous data. Practical strategies for integrating CARE principles into research projects, promoting respect, transparency, and equitable outcomes for Indigenous communities will be discussed.

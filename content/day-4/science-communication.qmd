@@ -1,0 +1,16 @@
+---
+title: "Science Communication"
+order: 3
+---
+
+Instructor: [Karin Westin Tikkanen](../../team.qmd)
+
+This session explores how researchers can broaden the impact and reach of their work through effective communication and public engagement. It provides an in-depth look at the seven principles of science communication and practical guidance on applying them. It includes strategies for summarizing research for policymakers and stakeholders to support evidence-based decision-making. 
+During this session, participants will work in groups to develop an “elevator pitch” for their research or role!
+
+<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vSCJ0n1mQJgzlqK7pPo2GLSrundknVya1dgi_NePIgUW9b0HijdOT3sfC9ghcfiNw/pubembed?start=false&loop=false&delayms=3000" frameborder="0" width="700" height="420" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe> 
+
+<a href="https://docs.google.com/presentation/d/1PoCAqALrnRpeeyQNiHyUzLexjLWg4KkH/view" target="_blank">View in Google Slides</a> |  <a href="../../docs/14_KarinWestinTikkanen_ScienceCommunication.pptx" download>
+   Download PowerPoint </a>
+  
+  

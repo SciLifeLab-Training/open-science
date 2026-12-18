@@ -1,74 +1,39 @@
 project:
+
   type: website
+  output-dir: _site
+  
+  render:
+    - index.qmd
+    - schedule.qmd
+    - content/
+    - syllabus.qmd
+    - team.qmd
+    - practicalities.qmd
+    - resources.qmd
+    - preparation.qmd
+    - faq.qmd
+    - announcements.qmd
 
-branches:
-  - branch: "release-2605"
-    output-dir: "2605"
-
-website:
-  title: ""
-  favicon: "img/OSitSCfavicon.png"
-  page-navigation: true
-  search:
-    location: navbar
-    type: textbox
-  sidebar:
-    style: "docked"
-    background: "white"
-    search: true
-    collapse: false   # this enables automatic collapsing on narrow screens
-    fontsize: 35px
-    contents: 
-      - text: "Open Science in the Swedish Context"  # Sidebar title
-        href: ""                                    # empty link
-        class: "sidebar-title"
-      - text: "Course Overview"
-        href: index.qmd
-      - text: "Practicalities"
-        href: practicalinformation.qmd
-      - text: "Instructors"
-        href: Instructors.qmd  
-      - text: "Schedule"
-        href: schedule.qmd  
-      - section: "Content"
-        collapse: true
-        contents: 
-          - file: day1.qmd
-          - file: day2.qmd
-          - file: day3.qmd
-          - file: day4.qmd
-      - section: "Preparation"
-        collapse: true
-        contents:
-          - file: data_management_plans.qmd
-          - file: care_principles.qmd
-          - file: open_access_code_and_models.qmd
-
-  navbar:
-    background: "#111F36"
-    logo: "img/OSitSCLogo2.png"
-    pinned: true
+  pre-render:
+    - python scripts/render_course.py
     
-  page-footer:
-    background: light
-    left: "By SciLifeLab Training Hub. Licensed under CC BY 4.0. <br> Built with Quarto and hosted on GitHub Pages."
-    right:
-       - icon: github
-         href: "https://github.com/SciLifeLab-Training/open-science"
-         aria-label: GitHub 
+  resources:
+    - img
+    - js
+    - docs
+    - "!docs/_*"
+    
+website:
+  favicon: img/favicon.png
 
 format:
   html:
     theme: cosmo
     css: styles.css
     toc: false
-    include-in-header:
-      text: |
-         <!-- Font Awesome for icons -->
-         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
-
+    page-layout: full
+    anchor-sections: false
 
 execute:
   freeze: auto
-

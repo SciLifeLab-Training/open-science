@@ -1,0 +1,55 @@
+practicalities:
+
+  intro: >
+    Practical information about the course venue in Gothenburg, how to get
+    there, and what is included in the course fee.
+
+  venue:
+    name: "Conference Centre Wallenberg"
+    address: |
+      Medicinaregatan 20
+      413 90 Gothenburg
+      Sweden
+    room: "Antarctis"
+    instructions: >
+      The room is on the ground floor: turn left after entering through the
+      main entrance and look for the SND logo.
+    map_url: ""
+
+  transport:
+    description: >
+      The nearest tram stop is Göteborg Medicinaregatan. Public transport in
+      Gothenburg can be paid for directly by tapping a credit card.
+      Alternatively, you can buy tickets and plan your journey with the
+      Västtrafik To Go app.
+    links:
+      - title: "Conference Centre Wallenberg"
+        url: "https://motesservice.gu.se/en/conference-centre-wallenberg"
+      - title: "Västtrafik To Go app"
+        url: "https://www.vasttrafik.se/biljetter/mer-om-biljetter/vasttrafik-to-go/"
+    parking: >
+      There is ample parking available close to the venue. Parking fees can be
+      paid using standard commercial parking apps.
+
+  food:
+    description: >
+      The 2500 SEK course fee includes afternoon coffee and light refreshments
+      on 4 May, and lunch together with morning and afternoon coffee and
+      refreshments on the remaining days (5–7 May).
+
+  additional:
+    - title: "Course feedback form"
+      content: >
+        Please help us improve the course and the materials we provide by
+        completing the course feedback form:
+        https://docs.google.com/forms/d/e/1FAIpQLSfah66t6TKM4tlYb7lG2mKUOvCjZTyFWsRBH3TMwgVy50AW6g/viewform?usp=dialog
+
+    - title: "Credits"
+      content: >
+        Suggested course credits: 2 hp. SND can only provide a suggested number
+        of credits. After completing the course, you must apply to your
+        university department for formal credit approval.
+
+    - title: "Questions about practicalities"
+      content: >
+        Contact David Rayner, david.rayner@snd.se.

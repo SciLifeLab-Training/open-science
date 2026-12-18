@@ -1,0 +1,17 @@
+---
+title: "Research with Sensitive Qualitative Data"
+order: 5
+---
+
+::: {.callout-note}
+This was a parallel session: participants chose one of the sessions held at the same time.
+:::
+
+Instructor: [Arin Tham](../../team.qmd)
+
+This session centers around the many ways to pseudonymize qualitative data. General tips and commonly used techniques for pseudonymizing qualitative research data will be discussed.
+ 
+<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vRFqr3e6dJDF4pzz5LkiC9F09N07EKbfmEb0xK5Zn8qMV5_ZWq2lXVLNf2Np896mw/pubembed?start=false&loop=false&delayms=3000" frameborder="0" width="700" height="420" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>  
+
+<a href="https://docs.google.com/presentation/d/16AaykWfe9cSyQzj8TFpLooJPvvbL3uGu/view" target="_blank">View in Google Slides</a> |  <a href="../../docs/11_ArinTham_SensitiveQualitativeData.pptx" download>
+   Download PowerPoint </a>  

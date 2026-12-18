@@ -1,0 +1,23 @@
+---
+title: "Open Access – Code and Models"
+order: 2
+---
+
+::: {.callout-note}
+This was a parallel session: participants chose one of the sessions held at the same time.
+:::
+
+Instructor: [Karin Engström](../../team.qmd)
+
+This hands-on session introduces the essentials of Open Access for code and models, focusing on practical skills. Participants will get started with code versioning using git, learn the basics of reusable data processing pipelines, and explore how to document and share models.  
+
+<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vRxcLmsVIi6fOYRWmZR1m_KT5u7LvlGT60PezChEQspZw6mBGDd9k-JNuaw_8l2Dg/pubembed?start=false&loop=false&delayms=3000" frameborder="0" width="700" height="420" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>    
+
+<a href="https://docs.google.com/presentation/d/1TL4UJ-s-OUx3Im6HTVZCGfHKCm4_vyK_/view" target="_blank">View in Google Slides</a> |  <a href="../../docs/09_KarinEngstrom_OpenAccessCodeModels.pptx" download>
+   Download PowerPoint </a>  
+
+Supplementary material:  
+
+- <a href="../../docs/Hands_on_1_Git.pdf" target="_blank" download>Exercise 1: Hands-on Git (PDF)</a>  
+- <a href="../../docs/Hands_on_2_README.pdf" target="_blank" download>Exercise 2: Hands-on README (PDF)</a>    
+- <a href="../../docs/Hands_on_3_models.pdf" target="_blank" download>Exercise 3: Hands-on Models (PDF)</a>     

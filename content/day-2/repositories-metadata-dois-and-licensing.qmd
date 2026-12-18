@@ -1,0 +1,17 @@
+---
+title: "Repositories, Metadata, DOIs and Licensing"
+order: 4
+---
+
+Instructors: [Elin Kronander](../../team.qmd) and [Stephan Nylinder](../../team.qmd)
+
+This session focuses on how to maximize the visibility, accessibility, and reusability of research outputs after publication. It covers best practices for depositing outputs in open repositories, obtaining persistent identifiers, annotating using rich metadata, and applying appropriate open licenses. A practical exercise guides participants through uploading items to a repository (Zenodo), including adding metadata and selecting licenses.
+
+<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vRZzZA2JdJDl2PvxaRd-skqjzlwtaCJKVe1du6sISvDx9zwTkKZqw6s74Phk_2dF5Td0q8gkTfHGFBe/pubembed?start=false&loop=false&delayms=3000" frameborder="0" width="700" height="420" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>   
+
+<a href="https://docs.google.com/presentation/d/1mZ7LBqYMbyCalRt0xCBI04Lfa9MZ_pOBwP8fBIOQiLY/view" target="_blank">View in Google Slides</a> |  <a href="../../docs/06_ElinKronander_RepositoriesMetadataDOIsLicensing.pptx" download>
+   Download PowerPoint </a> 
+
+Supplementary material:  
+
+- [Zenodo exercise instructions:](https://go.nbis.se/OS26-Zenodo)

@@ -1,0 +1,13 @@
+---
+title: "Open Educational Resources"
+order: 5
+---
+
+Instructor: [Mattias von Feilitzen](../../team.qmd)
+
+This session introduces Open Educational Resources (OER) and their role in research and teaching. OER are digital materials that can be freely used, adapted, and shared, including study guides, slides, videos, podcasts, and full course packages. The session will provide an overview of well-known platforms where educators can find and share open materials, and address practical and legal considerations when reusing or adapting existing resources (e.g. copyright, licensing choices, and publishing adapted materials). Participants will receive guidance on how to share their own teaching materials responsibly, how to select an appropriate license, and how to choose suitable platforms for dissemination.  
+
+<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vRzON4rF_s1F2nfgeRB50oQzwkrVtvn_lyArhxJpiempTehv1EwdxLTV9oK0zSPOg/pubembed?start=false&loop=false&delayms=3000" frameborder="0" width="700" height="420" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>   
+
+<a href="https://docs.google.com/presentation/d/1b0wJaQ8Nt4tC8t17-Ex708JDSfAABxUQ/view" target="_blank">View in Google Slides</a> |  <a href="../../docs/07_MattiasVonFeilitzen_OER.pptx" download>
+   Download PowerPoint </a> 

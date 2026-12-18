@@ -1,0 +1,13 @@
+---
+title: "The SOM survey and the Citizen Panel"
+order: 4
+---
+
+Instructors: [Marcus Weissenbilder](../../team.qmd) and [Tilda Ekström](../../team.qmd)
+
+This session highlights key questions around data sharing related to the SOM survey and the Citizen Panel: what types of data can be made accessible, and which forms of data collection require greater caution, especially when dealing with sensitive personal data and the possibility of identifying individuals. We also discuss how these considerations can be integrated already at the planning stage of research projects, concerns particularly relevant for researchers and PhD students preparing to collect their own data.
+
+<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vREb--v5gUz7c_oCPZH00jBNjjyLnQzYpc4RjZ3EADuXBZDsXrMizyiUxfgReYRBA/pubembed?start=false&loop=false&delayms=3000" frameborder="0" width="700" height="420" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>   
+
+<a href="https://docs.google.com/presentation/d/15wYhf3L7UywLrAHGSYbljt5FtIDISfeK/view" target="_blank">View in Google Slides</a> |  <a href="../../docs/10_MarcusWeissenbilder_SOMSurvey.pptx" download>
+   Download PowerPoint </a>  

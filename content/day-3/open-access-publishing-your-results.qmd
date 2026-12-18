@@ -1,0 +1,13 @@
+---
+title: "Open Access – Publishing Your Results"
+order: 1
+---
+
+Instructor: [Ineke Luijten](../../team.qmd)
+
+In this session, the history of scholarly publishing is briefly traced, and participants will be introduced to key Open Access models (Green, Gold, Hybrid, Bronze, and Diamond). The sessions includes a discussion on the strengths and weaknesses of traditional publishing, including issues of quality control, cost, access, and commercialization, and describe the shift away from subscription-based models. The session also covers practical aspects of open scholarly publishing, including preprints, collaborative writing and open peer review.
+
+<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vSyQPQB4Vs6WOPWhHpZ0hFXz2YH4WpTK0X3G5wYieber1tW10sHGkCtSLJJ0tRnaKAHljbXqPStJ5_n/pubembed?start=false&loop=false&delayms=3000" frameborder="0" width="700" height="420" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>   
+  
+<a href="https://docs.google.com/presentation/d/1fw0WWZaFJv8a-tmJTOT4oxck3mzhVKMC1hrcVOQ2INE/view" target="_blank">View in Google Slides</a> |  <a href="../../docs/08_InekeLuijten_OpenAccess.pptx" download>
+   Download PowerPoint </a>    

@@ -1,0 +1,17 @@
+---
+title: "Research with Sensitive Quantitative Data"
+order: 6
+---
+
+::: {.callout-note}
+This was a parallel session: participants chose one of the sessions held at the same time.
+:::
+
+Instructor: [Gustav Nilsonne](../../team.qmd)
+
+The most common way to pseudonymize quantitative data is by applying various statistical techniques. These approaches modify the dataset to make it difficult – or impossible – to identify individual research participants. This session gives a hands-on introduction to essential generalization and randomization methods, and also general tips for working with quantitative data.
+
+<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vReZejGbQK1J8ytx0AHpOUSzzrkoujsILpBHgyrd4GDwoF2YKbfzud4c7yzptfIfQ/pubembed?start=false&loop=false&delayms=3000" frameborder="0" width="700" height="420" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>  
+
+<a href="https://docs.google.com/presentation/d/1w1hcVzwC6tnTuxEeQuBn_vYsrnTbXyUe/view" target="_blank">View in Google Slides</a> |  <a href="../../docs/11_GustavNilsonne_SensitiveQuantitativeData.pptx" download>
+   Download PowerPoint </a>  

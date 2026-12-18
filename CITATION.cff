@@ -1,0 +1,46 @@
+# This file is generated automatically from the data files in data/. Do not edit it by hand: edit the data files instead.
+# Validate with: cffconvert --validate
+cff-version: 1.2.0
+message: If you use or reuse these training materials, please cite them as below.
+title: Open Science in the Swedish context
+abstract: This interdisciplinary course is designed to equip researchers and academics with practical tools and strategies for integrating Open Science practices throughout the entire research lifecycle. Through interactive lectures, discussions with guest speakers, and hands-on activities, participants explore key principles, methods, and applications of Open Science in research and education. Participants develop knowledge and practical skills to support Open Science practices in research planning and study design; data collection, management, and analysis; publishing research findings and educational resources; sharing research data and other outputs for reuse; and communicating research to the public and other stakeholders.
+authors:
+- family-names: Rayner
+  given-names: David
+  affiliation: SND
+  orcid: https://orcid.org/0000-0003-0545-3634
+- family-names: Luijten
+  given-names: Ineke
+  affiliation: SciLifeLab Training Hub
+  orcid: https://orcid.org/0000-0001-5768-275X
+- family-names: Kronander
+  given-names: Elin
+  affiliation: NBIS
+  orcid: https://orcid.org/0000-0003-0280-6318
+contact:
+- family-names: Rayner
+  given-names: David
+  affiliation: SND
+  orcid: https://orcid.org/0000-0003-0545-3634
+  email: david.rayner@gu.se
+- family-names: Luijten
+  given-names: Ineke
+  affiliation: SciLifeLab Training Hub
+  orcid: https://orcid.org/0000-0001-5768-275X
+  email: ineke.luijten@scilifelab.se
+- family-names: Kronander
+  given-names: Elin
+  affiliation: NBIS
+  orcid: https://orcid.org/0000-0003-0280-6318
+  email: elin.kronander@scilifelab.se
+keywords:
+- Open Science
+- FAIR
+- Data reuse
+- Open Access
+- Citizen science
+- Science communication
+license: CC-BY-4.0
+url: https://scilifelab-training.github.io/open-science/2605/
+repository-code: https://github.com/SciLifeLab-Training/open-science
+version: '2605'

@@ -1,0 +1,275 @@
+events:
+
+  - title: "What is Open Science?"
+    type: lecture
+    group: "Day 1"
+    start: 2026-05-04T13:00
+    end: 2026-05-04T14:00
+    location: "Conference Centre Wallenberg, room Antarctis"
+    people:
+      - "Ineke Luijten"
+    content: "content/day-1/what-is-open-science.qmd"
+
+  - title: "The state of Open Science in Sweden"
+    type: lecture
+    group: "Day 1"
+    start: 2026-05-04T14:00
+    end: 2026-05-04T14:30
+    location: "Conference Centre Wallenberg, room Antarctis"
+    people:
+      - "Ineke Luijten"
+    content: "content/day-1/the-state-of-open-science-in-sweden.qmd"
+
+  - title: "Break"
+    type: break
+    group: "Day 1"
+    start: 2026-05-04T14:30
+    end: 2026-05-04T15:00
+    location: ""
+    people: []
+    content: ""
+
+  - title: "The ideology of Open Science"
+    type: seminar
+    group: "Day 1"
+    start: 2026-05-04T15:00
+    end: 2026-05-04T16:30
+    location: "Conference Centre Wallenberg, room Antarctis"
+    people:
+      - "Stefan Ekman"
+    content: "content/day-1/the-ideology-of-open-science.qmd"
+
+  - title: "Data Management Plans"
+    type: workshop
+    group: "Day 2"
+    start: 2026-05-05T09:00
+    end: 2026-05-05T10:30
+    location: "Conference Centre Wallenberg, room Antarctis"
+    people:
+      - "Elin Kronander"
+      - "Stephan Nylinder"
+    content: "content/day-2/data-management-plans.qmd"
+
+  - title: "Break"
+    type: break
+    group: "Day 2"
+    start: 2026-05-05T10:30
+    end: 2026-05-05T11:00
+    location: ""
+    people: []
+    content: ""
+
+  - title: "Parallel session: Intellectual property"
+    type: lecture
+    group: "Day 2"
+    start: 2026-05-05T11:00
+    end: 2026-05-05T12:00
+    location: "Conference Centre Wallenberg, room Antarctis"
+    people:
+      - "Camilla Pettersson"
+    content: "content/day-2/intellectual-property.qmd"
+
+  - title: "Parallel session: CARE principles"
+    type: discussion
+    group: "Day 2"
+    start: 2026-05-05T11:00
+    end: 2026-05-05T12:00
+    location: "Conference Centre Wallenberg, room Antarctis"
+    people:
+      - "David Rayner"
+      - "Stefan Ekman"
+    content: "content/day-2/care-principles.qmd"
+
+  - title: "Lunch"
+    type: lunch
+    group: "Day 2"
+    start: 2026-05-05T12:00
+    end: 2026-05-05T13:00
+    location: ""
+    people: []
+    content: ""
+
+  - title: "Repositories, metadata, DOIs and licensing"
+    type: workshop
+    group: "Day 2"
+    start: 2026-05-05T13:00
+    end: 2026-05-05T14:30
+    location: "Conference Centre Wallenberg, room Antarctis"
+    people:
+      - "Elin Kronander"
+      - "Stephan Nylinder"
+    content: "content/day-2/repositories-metadata-dois-and-licensing.qmd"
+
+  - title: "Break"
+    type: break
+    group: "Day 2"
+    start: 2026-05-05T14:30
+    end: 2026-05-05T15:00
+    location: ""
+    people: []
+    content: ""
+
+  - title: "Open Educational Resources"
+    type: lecture
+    group: "Day 2"
+    start: 2026-05-05T15:00
+    end: 2026-05-05T16:30
+    location: "Conference Centre Wallenberg, room Antarctis"
+    people:
+      - "Mattias von Feilitzen"
+    content: "content/day-2/open-educational-resources.qmd"
+
+  - title: "Open Access: publishing your results"
+    type: lecture
+    group: "Day 3"
+    start: 2026-05-06T09:00
+    end: 2026-05-06T10:30
+    location: "Conference Centre Wallenberg, room Antarctis"
+    people:
+      - "Ineke Luijten"
+    content: "content/day-3/open-access-publishing-your-results.qmd"
+
+  - title: "Break"
+    type: break
+    group: "Day 3"
+    start: 2026-05-06T10:30
+    end: 2026-05-06T11:00
+    location: ""
+    people: []
+    content: ""
+
+  - title: "Parallel session: Open Access – code and models"
+    type: practical
+    group: "Day 3"
+    start: 2026-05-06T11:00
+    end: 2026-05-06T12:00
+    location: "Conference Centre Wallenberg, room Antarctis"
+    people:
+      - "Karin Engström"
+    content: "content/day-3/open-access-code-and-models.qmd"
+
+  - title: "Parallel session: Open Access scholarly books"
+    type: discussion
+    group: "Day 3"
+    start: 2026-05-06T11:00
+    end: 2026-05-06T12:00
+    location: "Conference Centre Wallenberg, room Antarctis"
+    people:
+      - "Helena Francke"
+    content: "content/day-3/open-access-scholarly-books.qmd"
+
+  - title: "Lunch"
+    type: lunch
+    group: "Day 3"
+    start: 2026-05-06T12:00
+    end: 2026-05-06T13:00
+    location: ""
+    people: []
+    content: ""
+
+  - title: "The SOM survey and the Citizen Panel"
+    type: lecture
+    group: "Day 3"
+    start: 2026-05-06T13:00
+    end: 2026-05-06T14:30
+    location: "Conference Centre Wallenberg, room Antarctis"
+    people:
+      - "Marcus Weissenbilder"
+      - "Tilda Ekström"
+    content: "content/day-3/the-som-survey-and-the-citizen-panel.qmd"
+
+  - title: "Break"
+    type: break
+    group: "Day 3"
+    start: 2026-05-06T14:30
+    end: 2026-05-06T15:00
+    location: ""
+    people: []
+    content: ""
+
+  - title: "Parallel session: Research with sensitive qualitative data"
+    type: workshop
+    group: "Day 3"
+    start: 2026-05-06T15:00
+    end: 2026-05-06T16:30
+    location: "Conference Centre Wallenberg, room Antarctis"
+    people:
+      - "Arin Tham"
+    content: "content/day-3/research-with-sensitive-qualitative-data.qmd"
+
+  - title: "Parallel session: Research with sensitive quantitative data"
+    type: workshop
+    group: "Day 3"
+    start: 2026-05-06T15:00
+    end: 2026-05-06T16:30
+    location: "Conference Centre Wallenberg, room Antarctis"
+    people:
+      - "Gustav Nilsonne"
+    content: "content/day-3/research-with-sensitive-quantitative-data.qmd"
+
+  - title: "Reusing research data"
+    type: workshop
+    group: "Day 4"
+    start: 2026-05-07T09:00
+    end: 2026-05-07T10:30
+    location: "Conference Centre Wallenberg, room Antarctis"
+    people:
+      - "David Rayner"
+    content: "content/day-4/reusing-research-data.qmd"
+
+  - title: "Break"
+    type: break
+    group: "Day 4"
+    start: 2026-05-07T10:30
+    end: 2026-05-07T11:00
+    location: ""
+    people: []
+    content: ""
+
+  - title: "Accessible archives with citizen science"
+    type: lecture
+    group: "Day 4"
+    start: 2026-05-07T11:00
+    end: 2026-05-07T12:00
+    location: "Conference Centre Wallenberg, room Antarctis"
+    people:
+      - "Karl-Magnus Johansson"
+    content: "content/day-4/accessible-archives-with-citizen-science.qmd"
+
+  - title: "Lunch"
+    type: lunch
+    group: "Day 4"
+    start: 2026-05-07T12:00
+    end: 2026-05-07T13:00
+    location: ""
+    people: []
+    content: ""
+
+  - title: "Science communication"
+    type: workshop
+    group: "Day 4"
+    start: 2026-05-07T13:00
+    end: 2026-05-07T14:30
+    location: "Conference Centre Wallenberg, room Antarctis"
+    people:
+      - "Karin Westin Tikkanen"
+    content: "content/day-4/science-communication.qmd"
+
+  - title: "Break"
+    type: break
+    group: "Day 4"
+    start: 2026-05-07T14:30
+    end: 2026-05-07T15:00
+    location: ""
+    people: []
+    content: ""
+
+  - title: "Science Communication Grand Finale"
+    type: presentation
+    group: "Day 4"
+    start: 2026-05-07T15:00
+    end: 2026-05-07T16:30
+    location: "Conference Centre Wallenberg, room Antarctis"
+    people:
+      - "Karin Westin Tikkanen"
+    content: "content/day-4/science-communication-grand-finale.qmd"

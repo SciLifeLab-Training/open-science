@@ -1,0 +1,125 @@
+preparation:
+
+  intro: >
+    Three sessions have preparations to complete before the course. If you
+    attend one of the parallel sessions, only prepare for the session you
+    chose.
+
+  sections:
+
+    - title: ""
+      blocks:
+        - type: checklist
+          title: "Preparation checklist"
+          items:
+            - "Data Management Plans (Tue 5 May, 09:00): create a Life Science Login and a SciLifeLab DSW account"
+            - "CARE Principles (parallel session, Tue 5 May, 11:00): read the CARE Principles for Indigenous Data Governance"
+            - "Open Access – code and models (parallel session, Wed 6 May, 11:00): install Git and bring a laptop"
+
+    - title: "Data Management Plans"
+      blocks:
+        - type: text
+          content: |
+            This session, on Tuesday 5 May 2026 at 09:00, focuses on integrating Open Science practices early in the research process. Participants receive guidance on creating effective data management plans (DMPs), selecting open tools from the start, and understanding the key planning components of a DMP.
+
+            If you have any questions about this session, contact Elin Kronander (elin.kronander@scilifelab.se) or Stephan Nylinder (stephan.nylinder@scilifelab.se).
+
+        - type: account
+          title: "Life Science Login"
+          description: >
+            Life Science Login lets researchers use the credentials of their home
+            organisation, or another identity such as Google or LinkedIn, to sign
+            in to the data and services they need. You need it to sign in to
+            SciLifeLab DSW.
+          instructions: |
+            1. Open the Life Science Login registration page (link below).
+            2. Choose your home organisation, or if you cannot find it in the list, pick one of the supported commercial or community services, and log in with your credentials.
+            3. Fill in the registration form. Review and accept the usage policy and click Submit.
+            4. You receive an email with a verification link. It probably ends up in your spam or junk folder!
+            5. Click the link in the email to verify your email address.
+          links:
+            - title: "Register for Life Science Login"
+              url: "https://signup.aai.lifescience-ri.eu/fed/registrar/?vo=lifescience"
+            - title: "About Life Science Login (optional)"
+              url: "https://lifescience-ri.eu/ls-login.html"
+
+        - type: account
+          title: "SciLifeLab DSW"
+          description: >
+            SciLifeLab DSW is an online service for creating data management plans
+            from questionnaires, using the Data Stewardship Wizard (DSW).
+          instructions: |
+            Go to SciLifeLab DSW and log in with "Life Science IR (university)", using the Life Science Login you created above.
+          links:
+            - title: "SciLifeLab DSW"
+              url: "https://dsw.scilifelab.se/"
+            - title: "About DSW (optional)"
+              url: "https://ds-wizard.org/"
+
+    - title: "CARE Principles (parallel session)"
+      blocks:
+        - type: text
+          content: |
+            This session, on Tuesday 5 May 2026 at 11:00, focuses on the CARE Principles for Indigenous Data Governance (Collective benefit, Authority to control, Responsibility, Ethics) and the guidance they provide on ethical and culturally responsive data management.
+
+            If you have any questions about this session, contact David Rayner (david.rayner@snd.se) or Stefan Ekman (stefan.ekman@snd.se).
+
+        - type: reading
+          title: "CARE Principles for Indigenous Data Governance"
+          description: >
+            The four principles that the session discusses.
+          citations:
+            - text: >
+                Research Data Alliance International Indigenous Data Sovereignty
+                Interest Group. (September 2019). CARE Principles for Indigenous
+                Data Governance. The Global Indigenous Data Alliance.
+              url: "https://www.rd-alliance.org/wp-content/uploads/2024/03/CARE20Principles20for20Indigenous20Data20Governance_OnePagers_FINAL20Sept2006202019.pdf"
+            - text: >
+                Optional: CARE: Indigenous rights and open data. Umeå University.
+              url: "https://www.umu.se/en/feature/care-indigenous-rights-and-open-data/"
+          prompt: >
+            We begin the discussion with the question: which of the four
+            principles attracted your attention the most, and why?
+
+    - title: "Open Access – code and models (parallel session)"
+      blocks:
+        - type: text
+          content: |
+            This session, on Wednesday 6 May 2026 at 11:00, introduces the essentials of Open Access for code and models. It includes a short practical exercise on Git and a brief exercise on writing a README file. No prior experience of Git or programming is required.
+
+            If you have any questions about this session, contact Karin Engström (karin.engstrom@med.lu.se).
+
+        - type: software
+          title: "Git"
+          description: >
+            Version control software, used in the hands-on exercises.
+          instructions: |
+            Install Git before the session, using the official installation page or the page for your operating system. If you are not able to install Git before the session, you can still attend, follow the demonstration, or work together with another participant.
+          links:
+            - title: "Git download and installation"
+              url: "https://git-scm.com/install"
+            - title: "Set up Git (GitHub guide)"
+              url: "https://docs.github.com/articles/set-up-git"
+            - title: "Windows"
+              url: "https://git-scm.com/download/win"
+            - title: "macOS"
+              url: "https://git-scm.com/download/mac"
+            - title: "Linux"
+              url: "https://git-scm.com/download/linux"
+
+        - type: software
+          title: "A text or code editor (optional)"
+          description: >
+            Helpful, though not strictly required: a plain text editor or code
+            editor, such as VS Code or Notepad++.
+          links:
+            - title: "VS Code"
+              url: "https://code.visualstudio.com/"
+            - title: "Notepad++"
+              url: "https://notepad-plus-plus.org/"
+
+        - type: callout
+          style: important
+          title: "Bring a laptop"
+          content: >
+            Please bring a laptop to this session.

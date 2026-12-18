@@ -1,97 +1,35 @@
 ---
-title: "Open Science in the Swedish Context 2026"
+title: Overview
+title-block: false
+anchor-sections: false
+include-in-header:
+  - file: _generated/bioschemas.html
+  - text: |
+      <script src="js/schedule.js"></script>
 ---
 
-<br>
+::: {.course-shell}
 
-## Course Overview
+{{< include _sections/template-banner.qmd >}}
 
-<div class="lesson-overview">
+{{< include _sections/navbar.qmd >}}
 
-<p><span class="fa-regular fa-bookmark"></span> <strong>Description</strong><br>
-This interdisciplinary course is designed to equip academics with practical tools and strategies for integrating Open Science practices throughout the entire research lifecycle. Through interactive lectures, discussions with guest speakers, and hands-on activities, participants will explore key principles, methods, and applications of Open Science in research.<br></p>
+{{< include _sections/welcome.qmd >}}
 
-<p>Participants will develop knowledge and practical skills to support Open Science practices in:</p>
+{{< include _sections/registration.qmd >}}
 
-<ul>
-  <li>Research planning and study design</li>
-  <li>Data collection, management, and analysis</li>
-  <li>Publishing research findings and educational resources</li>
-  <li>Sharing research data and other outputs for reuse</li>
-  <li>Communicating research to the public and other stakeholders</li>
-</ul>
+{{< include _sections/upcoming.qmd >}}
 
-<p><span class="fa-solid fa-arrow-left"></span> <strong>Prerequisites</strong><br>
-To follow this course, participants should have basic knowledge of:<br>
-1. Principles of scientific research and methodology<br>
-2. How research outputs are typically disseminated, (e.g., journals, conferences etc.)<br>
-3. The structure of the Swedish research system, including universities and funding bodies. 
-</p>
+{{< include _sections/quick-links.qmd >}}
 
-<p><span class="fa-solid fa-arrow-right"></span> <strong>Learning Outcomes</strong><br>
-1. Explain what Open Science is. Discuss the benefits and challenges that come with its implementation, specifically in the Swedish context<br>
-2. Describe the most common Open Science practices throughout every step of the research project lifecycle<br>
-3. Implement Open Science practices into their own workflow</p>
+::: {.course-home-bottom}
 
-<p><span class="fa-solid fa-users"></span> <strong>Target Audience:</strong> PhD students, postdocs, researchers, PIs and other employees at all Swedish universities</p>
+{{< include _sections/announcements.qmd >}}
 
-<p><span class="fa-solid fa-unlock"></span> <strong>License:</strong> All course material will be made available under a 
-<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> license following the conclusion of the course.</p>
+{{< include _sections/team-preview.qmd >}}
 
-</div>
+::: 
 
-## Course leaders
+{{< include _sections/footer.qmd >}}
 
-<!-- Blank line above -->
-
-<div class="leader-cards-container" {=html}>
-  <div class="leader-card">
-    <img src="img/DavidRayner.jpg" alt="David Rayner" class="leader-photo">
-    <div class="leader-info">
-      <h4 class="leader-name">David Rayner</h4>
-      <div class="leader-icons">
-        <a href="https://orcid.org/0000-0003-0545-3634"><img src="img/ORCID_Logomark.png" width="20" height="20"/></a>
-        <a href="https://snd.se/en"><img src="img/SND_logotyp_eng.png" width="20" height="20"></a>
-      </div>
-      <p class="leader-role">Training Coordinator, SND</p>
-    </div>
-  </div>
-
-  <div class="leader-card">
-    <img src="img/InekeLuijten.png" alt="Ineke Luijten" class="leader-photo">
-    <div class="leader-info">
-      <h4 class="leader-name">Ineke Luijten</h4>
-      <div class="leader-icons">
-        <a href="https://orcid.org/0000-0001-5768-275X"><img src="img/ORCID_Logomark.png" width="20" height="20"></a>
-        <a href="https://www.linkedin.com/in/inekeluijten/"><img src="img/Linkedin.png" width="20" height="20"></a>
-        <a href="https://github.com/InekeL"><img src="img/Github.png" width="20" height="20"></a>
-      </div>
-      <p class="leader-role">Scientific Training Officer, SciLifeLab Training Hub</p>
-    </div>
-  </div>
-
-  <div class="leader-card">
-    <img src="img/ElinKronander.png" alt="Elin Kronander" class="leader-photo">
-    <div class="leader-info">
-      <h4 class="leader-name">Elin Kronander</h4>
-      <div class="leader-icons">
-        <a href="https://orcid.org/0000-0003-0280-6318"><img src="img/ORCID_Logomark.png" width="20" height="20"></a>
-        <a href="https://www.linkedin.com/in/elin-kronander/"><img src="img/Linkedin.png" width="20" height="20"></a>
-        <a href="https://github.com/elinkronander"><img src="img/Github.png" width="20" height="20"></a>
-      </div>
-      <p class="leader-role">Head of Training and Data Steward, NBIS</p>
-    </div>
-  </div>
-
-  <div class="leader-card">
-    <img src="img/StefanEkman.jpg" alt="Stefan Ekman" class="leader-photo">
-    <div class="leader-info">
-      <h4 class="leader-name">Stefan Ekman</h4>
-      <div class="leader-icons">
-        <a href="https://orcid.org/0000-0003-0902-5637"><img src="img/ORCID_Logomark.png" width="20" height="20"></a>
-         <a href="https://snd.se/en"><img src="img/SND_logotyp_eng.png" width="20" height="20"></a>
-      </div>
-      <p class="leader-role">Senior Advisor, SND</p>
-    </div>
-  </div>
-</div>
+:::

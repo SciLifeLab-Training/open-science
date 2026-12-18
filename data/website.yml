@@ -1,0 +1,90 @@
+# Website settings for this training instance: navbar logos, welcome
+# text, registration, quick links, footer and content sections.
+# See data/website.yml on the template's release-0000 branch, or the
+# User Guide, for a description of every field.
+
+website:
+  template: false
+  previous_instance_banner: true
+  navbar:
+    logos:
+    - src: img/scilifelab-logo-full-neg.png
+      alt: SciLifeLab
+      height: 46
+      primary: true
+  welcome:
+    title: Open Science in the Swedish context 2026
+    text: Welcome to the 2026 instance of 'Open Science in the Swedish context', four days
+      in Gothenburg on integrating Open Science practices throughout the research lifecycle.
+      On this website you find the schedule, the slides and materials of every session, what
+      to prepare before the course, and practical information about the venue.
+  registration:
+    enabled: true
+    opening_date: '2025-12-18'
+    closing_date: '2026-03-16'
+    after_closing: closed
+    url: https://docs.google.com/forms/d/e/1FAIpQLScuRmt6-WSn4leop_oUpxYN1Ytn2hbj6a54IWLyiS-kUzSF9g/viewform?usp=dialog
+    cost:
+      amount: 2500
+      currency: SEK
+      note: The fee includes lunch, coffee and refreshments during the course. Applicants
+        were notified on 23 March 2026.
+  pages:
+    content:
+      title: Content
+      description: Modules, slides and exercises
+      icon: folder
+      href: content/index.qmd
+    syllabus:
+      title: Syllabus
+      description: Description, learning outcomes and prerequisites
+      icon: journal-text
+      href: syllabus.qmd
+    schedule:
+      title: Schedule
+      description: Programme, sessions and timings
+      icon: calendar2-event
+      href: schedule.qmd
+    practicalities:
+      title: Practicalities
+      description: Venue, travel, accommodation and other practical information
+      icon: geo-alt
+      href: practicalities.qmd
+    preparation:
+      title: Preparation
+      description: What to do and prepare before the training
+      icon: clipboard-check
+      href: preparation.qmd
+    resources:
+      title: Resources
+      description: Further reading, links and useful resources
+      icon: bookshelf
+      href: resources.qmd
+    faq:
+      title: FAQ
+      description: Answers to frequently asked questions
+      icon: question-circle
+      href: faq.qmd
+  footer:
+    built_with:
+      text: This website was built using the
+      template_name: SciLifeLab Training Webpage Template
+      template_url: https://github.com/SciLifeLab-Training/scilifelab-training-template
+      suffix: and is hosted on GitHub Pages.
+    repository:
+      image: img/github-neg.png
+      alt: GitHub repository
+content:
+  sections:
+  - id: day-1
+    label: Day 1
+    title: 'Monday 4 May: foundations of Open Science'
+  - id: day-2
+    label: Day 2
+    title: 'Tuesday 5 May: planning and sharing research'
+  - id: day-3
+    label: Day 3
+    title: 'Wednesday 6 May: Open Access and responsible research'
+  - id: day-4
+    label: Day 4
+    title: 'Thursday 7 May: reuse and communication'

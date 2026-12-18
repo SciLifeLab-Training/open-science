@@ -1,0 +1,99 @@
+course:
+
+  # Training information for the May 2026 instance of the full course.
+  # See the template's README for what each field does.
+
+  title: "Open Science in the Swedish context"
+  subtitle: "Practical tools and strategies for Open Science throughout the research lifecycle."
+  description: >
+    This interdisciplinary course is designed to equip researchers and
+    academics with practical tools and strategies for integrating Open Science
+    practices throughout the entire research lifecycle. Through interactive
+    lectures, discussions with guest speakers, and hands-on activities,
+    participants explore key principles, methods, and applications of Open
+    Science in research and education. Participants develop knowledge and
+    practical skills to support Open Science practices in research planning
+    and study design; data collection, management, and analysis; publishing
+    research findings and educational resources; sharing research data and
+    other outputs for reuse; and communicating research to the public and
+    other stakeholders.
+
+  credits:
+    value: 2
+    unit: "hp"
+    note: "SND can only provide a suggested number of credits. After completing the course, participants apply to their university department for formal credit approval."
+
+  start_date: "2026-05-04"
+  end_date: "2026-05-07"
+
+  duration: "4 days (half a day on 4 May, full days 5–7 May)"
+  mode: "In-person"
+  instruction:
+    - "Interactive lectures"
+    - "Discussions with guest speakers"
+    - "Hands-on activities and exercises"
+    - "Parallel sessions to choose from"
+
+  location: "Conference Centre Wallenberg, Gothenburg"
+  language: "English"
+
+  target_audience: >
+    PhD students, postdocs, researchers, PIs and other employees at all
+    Swedish universities.
+  expertise_level: "Beginner"
+
+  prerequisites:
+    knowledge:
+      - "Principles of scientific research and methodology"
+      - "How research outputs are typically disseminated (e.g. journals, conferences)"
+      - "The structure of the Swedish research system, including universities and funding bodies"
+    technical:
+      - "A laptop"
+
+  learning_outcomes:
+    - "Explain what Open Science is, and discuss the benefits and challenges that come with its implementation, specifically in the Swedish context"
+    - "Describe the most common Open Science practices throughout every step of the research project lifecycle"
+    - "Implement Open Science practices into their own workflow"
+
+  keywords:
+    - "Open Science"
+    - "FAIR"
+    - "Data reuse"
+    - "Open Access"
+    - "Citizen science"
+    - "Science communication"
+
+  examination:
+    description: >
+      Active participation in the sessions, and an "elevator pitch" for your
+      research or role, presented at the Science Communication Grand Finale
+      on 7 May.
+
+  organizers:
+    - "SND"
+    - "SciLifeLab Training Hub"
+    - "NBIS"
+
+  content_providers:
+    - "SND"
+
+  contact:
+    email: "david.rayner@gu.se"
+
+  reuse:
+    licence: "CC BY 4.0"
+    licence_url: "https://creativecommons.org/licenses/by/4.0/"
+    licence_id: ""
+
+    # Use the same subjects on main and on every release-YYMM branch.
+    subjects:
+      - name: "Data management"
+        url: "http://edamontology.org/topic_3071"
+
+    doi: ""
+    version_doi: ""
+    release_date: ""
+    version: ""
+    website_url: ""
+    zenodo_communities: []
+    preferred_citation: ""

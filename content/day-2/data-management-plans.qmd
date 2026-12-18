@@ -1,0 +1,14 @@
+---
+title: "Data Management Plans"
+order: 1
+---
+
+Instructors: [Elin Kronander](../../team.qmd) and [Stephan Nylinder](../../team.qmd)
+
+This session focuses on integrating Open Science practices early in the research process. Participants receive guidance on creating effective data management plans (DMPs), selecting open tools from the start, and understanding the key planning components of a DMP. The session also introduces related strategies such as preregistration and registered reports.
+
+<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vTAuZsA62-ZAMV_utE4fWm1W2AS1blh8wQ5VUbz7R5-U2Avqn2OyJt-RLShgba5GdOUcrfJe_gHwkTx/pubembed?start=false&loop=false&delayms=3000" frameborder="0" width="700" height="420" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>   
+
+<a href="https://docs.google.com/presentation/d/1_xoX5TCOn6Su_WhcVLcg5F1ahI-it-U_3F0nODUZ5es/view" target="_blank">View in Google Slides</a> |  <a href="../../docs/04_StephanNylinder_DMPs.pptx" download>
+   Download PowerPoint </a> 
+   
