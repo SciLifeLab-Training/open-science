@@ -1,0 +1,16 @@
+{
+  "instances": [
+    {
+      "slug": "2605",
+      "label": "May 2026, Gothenburg",
+      "status": "current",
+      "url": "./2605/"
+    },
+    {
+      "slug": "2505",
+      "label": "May 2025, Solna",
+      "status": "previous",
+      "url": "./2505/"
+    }
+  ]
+}
