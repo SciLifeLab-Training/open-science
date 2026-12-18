@@ -1,41 +1,19 @@
 project:
-  type: website
-
-branches:
-  - branch: "release-2503"
-    output-dir: "2503"
-#  - branch: "release-2505"
-#    output-dir: "2505"
-
-website:
-  title: "Open Science in the Swedish context"
-  favicon: "img/favicon-32x32.png"
-  sidebar:
-    style: "floating"
-    background: "#F4F6F6"
-    fontsize: 35px
-    search: true
-    contents: 
-      - Index.qmd 
-      - Schedule.qmd
-      - Instructors.qmd
-      - Session1.qmd
-      - Session2.qmd
-      - Session3.qmd
-      - Session4.qmd
-     
-
-  navbar:
-    background: "#A7C947"
-    logo: "img/SciLifeLab_Logotype_NEG.png"
-
+  type: default
+  output-dir: _site
+  render:
+    - index.qmd
+  pre-render:
+    - python scripts/generate_landing.py
+  resources:
+    - img
 
 format:
   html:
     theme: cosmo
     css: styles.css
-    toc: true
+    toc: false
+    page-layout: full
 
 execute:
   freeze: auto
-

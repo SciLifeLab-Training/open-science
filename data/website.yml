@@ -1,0 +1,25 @@
+# Website settings for the landing page. See the README on the template's main branch.
+
+website:
+  template: false
+  hero:
+    logos:
+    - src: img/logos/scilifelab-neg.png
+      alt: SciLifeLab
+      height: 56
+      primary: true
+  labels:
+    hero_view_current_label: Take me to the May 2026 instance
+    hero_registration_open_label: Register now
+    instances_band_title: All training instances
+  instances_band:
+    image: img/images/navet-band.png
+  footer:
+    built_with:
+      text: This website was built using the
+      template_name: SciLifeLab Training Webpage Template
+      template_url: https://github.com/SciLifeLab-Training/scilifelab-training-template
+      suffix: and is hosted on GitHub Pages.
+    repository:
+      image: img/logos/github-neg.png
+      alt: GitHub repository

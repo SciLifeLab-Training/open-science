@@ -1,0 +1,29 @@
+---
+format:
+  html:
+    toc: false
+    page-layout: full
+metadata-files:
+  - _generated/page-metadata.yml
+include-in-header:
+  - file: _generated/bioschemas.html
+  - text: |
+      <link rel="icon" type="image/png" href="img/favicon.png">
+      <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+---
+
+:::{.landing-shell}
+
+{{< include _sections/template-banner.qmd >}}
+
+{{< include _sections/hero.qmd >}}
+
+{{< include _sections/top-cards.qmd >}}
+
+{{< include _sections/instances-band.qmd >}}
+
+{{< include _sections/bottom-cards.qmd >}}
+
+{{< include _sections/footer.qmd >}}
+
+:::

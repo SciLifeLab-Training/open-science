@@ -1,0 +1,187 @@
+# Check the links and the spelling of your training website.
+#
+# Once a week, this:
+#   - checks every link on your published website (the landing page and
+#     all training instances), including links to other websites;
+#   - checks the spelling of your own files on main and on every
+#     release-YYMM branch: the data files, the pages, the materials
+#     and the instructor notes.
+#
+# When it finds something, it opens an issue in your repository with a
+# list of what to fix. Each week, it updates that same issue, and it
+# closes the issue by itself once everything is fixed. It never stops
+# your website from being built or published.
+#
+# Words that are spelled correctly but not recognised, such as names,
+# go in .codespell-ignore. Links that can't be checked, such as pages
+# that need a login, go in .lycheeignore.
+#
+# To run the check now, go to Actions on GitHub, choose "Check links and
+# spelling", and click "Run workflow".
+
+name: Check links and spelling
+
+on:
+  schedule:
+    # Every Monday at 07:23 UTC: 08:23 in Stockholm in winter, 09:23 in summer.
+    - cron: "23 7 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+env:
+  ISSUE_TITLE: "Weekly check: broken links and possible typos"
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      # ---------------------------------------------------------------
+      # Links: on the published website (the gh-pages branch)
+      # ---------------------------------------------------------------
+
+      - name: Find the published website
+        id: site
+        run: |
+          if git ls-remote --exit-code --heads origin gh-pages > /dev/null; then
+            echo "exists=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "No gh-pages branch yet: the website hasn't been published."
+            echo "exists=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Checkout the published website
+        if: steps.site.outputs.exists == 'true'
+        uses: actions/checkout@v5
+        with:
+          ref: gh-pages
+          path: published-site
+
+      - name: Check the links
+        if: steps.site.outputs.exists == 'true'
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress
+            --root-dir ${{ github.workspace }}/published-site
+            --exclude-path published-site/site_libs
+            --accept 200..=299,403,429
+            --max-retries 3
+            --timeout 30
+            './published-site/**/*.html'
+          output: links.md
+          format: markdown
+          fail: false
+          jobSummary: false
+
+      # ---------------------------------------------------------------
+      # Spelling: your own files on main and every release-YYMM branch
+      # ---------------------------------------------------------------
+
+      - name: Check the spelling
+        run: |
+          set -uo pipefail
+          pip install --quiet codespell
+
+          ignore=""
+          if [ -f .codespell-ignore ]; then
+            ignore="--ignore-words=$PWD/.codespell-ignore"
+          fi
+
+          : > spelling.txt
+          branches="main $(git ls-remote --heads origin 'release-*' | sed 's#.*refs/heads/##')"
+
+          for branch in $branches; do
+            dir="$RUNNER_TEMP/branch-$branch"
+            git worktree add --quiet --detach "$dir" "origin/$branch" || continue
+
+            # Only the files you write yourself: no scripts, no generated
+            # files, no images.
+            files=$(cd "$dir" && ls -d data content instructors README.md ./*.qmd 2>/dev/null || true)
+
+            if [ -n "$files" ]; then
+              (cd "$dir" && codespell $ignore \
+                  --skip="*.png,*.jpg,*.jpeg,*.svg,*.gif,*.pdf,*.csv,_generated" \
+                  $files 2>/dev/null) \
+                | sed "s#^\./##; s#^#$branch: #" >> spelling.txt || true
+            fi
+
+            git worktree remove --force "$dir"
+          done
+
+          echo "Possible typos: $(wc -l < spelling.txt)"
+
+      # ---------------------------------------------------------------
+      # Report: one issue, updated every week
+      # ---------------------------------------------------------------
+
+      - name: Report in an issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+
+          links_found=false
+          if [ -f links.md ] && grep -q "^## Errors" links.md; then
+            links_found=true
+          fi
+
+          spelling_found=false
+          if [ -s spelling.txt ]; then
+            spelling_found=true
+          fi
+
+          existing="$(gh issue list --state open --limit 100 \
+            --search "in:title \"$ISSUE_TITLE\"" --json number,title \
+            --jq ".[] | select(.title == \"$ISSUE_TITLE\") | .number" | head -n 1)"
+
+          if [ "$links_found" = false ] && [ "$spelling_found" = false ]; then
+            echo "No broken links or typos found."
+            if [ -n "$existing" ]; then
+              gh issue close "$existing" --comment "Everything is fixed: this week's check found no broken links or typos."
+            fi
+            exit 0
+          fi
+
+          {
+            echo "This week's check found some things to fix on your training website."
+            echo "You don't have to fix everything at once: this issue is updated every week, and closes by itself once everything is fixed."
+            echo
+            if [ "$links_found" = true ]; then
+              echo "## Broken links"
+              echo
+              echo "These links on your published website don't work. Fix them in the file the page comes from, or remove them. If a link does work but can't be checked automatically, for example because it needs a login, add its address to \`.lycheeignore\` on main."
+              echo
+              # Show page addresses instead of the full paths on the server.
+              sed -n '/^## Errors/,$p' links.md | sed '1d' \
+                | sed "s#file://$GITHUB_WORKSPACE/published-site/##g; s#published-site/##g; s#^\#\#\# Errors in #\#\#\# On the page #"
+              echo
+            fi
+            if [ "$spelling_found" = true ]; then
+              echo "## Possible typos"
+              echo
+              echo "Each line shows the branch, the file and line number, the word, and a suggestion. If a word is spelled correctly, for example a name, add it to \`.codespell-ignore\` on main, one word per line, in lower case."
+              echo
+              echo '```text'
+              cat spelling.txt
+              echo '```'
+              echo
+            fi
+            echo "_Updated automatically by the workflow \"Check links and spelling\"._"
+          } > report.md
+
+          if [ -n "$existing" ]; then
+            gh issue edit "$existing" --body-file report.md
+            echo "Updated issue #$existing."
+          else
+            gh issue create --title "$ISSUE_TITLE" --body-file report.md
+            echo "Opened an issue."
+          fi

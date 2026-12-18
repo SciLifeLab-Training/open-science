@@ -1,0 +1,35 @@
+# This file is generated automatically from the data files in data/. Do not edit it by hand: edit the data files instead.
+# Validate with: cffconvert --validate
+cff-version: 1.2.0
+message: If you use or reuse these training materials, please cite them as below.
+title: Open Science in the Swedish context
+abstract: 'Sweden has committed itself to implement Open Science in its higher education, with clear paths mapped by SUHF''s ''Färdplan för öppen vetenskap'' (2021) and KB''s ''Nationella riktlinjer för öppen vetenskap'' (2024). This nationally offered course equips researchers and academics across all disciplines with practical tools and strategies to implement Open Science practices throughout the research lifecycle: planning and study design; data collection, management and analysis; publishing research findings and educational resources; sharing research data and other outputs for reuse; and communicating research to the public and other stakeholders. Participants learn through interactive lectures, discussions with guest speakers, and hands-on activities.'
+authors:
+- family-names: Luijten
+  given-names: Ineke
+  affiliation: SciLifeLab Training Hub
+  orcid: https://orcid.org/0000-0001-5768-275X
+- family-names: Kronander
+  given-names: Elin
+  affiliation: NBIS
+  orcid: https://orcid.org/0000-0003-0280-6318
+- family-names: Rayner
+  given-names: David
+  affiliation: SND
+  orcid: https://orcid.org/0000-0003-0545-3634
+contact:
+- family-names: Luijten
+  given-names: Ineke
+  affiliation: SciLifeLab Training Hub
+  orcid: https://orcid.org/0000-0001-5768-275X
+  email: ineke.luijten@scilifelab.se
+keywords:
+- Open Science
+- FAIR
+- Open Access
+- Data reuse
+- Citizen science
+- Science communication
+license: CC-BY-4.0
+url: https://scilifelab-training.github.io/open-science/
+repository-code: https://github.com/SciLifeLab-Training/open-science

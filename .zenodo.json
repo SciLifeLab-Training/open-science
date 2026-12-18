@@ -1,0 +1,55 @@
+{
+  "title": "Open Science in the Swedish context",
+  "upload_type": "lesson",
+  "description": "<p>Sweden has committed itself to implement Open Science in its higher education, with clear paths mapped by SUHF&#x27;s &#x27;Färdplan för öppen vetenskap&#x27; (2021) and KB&#x27;s &#x27;Nationella riktlinjer för öppen vetenskap&#x27; (2024). This nationally offered course equips researchers and academics across all disciplines with practical tools and strategies to implement Open Science practices throughout the research lifecycle: planning and study design; data collection, management and analysis; publishing research findings and educational resources; sharing research data and other outputs for reuse; and communicating research to the public and other stakeholders. Participants learn through interactive lectures, discussions with guest speakers, and hands-on activities.</p>\n<p>Training website: <a href=\"https://scilifelab-training.github.io/open-science/\">https://scilifelab-training.github.io/open-science/</a></p>",
+  "creators": [
+    {
+      "name": "Luijten, Ineke",
+      "affiliation": "SciLifeLab Training Hub",
+      "orcid": "0000-0001-5768-275X"
+    },
+    {
+      "name": "Kronander, Elin",
+      "affiliation": "NBIS",
+      "orcid": "0000-0003-0280-6318"
+    },
+    {
+      "name": "Rayner, David",
+      "affiliation": "SND",
+      "orcid": "0000-0003-0545-3634"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Ekman, Stefan",
+      "affiliation": "SND",
+      "orcid": "0000-0003-0902-5637",
+      "type": "ProjectMember"
+    }
+  ],
+  "keywords": [
+    "Open Science",
+    "FAIR",
+    "Open Access",
+    "Data reuse",
+    "Citizen science",
+    "Science communication"
+  ],
+  "subjects": [
+    {
+      "term": "Data management",
+      "identifier": "http://edamontology.org/topic_3071",
+      "scheme": "url"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://scilifelab-training.github.io/open-science/",
+      "relation": "isSupplementedBy",
+      "resource_type": "other"
+    }
+  ]
+}

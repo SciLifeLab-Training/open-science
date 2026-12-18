@@ -1,0 +1,56 @@
+# The training as a whole for the landing page. See the README on the template's main branch.
+
+course:
+  title: Open Science in the Swedish context
+  subtitle: Implementing Open Science practices in every step of the research project lifecycle.
+  description: 'Sweden has committed itself to implement Open Science in its higher education,
+    with clear paths mapped by SUHF''s ''Färdplan för öppen vetenskap'' (2021) and KB''s ''Nationella
+    riktlinjer för öppen vetenskap'' (2024). This nationally offered course equips researchers
+    and academics across all disciplines with practical tools and strategies to implement
+    Open Science practices throughout the research lifecycle: planning and study design; data
+    collection, management and analysis; publishing research findings and educational resources;
+    sharing research data and other outputs for reuse; and communicating research to the public
+    and other stakeholders. Participants learn through interactive lectures, discussions with
+    guest speakers, and hands-on activities.'
+  learning_outcomes:
+  - Explain what Open Science is, and discuss the benefits and challenges that come with its
+    implementation, specifically in the Swedish context
+  - Describe the most common Open Science practices throughout every step of the research
+    project lifecycle
+  - Implement Open Science practices into their own workflow
+  keywords:
+  - Open Science
+  - FAIR
+  - Open Access
+  - Data reuse
+  - Citizen science
+  - Science communication
+  topics:
+  - Open Science in Sweden
+  - Data management plans
+  - Open Access publishing
+  - Repositories, metadata, DOIs and licensing
+  - Sensitive data
+  - Researcher evaluation
+  - Science communication and citizen science
+  language: English
+  target_audience: PhD students, postdocs, researchers, PIs and other employees at all Swedish
+    universities.
+  expertise_level: Beginner
+  organizers:
+  - SciLifeLab Training Hub
+  - NBIS
+  - SND
+  funding: []
+  reuse:
+    licence: CC BY 4.0
+    licence_url: https://creativecommons.org/licenses/by/4.0/
+    licence_id: ''
+    subjects:
+    - name: Data management
+      url: http://edamontology.org/topic_3071
+    doi: ''
+    release_date: ''
+    website_url: ''
+    zenodo_communities: []
+    preferred_citation: ''

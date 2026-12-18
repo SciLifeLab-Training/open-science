@@ -1,0 +1,16 @@
+# Links the weekly link check skips (.github/workflows/check-links-and-spelling.yml).
+#
+# Add a link here if it works, but can't be checked automatically, for
+# example a page that needs a login. One web address (or a regular
+# expression) per line. Lines starting with # are ignored.
+
+# Example addresses used in the template.
+^https?://(www\.)?example\.(org|com)
+^https?://your-organisation\.github\.io
+
+# Email addresses.
+^mailto:
+
+# LinkedIn blocks automated checks (status code 999), even for pages
+# that exist.
+^https?://([a-z]+\.)?linkedin\.com

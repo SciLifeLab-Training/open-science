@@ -1,0 +1,10 @@
+# Words the weekly spelling check accepts
+# (.github/workflows/check-links-and-spelling.yml).
+#
+# Add a word here if it's spelled correctly but reported as a typo, for
+# example a name or a word in another language, such as the Swedish
+# "som". One word per line, in lower case. Lines starting with # are
+# ignored.
+
+scilifelab
+
