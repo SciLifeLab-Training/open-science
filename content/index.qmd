@@ -7,5 +7,4 @@ title: "Course content"
 The course materials for 2027 will be published here closer to the course.
 :::
 
-The course runs from 10 to 13 May 2027 at BMC in Uppsala. See the
-[schedule](../schedule.qmd) for the programme.
+
